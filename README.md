@@ -9,3 +9,7 @@
 两套输入均为本地模拟，分别计分。要复核新组的所有存档，在 `experiments/personal` 目录下用 Python 3 运行 `python recheck.py`，需要 g++。
 
 [结合两次新回传记录校准的第二组输入和交叉检验](experiments/calibrated/README.md)单独存放，未改变原有两组的评分口径。
+
+[仅更换两例的配对对照](experiments/contrast/README.md)保存了额外的输入补丁、25 例三种子结果和复核脚本。两次回传中 N87 高于 N229，两组新模拟都没有重现这一排序。新模拟只作诊断。
+
+只有逐点分数时，可把带有表头的 25 行 CSV 保存在仓库外。运行 `python3 experiments/response.py records.csv N87 N229` 会核对总分并按三组模拟假设分别统计差值。按实际表头替换版本名即可。脚本只在本机读取文件，不会修改评分器或上传记录。
