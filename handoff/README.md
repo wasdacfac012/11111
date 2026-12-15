@@ -1,3 +1,9 @@
+# N358 交接包
+
+[完整包](Astra_N358_Claude.zip) · [精简包](Astra_N358_Claude_Lite.zip) · [中文题面整理](CF2291A_ZH.md) · [N358 完整源码](../AstraN358.cpp)
+
+完整包包含个人固定组的 25 个模拟输入。精简包按固定种子重建相同输入。两包均已用 `bash run.sh --check` 核验 25 个输入并重放 75 份输出，N358 三种子均值 904.712831。中文题面按交接材料整理，含[官方原题链接](https://codeforces.com/contest/2291/problem/A)。未提供比赛隐藏数据。
+
 # N335 交接包
 
 [完整包](Astra_N335_Claude.zip) · [精简包](Astra_N335_Claude_Lite.zip) · [中文题面整理](CF2291A_ZH.md) · [N335 完整源码](../AstraN335.cpp)
