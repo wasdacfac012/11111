@@ -2,15 +2,16 @@
 
 ## Astra 单文件求解器
 
-- [个人固定组保留版本 AstraN303.cpp](AstraN303.cpp) · 三种子均值 902.500407，比 N87 高 1.048879。在另一组新生成的 25 例上均值变化 +1.106156，见[独立复测](experiments/personal/independent/N303/README.md)。
-- [原固定组保留版本 AstraN87.cpp](AstraN87.cpp) · N303 在原组的均值为 889.972641，相对 N87 变化 -0.266316。线上成绩尚待比赛反馈。
+- [个人固定组保留版本 AstraN335.cpp](AstraN335.cpp) · 三种子均值 903.658377，比 N303 高 1.157970。[独立 25 例复测](experiments/personal/independent/N335/README.md)的均值差为 +0.899296。尚无线上成绩。
+- [N303 和 N335 两版复测包](handoff/Astra_N303_N335_25.zip)含源码、150 份输出、原评分器和固定输入重建脚本。
+- [原固定组保留版本 AstraN87.cpp](AstraN87.cpp) · N335 在原组的均值为 890.136328，相对 N87 变化 -0.102630。
 - [N87 逐点校准组和实测误差](experiments/feedback/README.md) · [三版完整包](handoff/Astra_N87_Feedback_25.zip) · [三版精简包](handoff/Astra_N87_Feedback_25_Lite.zip)。供诊断用，不参与晋级。
 - [N303 和 N87 两版复测包](handoff/Astra_N87_N303_25.zip)含两版源码、150 份存档和同一套 25 例的重建脚本。
 - [N87 和同一组 25 例的复测包](handoff/README.md)含原版评分器和三种子脚本。可直接下载[完整包](handoff/Astra_N87_25.zip)或[小包](handoff/Astra_N87_25_Lite.zip)。
 - [按评测记录拟合的 25 例输入包](experiments/personal/inputs.zip)和[对应的三种子评分、生成方法及分类试验](experiments/personal/README.md)
 - [原固定 25 例的历次对照](experiments/standard/README.md)
 
-N303 为 64,007 字节，SHA-256 为 `5734ad8f8675556270ee17b7c77369da9e863f134fb745e6514c4ffaa826e942`。N87 使用 LF 换行，完整源码为 64,276 字节。Windows 下可用 PowerShell 的 `Get-FileHash .\AstraN87.cpp -Algorithm SHA256` 核对文件。SHA-256 为 `1ae9004e2bbb105bca678fae2f9ed6e8483f62ec989e2c20e20d922e52d9b189`。仓库对提交源码、评分器和输入校验清单固定使用 LF，以免检出时增加长度或改变哈希。
+N335 为 64,814 字节，SHA-256 为 `0c2d8bd59db9ed9d96c3d2ecdf3f76492a8392f758e443a232d2ce549d9b3427`。N303 为 64,007 字节，SHA-256 为 `5734ad8f8675556270ee17b7c77369da9e863f134fb745e6514c4ffaa826e942`。N87 使用 LF 换行，完整源码为 64,276 字节。Windows 下可用 PowerShell 的 `Get-FileHash .\AstraN87.cpp -Algorithm SHA256` 核对文件。SHA-256 为 `1ae9004e2bbb105bca678fae2f9ed6e8483f62ec989e2c20e20d922e52d9b189`。仓库对提交源码、评分器和输入校验清单固定使用 LF，以免检出时增加长度或改变哈希。
 
 两套输入均为本地模拟，分别计分。要复核新组的所有存档，在 `experiments/personal` 目录下用 Python 3 运行 `python recheck.py`，需要 g++。
 
