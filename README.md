@@ -6,6 +6,8 @@
 - [按评测记录拟合的 25 例输入包](experiments/personal/inputs.zip)和[对应的三种子评分、生成方法及分类试验](experiments/personal/README.md)
 - [原固定 25 例的历次对照](experiments/standard/README.md)
 
+N87 使用 LF 换行，完整源码为 64,276 字节。Windows 下可用 PowerShell 的 `Get-FileHash .\AstraN87.cpp -Algorithm SHA256` 核对文件。SHA-256 为 `1ae9004e2bbb105bca678fae2f9ed6e8483f62ec989e2c20e20d922e52d9b189`。仓库对提交源码、评分器和输入校验清单固定使用 LF，以免检出时增加长度或改变哈希。
+
 两套输入均为本地模拟，分别计分。要复核新组的所有存档，在 `experiments/personal` 目录下用 Python 3 运行 `python recheck.py`，需要 g++。
 
 [结合两次新回传记录校准的第二组输入和交叉检验](experiments/calibrated/README.md)单独存放，未改变原有两组的评分口径。

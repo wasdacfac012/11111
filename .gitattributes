@@ -1,0 +1,3 @@
+/Astra*.cpp text eol=lf
+/experiments/**/*.cpp text eol=lf
+/experiments/**/*.sha256 text eol=lf
