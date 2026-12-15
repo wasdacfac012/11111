@@ -16,4 +16,6 @@ N87 使用 LF 换行，完整源码为 64,276 字节。Windows 下可用 PowerSh
 
 [后继竞争模拟](experiments/dependence/README.md)保持每行收益和风险二元组不变，只调整它们对应的后继。可用 `python3 experiments/seed_check.py` 核对各组 N87 和 N229 的三种子差值。
 
+[组内偏好模拟](experiments/blocks/README.md)在每个后继被选中的次数固定时，检验连接偏向同组任务产生的影响。该组不参与晋级。
+
 只有逐点分数时，可把带有表头的 25 行 CSV 保存在仓库外。运行 `python3 experiments/response.py records.csv N87 N229` 会核对总分并按三组模拟假设分别统计差值。按实际表头替换版本名即可。脚本只在本机读取文件，不会修改评分器或上传记录。
