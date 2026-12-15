@@ -3,6 +3,7 @@
 ## Astra 单文件求解器
 
 - [当前保留版本 AstraN87.cpp](AstraN87.cpp)
+- [N87 和同一组 25 例的复测包](handoff/README.md)含原版评分器和三种子脚本。可直接下载[完整包](handoff/Astra_N87_25.zip)或[小包](handoff/Astra_N87_25_Lite.zip)。
 - [按评测记录拟合的 25 例输入包](experiments/personal/inputs.zip)和[对应的三种子评分、生成方法及分类试验](experiments/personal/README.md)
 - [原固定 25 例的历次对照](experiments/standard/README.md)
 
