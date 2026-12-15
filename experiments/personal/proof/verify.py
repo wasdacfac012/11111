@@ -28,6 +28,7 @@ def main():
     with TemporaryDirectory() as folder, ZipFile(BASE/'inputs.zip') as archive:
         work = Path(folder)
         for program, path in [('assign', HERE/'assign.cpp'),
+                              ('chain', HERE/'chain.cpp'),
                               ('dense', BASE.parent/'standard/proof/dense.cpp')]:
             subprocess.run(['g++','-O3','-std=c++17','-ftrapv',path,'-o',work/program], check=True)
         total = 0
@@ -38,6 +39,8 @@ def main():
             scheme, k = params[case]
             if scheme == 'dense' and int(k) > 0:
                 cmd = [work/'dense', str(k)]
+            elif scheme == 'chain' and int(k)>0:
+                cmd = [work/'chain', str(k), HERE/'coefficients'/f'{case}.chain']
             elif scheme == 'assign' and 1 <= k <= 32:
                 cmd = [work/'assign', HERE/'coefficients'/f'{case}.txt', str(k)]
             else:
