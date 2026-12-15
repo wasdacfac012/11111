@@ -1,3 +1,9 @@
+# N87 逐点校准模拟组
+
+[三版完整包](Astra_N87_Feedback_25.zip) · [三版精简包](Astra_N87_Feedback_25_Lite.zip) · [误差及复测结果](../experiments/feedback/README.md)
+
+这组按 N87 已知分数拟合，供检查模拟数据与线上反馈的一致性。含 N87、N229、N303 三版完整源码、原版评分器及 225 份存档。完整包内有 25 个输入，精简包用 NumPy 重建。两个包都可运行 `bash run.sh --check`。下方原固定组用于版本验收，保持不变。
+
 # N303 与 N87 同组复测
 
 [两版合包，约 114 KB](Astra_N87_N303_25.zip)内含两份完整源码、原版评分器、同一套 25 例的生成器和两版各 75 份存档。可直接将整个 ZIP 传给其他模型。需要 Linux 或 WSL、Python 3、NumPy 和 g++。

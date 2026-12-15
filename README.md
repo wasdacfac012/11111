@@ -4,6 +4,7 @@
 
 - [个人固定组保留版本 AstraN303.cpp](AstraN303.cpp) · 三种子均值 902.500407，比 N87 高 1.048879。在另一组新生成的 25 例上均值变化 +1.106156，见[独立复测](experiments/personal/independent/N303/README.md)。
 - [原固定组保留版本 AstraN87.cpp](AstraN87.cpp) · N303 在原组的均值为 889.972641，相对 N87 变化 -0.266316。线上成绩尚待比赛反馈。
+- [N87 逐点校准组和实测误差](experiments/feedback/README.md) · [三版完整包](handoff/Astra_N87_Feedback_25.zip) · [三版精简包](handoff/Astra_N87_Feedback_25_Lite.zip)。供诊断用，不参与晋级。
 - [N303 和 N87 两版复测包](handoff/Astra_N87_N303_25.zip)含两版源码、150 份存档和同一套 25 例的重建脚本。
 - [N87 和同一组 25 例的复测包](handoff/README.md)含原版评分器和三种子脚本。可直接下载[完整包](handoff/Astra_N87_25.zip)或[小包](handoff/Astra_N87_25_Lite.zip)。
 - [按评测记录拟合的 25 例输入包](experiments/personal/inputs.zip)和[对应的三种子评分、生成方法及分类试验](experiments/personal/README.md)
