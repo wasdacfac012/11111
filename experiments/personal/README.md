@@ -174,3 +174,7 @@ sha256sum -c fixed.sha256
 在 Linux 下指定额外输入组的示例命令为 `SUITE=sibling1 python3 bench.py ../../AstraN87.cpp run1`。允许值为 fixed、sibling1 至 sibling4。脚本会拒绝比较不同输入清单的结果。
 
 执行 `python audit_inputs.py` 可检查压缩包内 25 个输入的数值范围、格式、矩阵对角线、窗口、依赖图与哈希。生成额外四组后，执行 `python audit_inputs.py --all` 可核对全部 125 个输入。
+
+### N87 同源码计时复测
+
+本次单独重跑用于检查计时波动，基线和晋级门槛保持不变。按同一种子顺序，三次总分为 901.138、901.740、901.572，均值 901.483，相对原记录 +0.032。可用 `python3 recheck.py N87 N87_repeat` 复核[逐例记录](N87_repeat.csv)和[输出排列](N87_repeat.orders.json)。
