@@ -1,4 +1,4 @@
-"""复核已存档的输出。固定用例由同目录下的 generate.py 恢复。"""
+"""从输入压缩包和存档排列复算三种子总分。仅依赖 Python 标准库与 g++。"""
 import csv
 import json
 import subprocess
@@ -7,7 +7,16 @@ from decimal import Decimal
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from bench import SCORER, SEEDS, sha
+from zipfile import ZipFile
+import hashlib
+import os
+
+SCORER = "b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e"
+SEEDS = (20261208, 4018813, 7388503)
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
 def require(ok, item):
@@ -15,14 +24,18 @@ def require(ok, item):
         raise ValueError(f'校验失败，文件或记录为 {item}')
 
 
-def inputs():
+def inputs(directory):
     cases = {}
-    for line in Path('fixed.sha256').read_text().splitlines():
-        digest, filename = line.split()
-        path = Path(filename)
-        require(sha(path) == digest, filename)
-        cases[path.stem] = path
-    require(len(cases) == 25, 'fixed.sha256')
+    with ZipFile('inputs.zip') as archive:
+        for line in Path('fixed.sha256').read_text().splitlines():
+            digest, filename = line.split()
+            stem = Path(filename).stem
+            require(stem not in cases and filename == f'validation/{stem}.in', filename)
+            path = directory / (stem + '.in')
+            path.write_bytes(archive.read(filename))
+            require(sha(path) == digest, filename)
+            cases[stem] = path
+    require(set(cases) == {f'{i:02}' for i in range(1, 26)}, 'fixed.sha256')
     return cases
 
 
@@ -52,13 +65,16 @@ def replay(name, cases, scorer, path):
 
 
 if __name__ == '__main__':
+    os.chdir(Path(__file__).resolve().parent)
     require(sha('local_scorer.cpp') == SCORER, 'local_scorer.cpp')
-    cases = inputs()
     with TemporaryDirectory() as folder:
-        scorer = Path(folder) / 'local_scorer'
+        cases = inputs(Path(folder))
+        binary = 'local_scorer.exe' if os.name == 'nt' else 'local_scorer'
+        scorer = Path(folder) / binary
         subprocess.run(['g++', '-O3', '-std=c++17', 'local_scorer.cpp', '-o', scorer], check=True)
         baseline = None
-        for tag in sys.argv[1:] or ['20', 'N87']:
+        default = ['N87', '20', 'Proxy'] + sorted(p.stem for p in Path('archive').glob('N*.cpp'))
+        for tag in sys.argv[1:] or default:
             mean = replay(tag, cases, scorer, Path(folder) / 'order.out')
             if baseline is None:
                 baseline = mean

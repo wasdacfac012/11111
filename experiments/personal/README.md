@@ -23,6 +23,7 @@
 |[N87](N87.csv)|901.316|901.532|901.506|901.452|0.000|
 | [N226](N226.csv) | 900.509 | 899.852 | 899.873 | 900.078 | -1.374 |
 | [N227](N227.csv) | 901.619 | 901.848 | 902.369 | 901.945 | +0.493 |
+| [N228](N228.csv) | 900.711 | 900.514 | 900.651 | 900.625 | -0.826 |
 
 ## 分类试验
 
@@ -32,14 +33,18 @@
 
 - [N227 源码](archive/N227.cpp) · 宽窗口时对可用连接权重交替归一化，用每个端点的替代价格调整候选顺序和下一处断点。回滚。
 
+- [N228 源码](archive/N228.cpp) · 对少量长依赖链的前缀搜索，提前估计下一步可选链首的最好和次好连接，用于保留多个候选状态。回滚。
+
 ## 复核
 
-在本目录解压 inputs.zip 或运行下列生成命令。生成器依赖 Python 3、NumPy 2.3.5 和 GNU C++。若已解压，只需运行最后一行即可用保存的排列核对每次分数，无需 NumPy。
+在 Windows 或 Linux 上安装 Python 3 和 g++ 后，从本目录执行 `python recheck.py`。脚本利用 Python 标准库直接读取 ZIP、核对哈希并用原评分器重放所有存档排列，无需重新搜索。也可指定版本，例如 `python recheck.py N87 N227`。
+
+要从参数重新生成输入，还需要 NumPy 2.3.5。在 Linux 上运行以下命令。
 
 ```sh
 g++ -std=c++17 -O3 local_scorer.cpp -o local_scorer
 python3 generate.py validation 810017
-python3 recheck.py N87 20 Proxy
+sha256sum -c fixed.sha256
 ```
 
 如需重新跑搜索，可在 Linux 下运行 `CPUS=0,1,2,3 python3 bench.py ../../AstraN87.cpp freshN87`。CPU 编号按机器调整。每次使用新目录。搜索按时间截止，重跑分数可有小幅变化。ZIP 的 SHA-256 为 `6bd0274f665c7a32e86cae45f1049f74254890cb2572ea069758b67a661389a2`。
@@ -49,3 +54,5 @@ python3 recheck.py N87 20 Proxy
 运行 `python3 calibrate.py IMG_4346.png LNS_submit.cpp refit.csv` 可在本机从原截图重新拟合到一个新文件。需要安装 Tesseract 英文识别模型和 NumPy。也可将首个参数换成含有 `point,milliseconds,megabytes,score` 四列的 CSV 文件。截图和原始账号信息未放入仓库。程序检查代理源码的哈希，临时编译，只在本地处理。拟合使用定时搜索，精确复现本次 25 个输入请直接使用冻结的 profiles.csv。
 
 运行 `python3 siblings.py` 可生成额外的 4 组，每组 25 个同分布输入，种子为 810019、810023、810031、810037。每组有独立的 SHA-256 清单。100 个输入都经原版评分器核验有可行解，未计入上表。
+
+在 Linux 下指定额外输入组的示例命令为 `SUITE=sibling1 python3 bench.py ../../AstraN87.cpp run1`。允许值为 fixed、sibling1 至 sibling4。脚本会拒绝比较不同输入清单的结果。

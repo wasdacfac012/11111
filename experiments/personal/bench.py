@@ -42,12 +42,23 @@ def summary(folder):
 if __name__=='__main__':
     source,dest,*compare=sys.argv[1:]
     root=Path(dest)
+    suite=os.getenv('SUITE','fixed')
+    if suite not in ('fixed','sibling1','sibling2','sibling3','sibling4'):
+        raise ValueError('未知输入组')
+    manifest=Path(suite+'.sha256')
+    if root.exists():
+        if sha(root/'source.cpp')!=sha(source) or (root/'suite.sha256').read_bytes()!=manifest.read_bytes():
+            raise ValueError('输出目录已用于其他源码或输入，请使用新目录')
+    for ref in compare:
+        if (Path(ref)/'suite.sha256').read_bytes()!=manifest.read_bytes():
+            raise ValueError('不能比较两套不同输入')
     if not root.exists():
         root.mkdir(parents=True)
+        shutil.copyfile(manifest,root/'suite.sha256')
         assert sha('local_scorer.cpp')==SCORER
         if not Path('local_scorer').is_file():build('local_scorer')
         paths=[]
-        for row in Path('fixed.sha256').read_text().splitlines():
+        for row in manifest.read_text().splitlines():
             digest,file=row.split()
             assert sha(file)==digest
             paths.append(Path(file))
@@ -63,7 +74,7 @@ if __name__=='__main__':
         random.Random(127001).shuffle(tasks)
         (root/'progress').write_text('0')
         (root/'runs.csv').write_text('case,seed,points,valid,wall,cpu,sha256\n')
-        cpus=list(map(int,os.getenv('CPUS','0,1,2,3').split(',')))
+        cpus=list(map(int,os.environ['CPUS'].split(','))) if 'CPUS' in os.environ else sorted(os.sched_getaffinity(0))[:4]
         with mp.get_context('fork').Pool(len(cpus)) as pool:pool.map(worker,cpus)
     v=summary(root)
     for ref in compare:print('delta',v-summary(ref),flush=True)
