@@ -1,4 +1,4 @@
-"""配对检验五组模拟的预测误差。回传记录只在本机读取。"""
+"""配对检验七组模拟的预测误差。回传记录只在本机读取。"""
 from pathlib import Path
 import sys
 from response import parse
@@ -14,7 +14,7 @@ def report(filename, left, right):
     count = sum(x != 0 for x in target)
     print('回传总分差', f'{sum(target):+.5f}')
     root = Path(__file__).resolve().parent
-    for name in ('personal', 'calibrated', 'contrast', 'dependence', 'blocks'):
+    for name in ('personal', 'calibrated', 'contrast', 'dependence', 'blocks', 'compatible', 'feedback'):
         files = [root / name / (tag + '.csv') for tag in names]
         if not all(f.is_file() for f in files):
             print(name, '缺少本地对照结果，已跳过')

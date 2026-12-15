@@ -38,5 +38,5 @@ def audit(root, a, b):
 if __name__ == '__main__':
     base = Path(__file__).resolve().parent
     a, b = sys.argv[1:] or ('N87', 'N229')
-    for case_group in ('personal', 'calibrated', 'contrast', 'dependence', 'blocks'):
+    for case_group in ('personal', 'calibrated', 'contrast', 'dependence', 'blocks', 'compatible', 'feedback'):
         audit(base / case_group, a, b)
