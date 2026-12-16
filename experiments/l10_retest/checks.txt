@@ -1,0 +1,7 @@
+first n87 matched 75/75, valid 75
+first l10 matched 75/75, valid 75
+first l14 matched 75/75, valid 75
+records n87 matched 75/75, valid 75
+records l10 matched 75/75, valid 75
+records l14 matched 75/75, valid 75
+450 rechecked, all point values and components agreed.

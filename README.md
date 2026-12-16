@@ -1,5 +1,11 @@
 1111111
 
+## L10 复测
+
+[完整源码 AstraL10.cpp](AstraL10.cpp) · [复测表](experiments/l10_retest/L10_retest.xlsx?raw=true) · [完整复测包（16.3 MiB）](handoff/Astra_L10_retest.zip?raw=true) · [逐种子得分及复现方法](experiments/l10_retest/README.md)
+
+S01 固定组 25 例、3 个种子，L10 复测均值 891.122786，比同期 N87 高 0.925241 分，比 L14 低 0.054133 分。按 1 分门槛保留 [L14](experiments/l10_retest/l14.cpp)。以上为本地模拟成绩。
+
 ## Astra 单文件求解器
 
 **[下载 Astra626_All.zip（293 MB）](experiments/atlas/Astra626_All.zip?raw=true)** · Excel、CSV、源码、350 个模拟输入和历史输出。
