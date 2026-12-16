@@ -71,4 +71,4 @@ bash reproduce.sh replay
 
 [下载完整复测包](../../handoff/Astra_L10Fast_full.zip?raw=true)
 
-SHA-256 为 f1b2cd0036bace2779c2b015aa5bb5533bf42a3181bc16cdc1062eadbafe2330。
+SHA-256 为 cf8197a5269509b33585fc74933baf63e4c7a2f181df55c66c6a754b73c2349f。
