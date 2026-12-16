@@ -2,7 +2,8 @@
 
 ## Astra 单文件求解器
 
-- [个人固定组保留版本 AstraN358.cpp](AstraN358.cpp) · 三种子均值 904.712831，比 N335 高 1.054454。[独立 25 例复测](experiments/personal/independent/N358/README.md)的均值差为 +1.204784。尚无线上成绩。
+- [N87 与 N358 联合校准的 25 例](experiments/feedback358/README.md) · [完整包（输入、两版源码、题面和复测脚本）](handoff/Astra_N87_N358_25.zip) · [可重建精简包](handoff/Astra_N87_N358_25_Lite.zip)。这一组的 N87 和 N358 三种子均值分别为 902.724 和 902.843，差值 +0.119。N358 两次线上均值比 N87 低 0.743 分。模拟仍未复现线上排序，本组单独保存，不参与算法晋级。
+- [个人固定组保留版本 AstraN358.cpp](AstraN358.cpp) · 三种子均值 904.712831，比 N335 高 1.054454。[独立 25 例复测](experiments/personal/independent/N358/README.md)的均值差为 +1.204784。本次回传的 N358 线上成绩为 C++20 的 902.391 和 C++23 的 901.869，N87 仍以 902.873 领先。
 - [N358 完整包](handoff/Astra_N358_Claude.zip) · [N358 精简包](handoff/Astra_N358_Claude_Lite.zip) · [中文题面整理](handoff/CF2291A_ZH.md)
 - [N335 上一基线](AstraN335.cpp) · [N303 和 N335 复测包](handoff/Astra_N303_N335_25.zip)
 - [原固定组保留版本 AstraN87.cpp](AstraN87.cpp) · N358 在原组的均值为 889.955432，相对 N87 变化 -0.283526。
