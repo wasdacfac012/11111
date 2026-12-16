@@ -1,5 +1,9 @@
 1111111
 
+## L10 最新交接
+
+**[换号后从这里继续，下一轮 F13](L10_HANDOFF.md)** · [L10 原版](AstraL10.cpp) · [F2 加速版](AstraL10F2.cpp) · [十二轮结果](experiments/l10_followup/L10_All.xlsx?raw=true)
+
 ## L10 复测
 
 [完整源码 AstraL10.cpp](AstraL10.cpp) · [复测表](experiments/l10_retest/L10_retest.xlsx?raw=true) · [完整复测包（16.3 MiB）](handoff/Astra_L10_retest.zip?raw=true) · [逐种子得分及复现方法](experiments/l10_retest/README.md)
