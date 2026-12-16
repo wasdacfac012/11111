@@ -2,6 +2,8 @@
 
 ## Astra 单文件求解器
 
+[626 版实验总表、逐次得分及 N87 测试数据](experiments/atlas/README.md)
+
 - [按 901.921 回传重新生成的 25 个模拟输入](experiments/feedback901921/inputs.zip) · [生成方法与校验](experiments/feedback901921/README.md)。新组每个输入的任务和矩阵均重新抽样。
 - [N87 与 N358 联合校准的 25 例](experiments/feedback358/README.md) · [仅下载 25 个模拟输入](experiments/feedback358/inputs.zip) · [完整包（输入、两版源码、题面和复测脚本）](handoff/Astra_N87_N358_25.zip) · [可重建精简包](handoff/Astra_N87_N358_25_Lite.zip)。这一组的 N87 和 N358 三种子均值分别为 902.724 和 902.843，差值 +0.119。N358 两次线上均值比 N87 低 0.743 分。模拟仍未复现线上排序，本组单独保存，不参与算法晋级。
 - [个人固定组保留版本 AstraN358.cpp](AstraN358.cpp) · 三种子均值 904.712831，比 N335 高 1.054454。[独立 25 例复测](experiments/personal/independent/N358/README.md)的均值差为 +1.204784。本次回传的 N358 线上成绩为 C++20 的 902.391 和 C++23 的 901.869，N87 仍以 902.873 领先。
