@@ -1,3 +1,4 @@
 /Astra*.cpp text eol=lf
 /experiments/**/*.cpp text eol=lf
 /experiments/**/*.sha256 text eol=lf
+experiments/atlas/Astra626_All.zip filter=lfs diff=lfs merge=lfs -text

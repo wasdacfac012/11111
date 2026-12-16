@@ -2,6 +2,8 @@
 
 ## Astra 单文件求解器
 
+**[下载 Astra626_All.zip（293 MB）](experiments/atlas/Astra626_All.zip?raw=true)** · Excel、CSV、源码、350 个模拟输入和历史输出。
+
 [626 版实验总表、逐次得分及 N87 测试数据](experiments/atlas/README.md)
 
 - [按 901.921 回传重新生成的 25 个模拟输入](experiments/feedback901921/inputs.zip) · [生成方法与校验](experiments/feedback901921/README.md)。新组每个输入的任务和矩阵均重新抽样。

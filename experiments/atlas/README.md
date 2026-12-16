@@ -1,5 +1,7 @@
 # 626 版模拟测试记录
 
+**[下载 Astra626_All.zip（293 MB）](Astra626_All.zip?raw=true)** · Excel、CSV、源码、350 个模拟输入和历史输出。
+
 [Excel 总表](Astra626.xlsx) · [全部 CSV](Astra626_CSV.zip) · [N87 最新模拟输入及输出](N87_latest_25.zip) · [N87 历史成绩及源码](N87_scores.zip)
 
 [版本列表](versions.csv) · [测试批次](batches.csv) · [输入特征](inputs.csv) · [N87 逐例](N87_cases.csv) · [提交对照模板](match.csv)
