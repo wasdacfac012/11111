@@ -2,6 +2,16 @@
 
 [L10 原版](l10.cpp) · [F1 提交版](f1.cpp) · [F2 提交版](f2.cpp) · [F3 提交版](f3.cpp) · [F1 可读版](AstraL10F1_readable.cpp) · [F2 可读版](AstraL10F2_readable.cpp) · [F3 可读版](AstraL10F3_readable.cpp) · [Excel](L10Fast.xlsx)
 
+## F2 单文件版
+
+[下载根目录的 AstraL10F2.cpp](../../AstraL10F2.cpp?raw=true) · [带注释版](AstraL10F2_readable.cpp)
+
+根目录的 F2 只在本次评测用的 f2.cpp 上新增 109 处换行，分开连写的条件和循环。LF 文件 62,459 字节，转换成 Windows CRLF 后为 63,600 字节。两份源码在 Linux GCC 14.2 下静态编译后的可执行文件逐字节一致。根目录版已通过 `-Wall -Wextra -Werror` 编译。原版 L10 保留在根目录。
+
+~~~sh
+g++ -std=gnu++23 -O2 -pipe -static -s -Wall -Wextra -Werror AstraL10F2.cpp -o solve
+~~~
+
 ## 限时评分
 
 固定输入分为 S02、S01 两组，各 25 例。对每个程序种子求 25 个原版 local_scorer 分数的总和，再平均三列。各组分开验收，较本次同组 L10 提高至少 1 分才晋级。
