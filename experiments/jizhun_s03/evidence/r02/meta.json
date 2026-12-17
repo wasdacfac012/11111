@@ -1,0 +1,50 @@
+{
+  "source_sha": "00580853286ae67e41e0c909a166ee7b8f515990cb1323984ccb75191fd02d70",
+  "manifest": "f313976b6b6e16cb5fc2ce407b72a733a78000bffbceb31c08bd01bf8eedbaaf",
+  "scorer_src": "b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e",
+  "binary_sha": "a42e14e5cfe0d838eb499b4aeab56d6bc7644f40814f743c7e552019d9708f8b",
+  "scorer_sha": "84f27bb8c0839034b96a1f1d521ea3d66d82b971492968654251470269714dea",
+  "seeds": [
+    20261208,
+    4018813,
+    7388503
+  ],
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "group": "S03",
+  "cases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "system": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43"
+}

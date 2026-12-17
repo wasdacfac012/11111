@@ -1,0 +1,8 @@
+/inputs/
+/scorer
+/local_scorer.cpp
+/bench_*
+/tr_*
+/timing/
+/records/
+/__pycache__/

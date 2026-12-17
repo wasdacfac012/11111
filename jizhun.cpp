@@ -138,15 +138,15 @@ auto first=[&](int x,int y){if((ys?cP[x]:cf[x])[y]||yS[x]>=zc[y])return INF;retu
 }ao+=D[bB[i][0]][bB[j][0]];
 }for(int u=0;u<=n;u++)for(int v=0;v<=n;v++){ac e=ys?zF[v][u]:zF[u][v];yB[u][v]=e.bj/yQ-e.ct*rho;
 }if(m>=5&&m<=25){auctions([&](int i,int j){return(ys?cf[j][i]:cf[i][j])||yS[i]+1>zc[j]||yS[j]>zc[i]+1?0.:yB[i][j];},.175,6,aX);
-for(int i=0;i<n;i++)for(int j=0;j<n;j++)yB[i][j]-=.46*(yN[0][i]+yN[1][j]);
+for(int i=0;i<n;i++)for(int j=0;j<n;j++)yB[i][j]-=0.46*(yN[0][i]+yN[1][j]);
 }static Xq A[zA][zA],Z[zA][zA],P[zA][zA];bool efit=m>=5&&m<=25;if(efit){Xq T=ys?.031:.023;
 auto sum=[&](Xq x,Xq y){Xq g=abs(x-y)/T;return max(x,y)+(g>20?0:T*log1p(exp(-g)));};auto tax=[&](int x,int y){return ba[x][y]*br*n*zh;};auto chance=[&](int p,int q){
 if((ys?cP[p]:cf[p])[q]||yS[p]+1>zc[q]||yS[q]>zc[p]+1)return -1e7;
-Xq c=tax(p,q)+tax(q,nx[p]);return n*yB[p][q]-c-(ys?.12:.13)-.11*min(c,.25);
+Xq c=tax(p,q)+tax(q,nx[p]);return n*yB[p][q]-c-(ys?0.13+.005:0.13)-.11*min(c,.25);
 };for(int i=0;i<m;i++)for(int j=0;j<i;j++)
 for(int a=int(bB[i].size())-1;a>=0;a--)for(int b=int(bB[j].size())-1;b>=0;b--){int u=bB[i][a],v=bB[j][b],x=nx[u],y=nx[v];Xq b1=tax(u,v),b2=tax(v,u);
 Xq f=sum(A[x][v]-b1,A[u][y]-b2);Xq g=sum(sum(Z[x][v]-b1,Z[u][y]-b2),Z[x][y]+sum(chance(u,v),chance(v,u)));A[u][v]=A[v][u]=f;Z[u][v]=Z[v][u]=g;
-P[u][v]=.46*(g-f-Z[x][v]+A[x][v])/n;P[v][u]=.46*(g-f-Z[u][y]+A[u][y])/n;
+P[u][v]=0.4600*(g-f-Z[x][v]+A[x][v])/n;P[v][u]=0.4600*(g-f-Z[u][y]+A[u][y])/n;
 }
 }struct End{Xq xL;int yf,bw;I64 aJ;};const End nil{-1e90,-1,n,0};struct State{unsigned short bm[96];uint64_t key;End top,alt;I64 add[25];Xq zk[25];
 };auto update=[&](State& t,int zQ,int old){if(!efit)return;for(int j=0;j<m;j++){int u=t.bm[j];auto zR=[&](int v){return min(ba[u][v],aB+1);};if(zQ==-1||zQ==j){
@@ -158,9 +158,12 @@ t.add[j]=0;t.zk[j]=0;for(int r=0;r<m;r++){int v=t.bm[r];t.add[j]+=zR(v);t.zk[j]+
 };struct Item{uint64_t key;End top,alt;int src,i;Xq bF;};struct Record{int yf,u;};vector<Record>hist;hist.reserve(2*dj*n);
 State first{};first.alt=nil;first.top={0,-1,n,ao};for(int i=0;i<m;i++)first.bm[i]=bB[i][0];update(first,-1,n);vector<State>bx(1,first),bi;
 int size=1;while(size<2*m*dj)size*=2;struct Slot{uint64_t key;int cL,zp;};vector<Slot>xD(size,{0,-1,0});vector<Item>buf;buf.reserve(m*dj);
-uint64_t hashval[zA],cD=67438199;for(int i=0;i<n;i++){cD^=cD<<13;cD^=cD>>7;cD^=cD<<17;hashval[i]=cD;}Xq unit=zh*br;Xq av[zA];
+uint64_t hashval[zA],cD=67438199;for(int i=0;i<n;i++){cD^=cD<<13;cD^=cD>>7;cD^=cD<<17;hashval[i]=cD;}Xq unit=zh*br;int initial=dj;Xq launch=yy(),cutoff=-1e50;Xq av[zA];
 for(int u=0;u<n;u++)av[u]=log(yp[u])*yZ/n;
-for(int k=0;k<n;k++){if(yy()>aX)return;buf.clear();for(int s=0;s<int(bx.size());s++){const auto& p=bx[s];auto a=p.bm;
+for(int k=0;k<n;k++){Xq now=yy();if(now>aX)return;
+if(k>=24&&(k&7)==0&&now>launch){
+Xq speed=(aX-now)*k/((now-launch)*(n-k));dj=min(dj,max(16,int(initial*clamp(speed*.88,.025,1.))));}
+buf.clear();for(int s=0;s<int(bx.size());s++){const auto& p=bx[s];auto a=p.bm;
 int bg=-1;for(int i=0;i<m;i++)if(a[i]!=n&&zc[a[i]]<=k){if(bg!=-1||zc[a[i]]<k){bg=-2;break;}bg=i;
 }if(bg==-2)continue;for(int i=bg<0?0:bg;i<(bg<0?m:bg+1);i++){int u=a[i];if(u==n||yS[u]>k)continue;bool ok=true;
 for(int v:(ys?cd[u]:ye[u]))if(yp[a[id[v]]]>=yp[v]){ok=false;break;}
@@ -169,14 +172,18 @@ I64 c=0;Xq hold=0;if(efit)c=p.add[i],hold=p.zk[i];
 else for(int j=0;j<m;j++)c+=ba[u][a[j]];
 Xq x=p.top.aJ+c<=aB?p.top.xL+yB[p.top.bw][u]:-1e90;Xq y=p.alt.aJ+c<=aB?p.alt.xL+yB[p.alt.bw][u]:-1e90;
 if(max(x,y)<-1e80)continue;
-const auto &q=x>=y?p.top:p.alt;End e{max(x,y)-c*unit+av[u]-hold,q.yf,u,q.aJ+c};uint64_t key=p.key^hashval[u];int h=key&(size-1);
+const auto &q=x>=y?p.top:p.alt;End e{max(x,y)-c*unit+av[u]-hold,q.yf,u,q.aJ+c};if(k>12&&k<n-12&&e.xL<cutoff)continue;
+uint64_t key=p.key^hashval[u];int h=key&(size-1);
 while(xD[h].cL==k&&xD[h].key!=key)h=(h+1)&(size-1);
 if(xD[h].cL!=k){xD[h]={key,k,int(buf.size())};buf.push_back({key,e,nil,s,i,e.xL});
 }else{auto& b=buf[xD[h].zp];if(e.xL>b.top.xL){b.alt=b.top;b.top=e;b.bF=e.xL;}else if(e.xL>b.alt.xL)b.alt=e;
 }
 }
-}if(buf.empty())return;if(int(buf.size())>dj){nth_element(buf.begin(),buf.begin()+dj,buf.end(),[](auto&a,auto&b){return a.bF>b.bF;});buf.resize(dj);
-}bi.resize(buf.size());for(int j=0;j<int(buf.size());j++){auto& b=buf[j];auto& t=bi[j];t=bx[b.src];t.key=b.key;int old=t.bm[b.i];t.bm[b.i]=nx[old];update(t,b.i,old);
+}if(buf.empty())return;if(int(buf.size())>dj){nth_element(buf.begin(),buf.begin()+dj,buf.end(),[](auto&a,auto&b){return a.bF>b.bF;});
+Xq next=buf[dj].bF;
+cutoff=next-0.15/n;buf.resize(dj);
+}else cutoff=-1e50;
+bi.resize(buf.size());for(int j=0;j<int(buf.size());j++){auto& b=buf[j];auto& t=bi[j];t=bx[b.src];t.key=b.key;int old=t.bm[b.i];t.bm[b.i]=nx[old];update(t,b.i,old);
 t.top=b.top;t.alt=b.alt;for(auto e:{&t.top,&t.alt})if(e->xL>-1e80){hist.push_back({e->yf,e->bw});e->yf=hist.size()-1;
 }
 }bx.swap(bi);
@@ -186,8 +193,9 @@ t.top=b.top;t.alt=b.alt;for(auto e:{&t.top,&t.alt})if(e->xL>-1e80){hist.push_bac
 if(smallProblem())return true;
 Seq bT=cover();Seq yL(n,-1),cw;for(int u=0;u<n;++u){if(bT[u]<0)cw.push_back(u);else yL[bT[u]]=u;
 }if(cw.size()==1)return au.aw<=aB;if(cw.size()==3&&weave(cw,yL))return true;int cH=0;for(int u=0;u<n;u++)cH+=Hi[u]-Lo[u];
-if(cw.size()>=4&&int(cw.size())<=min(96,max(24,n/6))&&cH>60*n){int m=cw.size();int dj=min({9000,41000/m,975000/(m*m)});for(int z=0;z<3&&yy()<1.6;z++){
-braid(cw,yL,z?dj:dj/3,z==2?1.1:1.,2.35,z==1,z==1?.15:z==2?.09:.045);
+if(cw.size()>=4&&int(cw.size())<=min(96,max(24,n/6))&&cH>60*n){int m=cw.size();int dj=min({14500,193000/m,3400000/(m*m)});for(int z=0;z<2&&yy()<3.84-.25;z++){
+int widths[]={100,60};double pre[]={0.052,0.08},cost[]={1.0,1.04};
+braid(cw,yL,dj*widths[z]/100,cost[z],3.84,z%2,pre[z]);
 }
 }if(cw.size()==2){Seq bB[2];for(int s=0;s<2;++s)
 for(int u=cw[s];u>=0;u=yL[u])bB[s].push_back(u);
@@ -338,12 +346,15 @@ I64 aQ=0;if(!be){aQ=bf(cg[b]-cg[a],cg[d]-cg[b]);if(b!=c)aQ+=bf(cg[c]-cg[b],cg[d]
 if(b==c)z+=yb[v][x]-yb[y][u];else{int f=xA[b],l=xA[c-1];z+=I64(yb[v][f])+yb[l][x]-yb[y][f]-yb[l][u];
 }ac aU{int((z+4096)>>13),int((z+4096)&8191)-4096};Xq zR=aQ*br+rho*aU.ct;if(aw>aB||value.aw>aB)
 zR+=yR*br*(max(0LL,aw-aB)-max(0LL,value.aw-aB));
-if(zb)yX=xG*log(zb);
-int ao=Q+value.aj.bj;Xq bk=0;if(aU.bj){if(ao>0&&ao+aU.bj>0){Xq r=Xq(aU.bj)/ao;
+int ao=Q+value.aj.bj;Xq bk=0;
+if(aU.bj&&ao>0&&ao+aU.bj>0){Xq r=Xq(aU.bj)/ao;
+if(zb){int exp=int(bit_cast<uint64_t>(zb)>>52)-1023;
+if(r-zR<=xG*(.694*exp))return -1e50;
+yX=xG*log(zb);}
 if(r-zR<=yX)return zb?-1e50:yX;
 bk=log1p(r);
-}else bk=aU.bj>0?250.:-250.;
-}Xq zZ=bk-zR;if(zZ<=yX||(!knownLegal&&!legal(m)))return zb?-1e50:yX;da={aw,value.aj+aU};return zZ;
+}else{if(zb)yX=xG*log(zb);if(aU.bj)bk=aU.bj>0?250.:-250.;}
+Xq zZ=bk-zR;if(zZ<=yX||(!knownLegal&&!legal(m)))return zb?-1e50:yX;da={aw,value.aj+aU};return zZ;
 }void zr(const ag& src,ae m,zB da){auto[a,b,c,d]=m;xA.resize(n);const int*y=src.xA.data();int*x=xA.data();memcpy(x,y,a*sizeof(*x));memcpy(x+a,y+c,(d-c)*sizeof(*x));
 if(c>b)memcpy(x+a+d-c,y+b,(c-b)*sizeof(*x));
 memcpy(x+a+d-b,y+a,(b-a)*sizeof(*x));memcpy(x+d,y+d,(n-d)*sizeof(*x));memcpy(yd,src.yd,n*sizeof(*yd));
@@ -374,14 +385,14 @@ Xq yQ=max(1.,Q+88000.*(n-1));if(au.aw<=aB)yQ=max(yQ*.8,Xq(Q+au.aj.bj));Seq s=cY;
 sort(s.begin(),s.end(),[](int i,int j){return bf(zu[i],zu[j])>0;});int loc[zA];ad cum[zA];for(int i=0;i<n;i++){loc[s[i]]=i;cum[i+1]=cum[i]+zu[s[i]];}
 static float yV[zA][zA];for(int i=0;i<n;i++)for(int j=0;j<n;j++){Xq z=rho*zF[i][j].ct-zF[i][j].bj/yQ;if(!be){
 ad p=zu[i]+zu[j];int a=min(loc[i],loc[j]),b=max(loc[i],loc[j]);int l=a+1,h=b;while(l<h){int k=(l+h)/2;if(bf(zu[s[k]],p)>0)l=k+1;else h=k;
-}I64 d=bf(zu[s[a]],cum[l]-cum[a+1])+bf(cum[b]-cum[l],zu[s[b]]);if(loc[i]>loc[j])d+=bf(zu[j],zu[i]);z+=d*br*.95*rate;
+}I64 d=bf(zu[s[a]],cum[l]-cum[a+1])+bf(cum[b]-cum[l],zu[s[b]]);if(loc[i]>loc[j])d+=bf(zu[j],zu[i]);z+=d*br*.98*rate;
 }yV[i][j]=z;
 }if(pr){auctions([&](int i,int j){return cf[i][j]||Hi[i]+1<Lo[j]||Lo[i]+1>Hi[j]||(cP[i]&cf[j]).any()?0.:-Xq(yV[i][j]);},be?.34:.64,15,yy()+.062);
 for(int i=0;i<n;i++)for(int j=0;j<n;j++)yV[i][j]+=.82*(yN[0][i]+yN[1][j]);
 }for(int u=0;u<n;++u)for(bool zI:{false,true}){vector<pair<Xq,int>>cm;for(int v=0;v<n;++v)if(u!=v){int i=zI?v:u,j=zI?u:v;
 if(cf[i][j]||Hi[i]+1<Lo[j]||Lo[i]+1>Hi[j]||(cP[i]&cf[j]).any())continue;
 cm.emplace_back(yV[i][j],v);
-}int count=min(18,int(cm.size()));partial_sort(cm.begin(),cm.begin()+count,cm.end());auto& list=zI?inE[u]:bP[u];list.clear();
+}int count=min(be?23:18,int(cm.size()));partial_sort(cm.begin(),cm.begin()+count,cm.end());auto& list=zI?inE[u]:bP[u];list.clear();
 for(int k=0;k<count;k++)list.push_back(cm[k].second);
 }
 }ae propose(const ag& bW){int i=yu(n),j=0;unsigned bt=yu(16);if(bt<8){int u=bW.xA[i];bool ys=bt&1;const auto& wanted=ys?inE[u]:bP[u];if(wanted.empty())return{};
@@ -455,8 +466,8 @@ struct Trace{int u,ci;};struct End{Xq cA;int u,ci;};struct Group{aa bE;End aq,bO
 zo.reserve(2*dj*n);vector<Group>yW,yL;const End empty{-1e80,n,-1};yW.push_back({(aa(1)<<ck)-1,{0,n,-1},empty});int size=1;while(size<dj*(4*ck+8))size*=2;
 vector<int>slot(size,-1),cL(size,-1);vector<aa>keys(size);yL.reserve(dj*(ck+2));vector<af>net;vector<ab>aj;struct Proposal{int from,u,aF;};vector<Proposal>list;
 vector<int>yz;int zK=0;if(optimize){net.reserve(n*dj+1);net.push_back({0,INF,0,0});aj.reserve(min(650000,n*dj*4));list.reserve(dj*(ck+2));yz.resize(dj*(ck+2)+1);
-}const Xq unit=(cr?-1.:1.)*n*zh*br;for(int k=0;k<n;++k){if((k&3)==0&&yy()>=aX)return{};int zy=k-ck,yt=min(n-1,k+ck);aa bH[64]={},aO[64]={},released=0;
-aa full=(aa(1)<<(yt-zy+1))-1;for(int j=max(zy,0);j<=yt;++j){int u=ref[j],p=j-zy;if(rel[u]<=k)released|=aa(1)<<p;aO[max(0,zc[u]-k)]|=aa(1)<<p;
+}const Xq unit=(cr?-1.:1.)*n*zh*br;for(int k=0;k<n;++k){if((k&3)==0&&yy()>=aX)return{};int zy=k-ck,yt=min(n-1,k+ck);aa bH[64]={},aO[64]={},released=0,nextOK=0;
+aa full=(aa(1)<<(yt-zy+1))-1;for(int j=max(zy,0);j<=yt;++j){int u=ref[j],p=j-zy;if(rel[u]<=k+1)nextOK|=aa(1)<<p;if(rel[u]<=k)released|=aa(1)<<p;aO[max(0,zc[u]-k)]|=aa(1)<<p;
 for(int a:(cr?cd[u]:ye[u]))
 if(loc[a]>=zy)bH[p]|=aa(1)<<(loc[a]-zy);
 }int dueAt[64],events=0;for(int d=0;d<ck;d++){if(aO[d])dueAt[events++]=d;if(d)aO[d]|=aO[d-1];
@@ -467,14 +478,14 @@ Xq q=cn[u*(n+1)+v];if(j>yt)far=max(far,q);else a[m++]={q,j-zy};
 }a[m++]={far,63};sort(a,a+m,greater<>());
 }for(const Group& g:yW){aa yq=full&~g.bE;aa ah=yq&released;if(!(g.bE&1))ah&=1;for(int ev=0;ev<events&&ah;++ev){int d=dueAt[ev];aa yc=yq&aO[d];
 if(__builtin_popcountll(yc)>=d+1){ah&=yc;break;}
-}if(!ah)continue;Xq bY[64]={},future=0;if(yE)for(aa x=yq;x;x&=x-1){int i=countr_zero(x);auto t=alt[i];while(g.bE>>t->second&1)++t;auto[value,j]=*t++;future+=value;
-while(g.bE>>t->second&1)++t;
-bY[j]+=value-t->first;if((ah>>i&1)&&k<n-1){auto b=alt[i];while(b->second!=63){int h=b->second;
-if((yq>>h&1)&&rel[ref[zy+h]]<=k+1&&!(bH[h]&yq&~(aa(1)<<i)))break;
+}if(!ah)continue;Xq bY[64]={},future=0;if(yE){aa soon=yq&nextOK;for(aa x=yq;x;x&=x-1){int i=countr_zero(x);auto t=alt[i];while(g.bE>>t->second&1)++t;auto[value,j]=*t++;future+=value;
+auto b=t-1;if(ah>>j&1){while(g.bE>>t->second&1)++t;
+bY[j]+=value-t->first;}if((ah>>i&1)&&k<n-1){aa rest=yq^(aa(1)<<i);while(b->second!=63){int h=b->second;
+if((soon>>h&1)&&!(bH[h]&rest))break;
 ++b;
 }bY[i]+=.78*(value-b->first);
 }
-}const Xq*a=&cn[g.aq.u*(n+1)];const Xq*b=&cn[g.bO.u*(n+1)];ad crossed;while(ah){int p=__builtin_ctzll(yq);int u=ref[zy+p];aa bit=aa(1)<<p;yq^=bit;if(ah&bit){ah^=bit;
+}}const Xq*a=&cn[g.aq.u*(n+1)];const Xq*b=&cn[g.bO.u*(n+1)];ad crossed;while(ah){int p=__builtin_ctzll(yq);int u=ref[zy+p];aa bit=aa(1)<<p;yq^=bit;if(ah&bit){ah^=bit;
 if(!(bH[p]&~g.bE)){Xq s=g.aq.cA+a[u],t=g.bO.cA+b[u];Xq value=max(s,t)-unit*bf(crossed,zu[u]);if(k==n-1)value+=cn[u*(n+1)+n];End end{value,u,s>=t?g.aq.ci:g.bO.ci};
 aa aF=(g.bE|bit)>>1;int h=int((aF*11995408973635179863ULL)>>(64-__builtin_ctz(size)));while(cL[h]==k&&keys[h]!=aF)h=(h+1)&(size-1);if(cL[h]!=k){cL[h]=k;keys[h]=aF;
 slot[h]=int(yL.size());yL.push_back({aF,end,empty,value+yE*(future-bY[p])});
@@ -551,22 +562,23 @@ Xq denom=1./max(1,Q+au.aj.bj);Xq out[zA]={},in[zA]={};auto w=[&](int u,int v){ac
 };for(int i=0;i<n;i++){if(!bP[i].empty())out[i]=w(i,bP[i][0]);if(!inE[i].empty())in[i]=w(inE[i][0],i);
 }if(pr)for(int i=0;i<n;i++){out[i]=.095*out[i]+1.81*yN[0][i];in[i]=.095*in[i]+1.81*yN[1][i];
 }auto bD=[&](int u,int v){return zq[u][v].zm;};int cH=0;for(int i=0;i<n;i++)cH+=Hi[i]-Lo[i];bool narrow=cH<n*100&&(!be||cH<60*n);
-int yl=0;for(int i=0;i<n;i++)yl+=ye[i].empty();bool yw=!be&&!bh&&yl*7>=n;Xq yQ=bn/n;int cE[zA]={},turn=0;Seq yW=zE;Xq yf=au.df();
+int yl=0;for(int i=0;i<n;i++)yl+=ye[i].empty();bool yw=!be&&!bh&&yl*7>=n;Xq yQ=(rate>1?.093:bn)/n;int cE[zA]={},turn=0;Seq yW=zE;Xq yf=au.df();
 for(int i=0;i<=n;i++)for(int j=0;j<=n;j++){Xq t=w(i,j);zq[i][j]={float(t),0,i==n||j==n?0.:.5*(out[i]+in[j])-t};
 }static float yO[zA][zA];vector<pair<int,int>>xJ;auto cZ=[&](const Seq& a){Xq p=0;for(int j=1;j<n;j++)p+=yO[a[j-1]][a[j]];return p;
 };auto reset=[&](){for(auto[u,v]:xJ){yO[u][v]=0;zq[u][v].c=w(u,v);}xJ.clear();
-};auto bump=[&](int k){int u=yW[k-1],v=yW[k];if(!yO[u][v])xJ.push_back({u,v});yO[u][v]+=.064/n;zq[u][v].c=w(u,v)-yO[u][v];
-};Xq drift=.029/n,wgt[4]={1,1,1,1};int cK=0,ai=6;ag cv(zE),r;Xq bR=0;while(yy()<cO){Xq rent=0;if(rate>1){yf=cv.value.df()-bR;
-rent=(rate-1)*br*clamp(6.2*(cO-yy())/(cO-begin)-.54,0.,1.);
+};auto bump=[&](int k){int u=yW[k-1],v=yW[k];if(!yO[u][v])xJ.push_back({u,v});yO[u][v]+=(be?.083:bh?.045:.064)/n;zq[u][v].c=w(u,v)-yO[u][v];
+};Xq drift=(be?.064:bh?.023:.029)/n,wgt[4]={1,1,1,1};int cap=be?790:bh?600:340,delay=be?15:bh?8:21;int cK=0,ai=6;ag cv(zE),r;Xq bR=0;while(yy()<cO){Xq rent=0;if(rate>1){yf=cv.value.df()-bR;
+rent=(rate-1)*br*clamp(6.2*(cO-yy())/(cO-begin)-0.54,0.,1.);
 }Xq bS=bR,yM=0;Seq az;Xq bC=-1e90;Xq as=au.df();++db;++cL;int op=0;Xq ticket=cu()*accumulate(wgt,wgt+4,0.);while(op<3&&(ticket-=wgt[op])>0)op++;int aS=4+yu(ai);
 Xq credit=db%5==0?.25:db%5==1?.76:.56;Xq floorGap=(db%3==0?.28:.43)/n;bool aH=yu(2);Xq xG=yQ*(.3+cu())*(1.25-.82*(yy()-begin)/(cO-begin));bool focus=db%6==0;
+if((bh||be)&&yu(10)<(bh?4:2))op=1;
 int cut=yu(n+1);if(op==0&&cut){auto& list=bP[cv.at(cut-1)];if(!list.empty())cut=cv.yd[list[yu(min(7,int(list.size())))]];
 }if(op==3){int l=min(n-1,aS);cut=yu(n+1-l);if(yu(2))cut+=l;
-}for(int z=op==1?2+yu(14):0;z>0;--z){int k=1+yu(n-1);if(bD(cv.at(k-1),cv.at(k))>bD(cv.at(cut-1),cv.at(cut)))cut=k;
+}for(int z=op==1?(bh?4+yu(28):2+yu(14)):0;z>0;--z){int k=1+yu(n-1);if(bD(cv.at(k-1),cv.at(k))>bD(cv.at(cut-1),cv.at(cut)))cut=k;
 }bool beam=rate>1||((yw||!narrow)&&yu(be?24:10));if(beam){struct Item{ag r;int yc;Xq yR;
 };struct Pick{ae m;zB v;int yL,who,u,vv;Xq cA,tax;
-};static Item pool[2][7];Item*bx=pool[0],*yi=pool[1];int zC=1;bx[0].yc=cut;bx[0].yR=bR;Xq zv=.82+.17*cu();int zL=3+yu(5);for(int z=0;z<min(aS,17)&&yy()<cO;z++){
-Pick top[10];int num=0;Xq yX=yf-.24/n;Xq zO=au.df();for(int j=0;j<zC;j++){auto& bI=bx[j];auto& p=z?bI.r:cv;int k=bI.yc;zq[p.at(k-1)][p.at(k)].yH=cL;
+};static Item pool[2][9];Item*bx=pool[0],*yi=pool[1];int zC=1;bx[0].yc=cut;bx[0].yR=bR;Xq zv=.82+.17*cu();int zL=bh&&!be?6+yu(4):3+yu(5);for(int z=0;z<min(aS,bh?21:17)&&yy()<cO;z++){
+Pick top[10];int num=0;Xq yX=yf-(be?.37:.24)/n;Xq zO=au.df();for(int j=0;j<zC;j++){auto& bI=bx[j];auto& p=z?bI.r:cv;int k=bI.yc;zq[p.at(k-1)][p.at(k)].yH=cL;
 Xq ao=p.value.df()-bI.yR;auto zf=[&](auto item){constexpr int bG=decltype(item)::value;auto zH=[&](int a,int b,int d,int u,int v,I64 aQ,Xq xL){if(xL+.3*xG<=yX)return;
 xL+=.3*xG*cu();if(xL<=yX)return;int yd=num;for(int r=0;r<num;r++)if(top[r].u==u&&top[r].vv==v){yd=r;break;}if(yd<num&&xL<=top[yd].cA)return;
 int l=p.at(a-1),x=p.xA[a],m=p.xA[b-1],y=p.xA[b],h=p.xA[d-1],t=p.at(d);ae mv{a,b,b,d};zB tsol;if(bG!=1&&!p.legal(mv))return;
@@ -574,27 +586,41 @@ tsol={p.value.aw+aQ,p.value.aj+zF[l][y]+zF[m][t]+zF[h][x]-zF[l][x]-zF[m][y]-zF[h
 Xq pen=bI.yR+yO[l][y]+yO[m][t]+yO[h][x]-yO[l][x]-yO[m][y]-yO[h][t];if(yd==num)num=min(num+1,zL);while(yd&&top[yd-1].cA<xL){top[yd]=top[yd-1];yd--;}
 top[yd]={mv,tsol,u==l?a:u==m?d:a+d-b,j,u,v,xL,pen};if(num==zL)yX=top[num-1].cA;
 };auto push=[&](int a,int b,int d)__attribute__((always_inline)){if(a<0||d>n||a>=b||b>=d)return;if constexpr(bG!=1)if(a+d-b>Hi[p.xA[a]]||Lo[p.xA[b]]>a)return;
-int l=p.at(a-1),x=p.xA[a],m=p.xA[b-1],y=p.xA[b],h=p.xA[d-1],t=p.at(d);int u=k==a?m:k==d?l:h,v=k==a?t:k==d?y:x;if(db%4){
-auto update=[&](int i,int j){if(bD(i,j)>bD(u,v))u=i,v=j;};update(l,y);update(m,t);update(h,x);
-}if(zq[u][v].yH==cL)return;I64 aQ=bG==0?0:bf(p.cg[b]-p.cg[a],p.cg[d]-p.cg[b]);if(bG&&p.value.aw+aQ>aB)return;
-Xq q=ao+zq[l][y].c+zq[m][t].c+zq[h][x].c-zq[l][x].c-zq[m][y].c-zq[h][t].c-aQ*br;Xq xL=q+zv*bD(u,v)-rent*(p.value.aw+aQ-cv.value.aw);zH(a,b,d,u,v,aQ,xL);
+I64 aQ=bG==0?0:bf(p.cg[b]-p.cg[a],p.cg[d]-p.cg[b]);if(bG&&p.value.aw+aQ>aB)return;
+int l=p.at(a-1),x=p.xA[a],m=p.xA[b-1],y=p.xA[b],h=p.xA[d-1],t=p.at(d);auto& left=zq[l][y];auto& right=zq[m][t];auto& mid=zq[h][x];
+Xq g=k==a?right.zm:k==d?left.zm:mid.zm;
+Xq best=db%4?max(max(left.zm,right.zm),mid.zm):g;
+Xq q=ao+left.c+right.c+mid.c-zq[l][x].c-zq[m][y].c-zq[h][t].c-aQ*br;
+Xq xL=q+zv*best-rent*(p.value.aw+aQ-cv.value.aw);
+if(xL+.3*xG<=yX)return;
+int u=k==a?m:k==d?l:h,v=k==a?t:k==d?y:x;
+if(best>g){if(left.zm==best)u=l,v=y;else if(right.zm==best)u=m,v=t;else u=h,v=x;}
+if(zq[u][v].yH!=cL)zH(a,b,d,u,v,aQ,xL);
 };if constexpr(bG<2){int a[50],b[50],A=0,B=0;bitset<zA>F,G;F.set(k);G.set(k);auto add=[&](int i,bool zy){if(i<0||i>n)return;if(zy&&!F[i])a[A++]=i,F.set(i);
 if(!zy&&!G[i])b[B++]=i,G.set(i);
 };int h=z?4:7;for(int s=-h;s<=h;s++)add(k+s,true),add(k+s,false);int l=A,r=B;if(k)for(int v:bP[p.xA[k-1]]){add(p.yd[v],true);if(A-l>=(bG==0?(z?9:16):z?10:15))break;
 }if(k<n)for(int v:inE[p.xA[k]]){add(1+p.yd[v],false);if(B-r>=(bG==0?(z?9:16):z?10:15))break;
-}struct Side{int i,l,r;float old,bi;ad off;
+}const bool weak=bG==0||db%4!=0;struct Side{int i,l,r;float old,bi;int mark;Xq gap;ad off;
 };int bw=p.at(k-1),bm=p.at(k);float old=zq[bw][bm].c;auto load=[&](int i,bool zy){int l=p.at(i-1),r=p.at(i);
-return Side{i,l,r,zq[l][r].c,zy?zq[bw][r].c:zq[l][bm].c,p.cg[i]-p.cg[k]};
-};auto xH=[&](const Side& L,const Side& R)__attribute__((always_inline)){int i=L.i,jj=R.i;int a,b,d;if(k<i&&i<jj)a=k,b=i,d=jj;else if(i<jj&&jj<k)a=i,b=jj,d=k;
+auto& edge=zy?zq[bw][r]:zq[l][bm];return Side{i,l,r,zq[l][r].c,edge.c,edge.yH,edge.zm,bG?p.cg[i]-p.cg[k]:ad{}};
+};auto xH=[&]<int mode=0>(const Side& L,const Side& R)__attribute__((always_inline)){int i=L.i,jj=R.i;int a,b,d;if constexpr(mode==1){a=i;b=jj;d=k;}else if constexpr(mode==2){a=jj;b=k;d=i;}
+else if constexpr(mode==3){a=k;b=i;d=jj;}else if(k<i&&i<jj)a=k,b=i,d=jj;else if(i<jj&&jj<k)a=i,b=jj,d=k;
 else if(jj<k&&k<i)a=jj,b=k,d=i;else return;
 if constexpr(bG==0)if(a+d-b>Hi[p.xA[a]]||Lo[p.xA[b]]>a)return;
+if(weak&&(L.mark==cL||R.mark==cL))return;
 auto& e=zq[L.l][R.r];if(e.yH==cL)return;I64 aQ=0;
 if constexpr(bG==1){aQ=bf(L.off,R.off);if(p.value.aw+aQ>aB)return;
 }Xq q;if(a==k)q=ao+L.bi+e.c+R.bi-old-L.old-R.old;else if(d==k)q=ao+e.c+R.bi+L.bi-L.old-R.old-old;else q=ao+R.bi+L.bi+e.c-R.old-old-L.old;q-=aQ*br;
-Xq xL=q+zv*e.zm-rent*(p.value.aw+aQ-cv.value.aw);int u=L.l,v=R.r;if(bG==0||db%4!=0){auto& x=zq[bw][L.r];auto& y=zq[R.l][bm];if(x.yH==cL||y.yH==cL)return;
-if(x.zm>e.zm&&x.zm>y.zm)u=bw,v=L.r,xL+=zv*(x.zm-e.zm);else if(y.zm>e.zm)u=R.l,v=bm,xL+=zv*(y.zm-e.zm);
-}if(xL+.3*xG>yX)zH(a,b,d,u,v,aQ,xL);
-};Side zy[50],yt[50];for(int y=0;y<B;y++)yt[y]=load(b[y],false);for(int x=0;x<A;x++){zy[x]=load(a[x],true);for(int y=0;y<B;y++)xH(zy[x],yt[y]);
+Xq xL=q+zv*e.zm;if constexpr(bG)if(rent)xL-=rent*(p.value.aw+aQ-cv.value.aw);
+Xq gap=weak?max(L.gap,R.gap):e.zm;
+if(gap>e.zm)xL+=zv*(gap-e.zm);
+if(xL+.3*xG<=yX)[[likely]]return;
+int u=L.l,v=R.r;if(gap>e.zm){if(L.gap>R.gap)u=bw,v=L.r;else u=R.l,v=bm;}
+zH(a,b,d,u,v,aQ,xL);
+};Side zy[50],yt[50];for(int y=0;y<B;y++)yt[y]=load(b[y],false);int first=min(k,h);
+for(int x=0;x<A;x++){int i=a[x];zy[x]=load(i,true);if(weak&&zy[x].mark==cL)continue;
+if(i<k){for(int y=max(0,i-k+first+1);y<first;y++)xH.template operator()<1>(zy[x],yt[y]);for(int y=r;y<B;y++)xH(zy[x],yt[y]);}
+else{for(int y=0;y<first;y++)xH.template operator()<2>(zy[x],yt[y]);for(int y=min(r,first+i-k);y<r;y++)xH.template operator()<3>(zy[x],yt[y]);for(int y=r;y<B;y++)xH(zy[x],yt[y]);}
 }if(bG==0||db%4!=0){for(int x=0;x<(bG?A:l);x++){int w=bG?(z?5:9):(z?9:16);for(int v:bP[zy[x].l]){int i=p.yd[v];if(!G[i])xH(zy[x],load(i,false));if(!--w)break;
 }
 }for(int y=0;y<(bG?B:r);y++){int w=bG?(z?5:9):(z?9:16);for(int v:inE[yt[y].r]){int i=p.yd[v]+1;if(!F[i])xH(load(i,true),yt[y]);if(!--w)break;
@@ -614,9 +640,11 @@ if(!--cnt)break;
 };if(yw&&db%9){int yk=z?(z<3?5:4):8;auto ze=[&](int a,int b,int c,int d){int l=p.at(a-1),x=p.xA[a],m=p.xA[b-1],f=p.xA[b],w=p.xA[c-1],y=p.xA[c],r=p.xA[d-1],t=p.at(d);
 int sh=(d-c)-(b-a);if(sh<0&&(Lo[f]>b+sh||Lo[w]>c-1+sh))return;if(sh>0&&(Hi[f]<b+sh||Hi[w]<c-1+sh))return;
 I64 aQ=bf(p.cg[b]-p.cg[a],p.cg[d]-p.cg[b])+bf(p.cg[c]-p.cg[b],p.cg[d]-p.cg[c]);if(p.value.aw+aQ>aB)return;
-Xq xL=ao+zq[l][y].c+zq[w][x].c+zq[m][t].c+zq[r][f].c-zq[l][x].c-zq[m][f].c-zq[w][y].c-zq[r][t].c-aQ*br-rent*(p.value.aw+aQ-cv.value.aw);int yL=a,u=l,v=y;Xq g=bD(l,y);
-auto update=[&](int i,int j,int zp){Xq h=bD(i,j);if(h>g)u=i,v=j,yL=zp,g=h;
-};update(w,x,c+sh);update(m,t,d);update(r,f,b+sh);xL+=zv*g;if(xL+xG*.27<=yX||zq[u][v].yH==cL)return;xL+=xG*.27*cu();if(xL<=yX)return;int yd=num;
+Xq xL=ao+zq[l][y].c+zq[w][x].c+zq[m][t].c+zq[r][f].c-zq[l][x].c-zq[m][f].c-zq[w][y].c-zq[r][t].c-aQ*br-rent*(p.value.aw+aQ-cv.value.aw);Xq g=max(max(bD(l,y),bD(w,x)),max(bD(m,t),bD(r,f)));
+xL+=zv*g;if(xL+xG*.27<=yX)return;
+int yL=a,u=l,v=y;if(g>bD(l,y)){if(g==bD(w,x))u=w,v=x,yL=c+sh;else if(g==bD(m,t))u=m,v=t,yL=d;else u=r,v=f,yL=b+sh;}
+if(zq[u][v].yH==cL)return;
+xL+=xG*.27*cu();if(xL<=yX)return;int yd=num;
 for(int q=0;q<num;q++)if(top[q].u==u&&top[q].vv==v){yd=q;break;}
 if(yd<num&&top[yd].cA>=xL)return;
 ae mv{a,b,c,d};if(sh>0){
@@ -650,7 +678,7 @@ for(int t=2;t<=(z?3:7);t++){if(k>=t)cb(k-t);if(k+t<=n)cb(k+t);
 }
 }if(be)zf(integral_constant<int,0>{});else if(bh)zf(integral_constant<int,1>{});else zf(integral_constant<int,2>{});
 }if(!num)break;zC=num;for(int j=0;j<num;j++){auto& p=top[j];auto& item=yi[j];item.yc=p.yL;item.yR=p.tax;auto& row=item.r;row.zr(z?bx[p.who].r:cv,p.m,p.v);
-Xq cA=p.v.df()-p.tax-rent*(p.v.aw-cv.value.aw);if(cA>max(bC,yf-.16/n)){bC=cA;az=row.xA;yM=p.tax;}
+Xq cA=p.v.df()-p.tax-rent*(p.v.aw-cv.value.aw);if(cA>max(bC,yf-(be?.24:.16)/n)){bC=cA;az=row.xA;yM=p.tax;}
 }if(au.df()>as+1e-12)break;swap(bx,yi);
 }
 }else{r=cv;r.zN=aB+aB/800;r.yR=3;for(int t=0;t<aS&&yy()<cO;t++){ae aq{};zB da;Xq bo=-1e9,aM=-(t?.62:.48)/n;int yL=-1;Xq ci=-1e9,bO=-1e9,cV=-1e9;
@@ -691,9 +719,9 @@ if(au.df()>as+1e-12){break;}if(t>=1&&r.value.aw<=aB&&r.value.df()-bS>bC&&r.value
 }if(r.value.df()<as-1./n)break;cut=yL;
 }
 }if(!bh&&db%87==0)aI(zE,beam?cv.xA:r.xA,yu(2),cO);bool win=au.df()>as+1e-12;if(win){cK=0;ai=max(6,ai-2);}else if(++cK%84==0)ai=min(19,ai+3);
-wgt[op]=.98*wgt[op]+.02*(win?12:bC>yf?2:.28);if(win||cK>=340){if(cK>=340||xJ.size()>30)reset();cK=0;yW=zE;cv=ag(zE);bR=cZ(zE);yf=au.df()-bR;
-}else if(bC+yM>as-.86/n&&bC>yf+drift*log(cu())){yW=move(az);yf=bC;bR=yM;cv=ag(yW);
-}if(cK&&cK%21==0){for(int z=0;z<1+ai/7;z++){int k=1;Xq aq=-1e9;for(int x=0;x<25;x++){int j=1+yu(n-1),u=yW[j-1],v=yW[j];Xq s=(.04/n+bD(u,v))/(1+30*n*yO[u][v]);
+wgt[op]=.98*wgt[op]+.02*(win?12:bC>yf?2:.28);if(win||cK>=cap){if(cK>=cap||xJ.size()>30)reset();cK=0;yW=zE;cv=ag(zE);bR=cZ(zE);yf=au.df()-bR;
+}else if(bC+yM>as-(be?1.28:.86)/n&&bC>yf+drift*log(cu())){yW=move(az);yf=bC;bR=yM;cv=ag(yW);
+}if(cK&&cK%delay==0){for(int z=0;z<1+ai/7;z++){int k=1;Xq aq=-1e9;for(int x=0;x<25;x++){int j=1+yu(n-1),u=yW[j-1],v=yW[j];Xq s=(.04/n+bD(u,v))/(1+30*n*yO[u][v]);
 if(s>aq){aq=s;k=j;}
 }bump(k);
 }bR=cZ(yW);yf=cv.value.df()-bR;
@@ -702,6 +730,7 @@ if(s>aq){aq=s;k=j;}
 }void search(){if(zs()){za=true;return;}const Xq hard=bA-.015;Xq aY=min(hard,max(yy()+.75,bA*.35));if(!bh)exactLayers(min(hard*.2,yy()+.11));if(settled())return;
 int range=0;for(int u=0;u<n;u++)range+=Hi[u]-Lo[u];if(range<=n*75&&!bh)aY=hard-.02;if((range>=n*95&&bh)||(range>=n*60&&be&&!bh))
 aY=min(aY,yy()+(be?.32:.39));
+if(!be&&!bh&&aE.aw>=aB-aB/200&&range>60*n)aY=hard*.28;
 if(au.aw>aB)rescue(hard);
 if(au.aw>aB||yy()>=aY)return;
 yj();if(bh){bs(yI(max(1.,Q+91000.*(n-1)),0.,0.,aY*.28));if(be){
@@ -713,8 +742,8 @@ if(!bh&&aE.aw<aB-aB/200){for(int cN=0;cN<4&&yy()<aY*.13;++cN){Seq bW=bundles(cN<
 cD.aT(min(aY,yy()+.023),5);aI(zE,cD.xA,cN%2,min(aY,yy()+.012));
 }
 }Xq recent=au.df();int cK=0;for(int ca=0;yy()<aY;++ca){if(au.df()>recent+1e-8){recent=au.df();cK=0;}else++cK;if(cK>=5&&yy()>.94&&(n<=68||cH<=9*n))break;
-bool cX=!be&&aE.aw>=aB-aB/200;if(bC&&!cX&&yy()<aY){int w=ca%3==0?15:ca%3==1?10:22;int zL=min(ca%3==0?620:470,148000/n);Seq cD=zl(zE,w,zL,ca%2,1.,.95,
-min(aY,yy()+.54),true,ca%3==1?.46:.79);if(aZ(cD).aw<=aB){ag tune(cD);tune.aT(min(aY,yy()+.03),5);
+bool cX=!be&&aE.aw>=aB-aB/200;if(bC&&!cX&&yy()<aY){int w=ca%3==0?19:ca%3==1?24:15;int zL=min(ca%3==0?1200:850,348000/n);Seq cD=zl(zE,w,zL,ca%2,1.,.95,
+min(aY,yy()+1.24),true,ca%3==1?.46:.79);if(aZ(cD).aw<=aB){ag tune(cD);tune.aT(min(aY,yy()+.03),5);
 }
 }if(!bh&&yy()<aY){int w=cX?5:(ca%3==0?4:ca%3==1?7:9);zJ(zE,w,min(aY,yy()+(cX?.25:.12)));
 }if(cX&&!bh&&yy()<aY){int ck=ca%3==0?14:ca%3==1?21:10;int dj=min(520,106000/n);zl(ca%3==0?al:zE,ck,dj,ca%2,
@@ -726,12 +755,12 @@ bundles(al,.1,yu(2)):cz(al,yu(2),.6+cu()*2.);zB v=aZ(bO);if(v.aw<=aB){bs(bO);bW=
 }else if(cX)bW=al;
 }if(ca&&bh&&ca%3==1){Seq bO=yI(max(1,Q+au.aj.bj),be?0.:5.,.02*cu(),min(aY,yy()+.12));if(aZ(bO).aw<=aB){bs(bO);bW=move(bO);
 }
-}ag work(move(bW));Xq slice=clamp(.05+n*.0018,.15,1.0);if(!be&&!cX)slice*=.62;if(cX)slice*=.83;if(cX&&!bh)slice*=.45;if(bC&&!cX)slice*=.68;Xq reserve=bh?0.:.10;
+}ag work(move(bW));Xq slice=clamp(.05+n*.0018,.15,1.0);if(!be&&!cX)slice*=.62;if(cX)slice*=.83;if(cX&&!bh)slice*=.45;if(bC&&!cX)slice*=.39;Xq reserve=bh?0.:.10;
 anneal(work,min(aY-reserve,yy()+slice),ca);if(!bh&&yy()<aY){Xq aX=min(aY,yy()+.050);aI(zE,work.xA,ca&1,aX);aI(zE,ya,!(ca&1),aX);aI(zE,old,ca&1,aX);ya=work.xA;
 }if(yy()>=aY-reserve-.001&&reserve>0){zJ(zE,4,aY);break;
 }ag polish(zE);polish.aT(min(aY,yy()+.06),8);
 }
 }
-}int main(){using namespace routing;if(!readProblem())return 0;search();if(!za&&!settled()&&au.aw<=aB)chase(bA-.016,.089);if(zE.empty())zE=cY;
+}int main(){using namespace routing;if(!readProblem())return 0;search();if(!za&&!settled()&&au.aw<=aB)chase(bA-.016,be?.143:bh?.071:.089);if(zE.empty())zE=cY;
 for(int i=0;i<n;i++)printf("%d%c",zE[i]+1,i+1==n?'\n':' ');
 }

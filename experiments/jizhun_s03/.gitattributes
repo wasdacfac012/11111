@@ -1,0 +1,5 @@
+*.csv -text
+*.cpp text eol=lf
+*.inc text eol=lf
+*.sha256 text eol=lf
+*.py text eol=lf
