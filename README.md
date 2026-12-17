@@ -1,6 +1,12 @@
 1111111
 
-## L10 最新交接
+## 从上传的 F13 继续
+
+[保留版 AstraL10F14.cpp](AstraL10F14.cpp) · [F13 原件、F14 说明及完整复测](experiments/l10_f14/README.md)
+
+S02 两批各三个种子，F14 比 F13 的均值分别高 0.965825、0.892205 分。S01 均值低 0.067607 分。两版合计 450 次均合法。以上为本地模拟，尚未提交 CF。后续以 F14 为起点，累计提升仍对照上传的 F13。
+
+## L10 历史交接
 
 **[换号后从这里继续，下一轮 F13](L10_HANDOFF.md)** · [L10 原版](AstraL10.cpp) · [F2 加速版](AstraL10F2.cpp) · [十二轮结果](experiments/l10_followup/L10_All.xlsx?raw=true)
 
