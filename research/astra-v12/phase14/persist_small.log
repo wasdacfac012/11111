@@ -1,0 +1,31 @@
+{
+  "historical": {
+    "instances": 112,
+    "certificates": 51,
+    "orders": 10,
+    "arcs": 41,
+    "feasible": 117177,
+    "structural": 232129,
+    "all_permutations": 739712,
+    "map_checks": 10462,
+    "checkL": 8,
+    "checkR": 2,
+    "checkS": 10452,
+    "skip": 0
+  },
+  "synthetic": {
+    "instances": 48,
+    "certificates": 328,
+    "orders": 216,
+    "arcs": 112,
+    "feasible": 22389,
+    "structural": 22535,
+    "all_permutations": 53340,
+    "map_checks": 134219,
+    "checkL": 89276,
+    "checkR": 32724,
+    "checkS": 12219,
+    "skip": 0
+  },
+  "failures": 0
+}

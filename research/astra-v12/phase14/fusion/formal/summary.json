@@ -1,0 +1,253 @@
+{
+  "blind-chains": {
+    "cases": 12,
+    "runs": 72,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 262.67618687895,
+        "folded25": 547.2420559978125,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.113593862000016,
+        "mean_cpu_s": 2.704082625,
+        "max_rss_kib": 72832,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 263.0818318114,
+        "folded25": 548.0871496070833,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 3.3550336139996944,
+        "mean_cpu_s": 1.2849861666666667,
+        "max_rss_kib": 78172,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-03",
+          "CF-04",
+          "CF-05",
+          "CF-08",
+          "CF-09",
+          "CF-12"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 250.4512451309,
+        "folded25": 521.7734273560417,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.136210430999199,
+        "mean_cpu_s": 2.298824375,
+        "max_rss_kib": 91160,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-04",
+          "CF-05",
+          "CF-09"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 263.0818318114,
+        "baseline": 262.67618687895,
+        "delta": 0.40564493244999866,
+        "folded25_delta": 0.8450936092708305,
+        "wins": 3,
+        "ties": 9,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 263.0818318114,
+        "baseline": 250.4512451309,
+        "delta": 12.630586680500002,
+        "folded25_delta": 26.31372225104167,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 63.55333009518078
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 63.14768516273078
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 75.77827184323078
+      }
+    }
+  },
+  "blind-ordinary": {
+    "cases": 24,
+    "runs": 96,
+    "solvers": {
+      "baseline": {
+        "cases": 24,
+        "total": 790.1302245521,
+        "folded25": 823.0523172417709,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.114718341001208,
+        "mean_cpu_s": 3.8016861041666665,
+        "max_rss_kib": 127348,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 24,
+        "total": 790.096254761,
+        "folded25": 823.0169320427084,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 3.9634917990006215,
+        "mean_cpu_s": 3.673794,
+        "max_rss_kib": 125268,
+        "global_both_rounds_claimed": [
+          "OF-V1-20"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 24,
+        "candidate": 790.096254761,
+        "baseline": 790.1302245521,
+        "delta": -0.033969791099995206,
+        "folded25_delta": -0.035385199062495,
+        "wins": 7,
+        "ties": 7,
+        "losses": 10
+      }
+    },
+    "reported_upper_coverage": 0,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 0,
+        "gap": 0
+      },
+      "candidate": {
+        "coverage": 0,
+        "gap": 0
+      }
+    }
+  },
+  "ALL": {
+    "cases": 36,
+    "runs": 168,
+    "solvers": {
+      "baseline": {
+        "cases": 36,
+        "total": 1052.80641143105,
+        "folded25": 731.1155634937847,
+        "status": {
+          "OK": 72
+        },
+        "max_wall_s": 4.114718341001208,
+        "mean_cpu_s": 3.435818277777778,
+        "max_rss_kib": 127348,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 36,
+        "total": 1053.1780865724,
+        "folded25": 731.3736712308333,
+        "status": {
+          "OK": 72
+        },
+        "max_wall_s": 3.9634917990006215,
+        "mean_cpu_s": 2.877524722222222,
+        "max_rss_kib": 125268,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-03",
+          "CF-04",
+          "CF-05",
+          "CF-08",
+          "CF-09",
+          "CF-12",
+          "OF-V1-20"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 250.4512451309,
+        "folded25": 521.7734273560417,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.136210430999199,
+        "mean_cpu_s": 2.298824375,
+        "max_rss_kib": 91160,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-04",
+          "CF-05",
+          "CF-09"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 36,
+        "candidate": 1053.1780865724,
+        "baseline": 1052.80641143105,
+        "delta": 0.37167514135000346,
+        "folded25_delta": 0.2581077370486135,
+        "wins": 10,
+        "ties": 16,
+        "losses": 10
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 263.0818318114,
+        "baseline": 250.4512451309,
+        "delta": 12.630586680500002,
+        "folded25_delta": 26.31372225104167,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 63.55333009518078
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 63.14768516273078
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 75.77827184323078
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 96,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": true
+}

@@ -1,0 +1,17 @@
+--- phase14/benchmark/audit_price_independent.py	2026-12-20 06:34:24.059491554 -0800
++++ phase14/price_extra/audit_price_independent_bothsign.py	2026-12-20 06:39:21.990269757 -0800
+@@ -120,8 +120,12 @@
+     # Tangent log score. For H>=X0, t=(H-X0)/H, the slack
+     # log(H/X0)+(X0-H)/H = sum_{k>=2} t^k/k <= t^2/(2(1-t)).
+     # W*=W(witness). Any W <= floor(W* - H B S slack_upper) cannot beat.
+-    assert H>=X0>0
+-    z=Fraction(H-X0,H);slack=z*z/(2*(1-z))
++    # CT-03/08 cold Price chooses H < X0. For u=(X0-H)/H >= 0,
++    # u-log(1+u)=integral_0^u t/(1+t)dt <= u^2/2.
++    # Thus both signs of H-X0 are now safely covered, with no H re-selection.
++    assert H>0 and X0>0
++    z=Fraction(H-X0,H)
++    slack=z*z/(2*(1-z)) if z>=0 else z*z/2
+     cut_frac=Fraction(weight(X0-Q,R0,C0))-H*B*S*slack
+     cutoff=cut_frac.numerator//cut_frac.denominator
+     print('Exact integer max W',U[0,-1],'cutoff',cutoff,'excess',U[0,-1]-cutoff,flush=True)

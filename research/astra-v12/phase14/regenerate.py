@@ -3,7 +3,7 @@ import csv,hashlib,sys,runpy
 from pathlib import Path
 P=Path(__file__).resolve().parent
 sha=lambda s:hashlib.sha256(s).hexdigest()
-for suite in ('benchmark','tide'):
+for suite in ('benchmark','tide','fusion'):
  b=P/suite;d=b/'blind'
  key=bytes.fromhex((d/'blind_seed_revealed.txt').read_text().strip())
  assert sha(key)==(b/'blind_seed_commitment.txt').read_text().strip()
@@ -17,5 +17,5 @@ for suite in ('benchmark','tide'):
    if f.exists():assert sha(f.read_bytes())==m[target],c
    else:f.write_bytes(data)
   count+=1
- assert count==len(manifest)==24
+ assert count==len(manifest)==(36 if suite=='fusion' else 24)
  print(suite,count,"input and witness hashes verified")

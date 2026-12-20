@@ -1,0 +1,354 @@
+phase14/warm_portfolio.cpp: OK
+phase14/warm_chain_probe.cpp: OK
+phase14/warm_chain_core.hpp: OK
+phase14/warm_v10.cpp: OK
+phase14/warm_make_v10.py: OK
+phase14/warm_rolling_frozen.cpp: OK
+phase14/warm_build.sh: OK
+phase14/bin/warm_portfolio_frozen: OK
+phase14/bin/warm_chain_probe_frozen: OK
+phase14/bin/warm_v10_frozen: OK
+phase14/bin/warm_rolling_frozen: OK
+phase13/bin/classify: OK
+phase13/bin/flat: OK
+phase13/bin/free: OK
+phase13/bin/lattice: OK
+phase13/bin/tight: OK
+phase12/stage_wrapper.cpp: OK
+phase12/pareto_envelope.hpp: OK
+phase12/baseline_V10_instrumented.cpp: OK
+phase12/baseline_classify.cpp: OK
+old/AstraJoint.cpp: OK
+old/Astra_V11.cpp: OK
+phase13/baseline_V47_cxx17.cpp: OK
+phase13/AstraChainResource.cpp: OK
+New blind seed committed: b101f539f7c2152461ee7922d97f45d516cd9fb64aac2b24fd3666be5a9dca89
+Frozen phase14/fusion/freeze.json c85891100f4ac2a681353a5314f991b4b6fe668fb948273eeb4cb9a6f8d224ac
+phase14/fusion/blind 36 manifest_sha256 4f191fd30da4ec00f4e2a578ac5f5d75a448dbcee6a95a52af8a9f8c3b755e86
+Generation finished: candidate freeze preserved c85891100f4ac2a681353a5314f991b4b6fe668fb948273eeb4cb9a6f8d224ac
+All 36 witnesses pass score/constraint audit.
+round 1 CF-01 [('candidate', 'OK', 30.6440224302), ('v13', 'OK', 30.6440224302), ('baseline', 'OK', 30.6440224302)]
+round 1 CF-02 [('baseline', 'OK', 18.8267816375), ('v13', 'OK', 18.8267816375), ('candidate', 'OK', 18.8267816375)]
+round 1 CF-03 [('baseline', 'OK', 15.7393715104), ('v13', 'OK', 15.6863003865), ('candidate', 'OK', 15.7393904526)]
+round 1 CF-04 [('candidate', 'OK', 15.8349804709), ('v13', 'OK', 15.8349804709), ('baseline', 'OK', 15.8349804709)]
+round 1 CF-05 [('candidate', 'OK', 19.5931403596), ('v13', 'OK', 19.5931403596), ('baseline', 'OK', 19.5931403596)]
+round 1 CF-06 [('candidate', 'OK', 29.4674745345), ('v13', 'OK', 25.1149717511), ('baseline', 'OK', 29.4674745345)]
+round 1 CF-07 [('baseline', 'OK', 22.6830119149), ('v13', 'OK', 20.1898176873), ('candidate', 'OK', 22.6830119149)]
+round 1 CF-08 [('candidate', 'OK', 15.0734092703), ('v13', 'OK', 15.0601668638), ('baseline', 'OK', 15.0731531332)]
+round 1 CF-09 [('candidate', 'OK', 20.9316307851), ('v13', 'OK', 20.9316307851), ('baseline', 'OK', 20.9316307851)]
+round 1 CF-10 [('baseline', 'OK', 25.0423544514), ('v13', 'OK', 23.9909488172), ('candidate', 'OK', 25.0423544514)]
+round 1 CF-11 [('candidate', 'OK', 31.393962901), ('v13', 'OK', 26.7961629843), ('baseline', 'OK', 30.9879227003)]
+round 1 CF-12 [('candidate', 'OK', 17.8516726034), ('v13', 'OK', 17.7823209574), ('baseline', 'OK', 17.8516726034)]
+round 1 OF-V1-01 [('candidate', 'OK', 48.1498195599), ('baseline', 'OK', 48.1498195599)]
+round 1 OF-V1-02 [('candidate', 'OK', 43.8822150686), ('baseline', 'OK', 43.9079063397)]
+round 1 OF-V1-03 [('candidate', 'OK', 36.9262191313), ('baseline', 'OK', 36.9158848372)]
+round 1 OF-V1-05 [('candidate', 'OK', 29.2487029123), ('baseline', 'OK', 29.2487029123)]
+round 1 OF-V1-16 [('baseline', 'OK', 37.2386272541), ('candidate', 'OK', 37.2386272541)]
+round 1 OF-V1-19 [('baseline', 'OK', 38.812168848), ('candidate', 'OK', 38.812168848)]
+round 1 OF-V1-20 [('baseline', 'OK', 31.4219151585), ('candidate', 'OK', 31.4219151585)]
+round 1 OF-V1-22 [('baseline', 'OK', 27.0988126571), ('candidate', 'OK', 27.0988126571)]
+round 1 OF-V2-03 [('baseline', 'OK', 34.1597568107), ('candidate', 'OK', 34.1888388772)]
+round 1 OF-V2-04 [('baseline', 'OK', 32.6587938722), ('candidate', 'OK', 32.6246207081)]
+round 1 OF-V2-06 [('baseline', 'OK', 36.5271800458), ('candidate', 'OK', 36.5484380279)]
+round 1 OF-V2-08 [('baseline', 'OK', 38.2300606591), ('candidate', 'OK', 38.2176067395)]
+round 1 OF-V2-12 [('baseline', 'OK', 27.1437192955), ('candidate', 'OK', 27.1419110947)]
+round 1 OF-V2-13 [('candidate', 'OK', 24.9858299043), ('baseline', 'OK', 24.984221178)]
+round 1 OF-V2-17 [('candidate', 'OK', 32.2814578971), ('baseline', 'OK', 32.2421502697)]
+round 1 OF-V2-22 [('candidate', 'OK', 29.5346226671), ('baseline', 'OK', 29.494749236)]
+round 1 OF-V3-03 [('candidate', 'OK', 32.7577128457), ('baseline', 'OK', 32.7523198724)]
+round 1 OF-V3-04 [('baseline', 'OK', 30.537183574), ('candidate', 'OK', 30.5379967386)]
+round 1 OF-V3-09 [('baseline', 'OK', 33.5541070878), ('candidate', 'OK', 33.5493024514)]
+round 1 OF-V3-12 [('candidate', 'OK', 27.8536140528), ('baseline', 'OK', 27.8710029905)]
+round 1 OF-V3-15 [('baseline', 'OK', 27.7489918807), ('candidate', 'OK', 27.7489918807)]
+round 1 OF-V3-18 [('candidate', 'OK', 30.8678508618), ('baseline', 'OK', 30.8678508618)]
+round 1 OF-V3-22 [('baseline', 'OK', 29.2968941287), ('candidate', 'OK', 29.3072852794)]
+round 1 OF-V3-23 [('candidate', 'OK', 29.2563032583), ('baseline', 'OK', 29.1497299093)]
+round 2 CF-01 [('baseline', 'OK', 30.6440224302), ('v13', 'OK', 30.6440224302), ('candidate', 'OK', 30.6440224302)]
+round 2 CF-02 [('candidate', 'OK', 18.8267816375), ('v13', 'OK', 18.8267816375), ('baseline', 'OK', 18.8267816375)]
+round 2 CF-03 [('candidate', 'OK', 15.7393904526), ('v13', 'OK', 15.6863003865), ('baseline', 'OK', 15.7393883972)]
+round 2 CF-04 [('baseline', 'OK', 15.8349804709), ('v13', 'OK', 15.8349804709), ('candidate', 'OK', 15.8349804709)]
+round 2 CF-05 [('baseline', 'OK', 19.5931403596), ('v13', 'OK', 19.5931403596), ('candidate', 'OK', 19.5931403596)]
+round 2 CF-06 [('baseline', 'OK', 29.4674745345), ('v13', 'OK', 25.1149717511), ('candidate', 'OK', 29.4674745345)]
+round 2 CF-07 [('candidate', 'OK', 22.6830119149), ('v13', 'OK', 20.1898176873), ('baseline', 'OK', 22.6830119149)]
+round 2 CF-08 [('baseline', 'OK', 15.0730729817), ('v13', 'OK', 15.0601668638), ('candidate', 'OK', 15.0734092703)]
+round 2 CF-09 [('baseline', 'OK', 20.9316307851), ('v13', 'OK', 20.9316307851), ('candidate', 'OK', 20.9316307851)]
+round 2 CF-10 [('candidate', 'OK', 25.0423544514), ('v13', 'OK', 23.9909488172), ('baseline', 'OK', 25.0423544514)]
+round 2 CF-11 [('baseline', 'OK', 30.9893266601), ('v13', 'OK', 26.7961629843), ('candidate', 'OK', 31.393962901)]
+round 2 CF-12 [('baseline', 'OK', 17.8516726034), ('v13', 'OK', 17.7823209574), ('candidate', 'OK', 17.8516726034)]
+round 2 OF-V1-01 [('baseline', 'OK', 48.1187788558), ('candidate', 'OK', 48.1157086362)]
+round 2 OF-V1-02 [('baseline', 'OK', 43.9079063397), ('candidate', 'OK', 43.8822150686)]
+round 2 OF-V1-03 [('baseline', 'OK', 36.904905045), ('candidate', 'OK', 36.912551011)]
+round 2 OF-V1-05 [('baseline', 'OK', 29.2487029123), ('candidate', 'OK', 29.2487029123)]
+round 2 OF-V1-16 [('candidate', 'OK', 37.2558073456), ('baseline', 'OK', 37.2558073456)]
+round 2 OF-V1-19 [('candidate', 'OK', 38.812168848), ('baseline', 'OK', 38.812168848)]
+round 2 OF-V1-20 [('candidate', 'OK', 31.4219151585), ('baseline', 'OK', 31.4219151585)]
+round 2 OF-V1-22 [('candidate', 'OK', 27.0988126571), ('baseline', 'OK', 27.0988126571)]
+round 2 OF-V2-03 [('candidate', 'OK', 34.091064331), ('baseline', 'OK', 34.1944498037)]
+round 2 OF-V2-04 [('candidate', 'OK', 32.6116769006), ('baseline', 'OK', 32.6050564306)]
+round 2 OF-V2-06 [('candidate', 'OK', 36.5723554061), ('baseline', 'OK', 36.5158905717)]
+round 2 OF-V2-08 [('candidate', 'OK', 38.2075773417), ('baseline', 'OK', 38.2248506289)]
+round 2 OF-V2-12 [('candidate', 'OK', 27.1541675917), ('baseline', 'OK', 27.1831711373)]
+round 2 OF-V2-13 [('baseline', 'OK', 24.9892428579), ('candidate', 'OK', 24.9793912813)]
+round 2 OF-V2-17 [('baseline', 'OK', 32.3109726147), ('candidate', 'OK', 32.2476007335)]
+round 2 OF-V2-22 [('baseline', 'OK', 29.55559081), ('candidate', 'OK', 29.5607281704)]
+round 2 OF-V3-03 [('baseline', 'OK', 32.7577128457), ('candidate', 'OK', 32.7577621708)]
+round 2 OF-V3-04 [('candidate', 'OK', 30.5547761616), ('baseline', 'OK', 30.5402950213)]
+round 2 OF-V3-09 [('candidate', 'OK', 33.5485977489), ('baseline', 'OK', 33.5524871054)]
+round 2 OF-V3-12 [('baseline', 'OK', 27.8247985095), ('candidate', 'OK', 27.8308972363)]
+round 2 OF-V3-15 [('candidate', 'OK', 27.7489918807), ('baseline', 'OK', 27.7489918807)]
+round 2 OF-V3-18 [('baseline', 'OK', 30.8678508618), ('candidate', 'OK', 30.8678508618)]
+round 2 OF-V3-22 [('candidate', 'OK', 29.2968941287), ('baseline', 'OK', 29.2968941287)]
+round 2 OF-V3-23 [('baseline', 'OK', 29.3106474953), ('candidate', 'OK', 29.2334320652)]
+{
+  "blind-chains": {
+    "cases": 12,
+    "runs": 72,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 262.67618687895,
+        "folded25": 547.2420559978125,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.113593862000016,
+        "mean_cpu_s": 2.704082625,
+        "max_rss_kib": 72832,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 263.0818318114,
+        "folded25": 548.0871496070833,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 3.3550336139996944,
+        "mean_cpu_s": 1.2849861666666667,
+        "max_rss_kib": 78172,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-03",
+          "CF-04",
+          "CF-05",
+          "CF-08",
+          "CF-09",
+          "CF-12"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 250.4512451309,
+        "folded25": 521.7734273560417,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.136210430999199,
+        "mean_cpu_s": 2.298824375,
+        "max_rss_kib": 91160,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-04",
+          "CF-05",
+          "CF-09"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 263.0818318114,
+        "baseline": 262.67618687895,
+        "delta": 0.40564493244999866,
+        "folded25_delta": 0.8450936092708305,
+        "wins": 3,
+        "ties": 9,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 263.0818318114,
+        "baseline": 250.4512451309,
+        "delta": 12.630586680500002,
+        "folded25_delta": 26.31372225104167,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 63.55333009518078
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 63.14768516273078
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 75.77827184323078
+      }
+    }
+  },
+  "blind-ordinary": {
+    "cases": 24,
+    "runs": 96,
+    "solvers": {
+      "baseline": {
+        "cases": 24,
+        "total": 790.1302245521,
+        "folded25": 823.0523172417709,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.114718341001208,
+        "mean_cpu_s": 3.8016861041666665,
+        "max_rss_kib": 127348,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 24,
+        "total": 790.096254761,
+        "folded25": 823.0169320427084,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 3.9634917990006215,
+        "mean_cpu_s": 3.673794,
+        "max_rss_kib": 125268,
+        "global_both_rounds_claimed": [
+          "OF-V1-20"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 24,
+        "candidate": 790.096254761,
+        "baseline": 790.1302245521,
+        "delta": -0.033969791099995206,
+        "folded25_delta": -0.035385199062495,
+        "wins": 7,
+        "ties": 7,
+        "losses": 10
+      }
+    },
+    "reported_upper_coverage": 0,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 0,
+        "gap": 0
+      },
+      "candidate": {
+        "coverage": 0,
+        "gap": 0
+      }
+    }
+  },
+  "ALL": {
+    "cases": 36,
+    "runs": 168,
+    "solvers": {
+      "baseline": {
+        "cases": 36,
+        "total": 1052.80641143105,
+        "folded25": 731.1155634937847,
+        "status": {
+          "OK": 72
+        },
+        "max_wall_s": 4.114718341001208,
+        "mean_cpu_s": 3.435818277777778,
+        "max_rss_kib": 127348,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 36,
+        "total": 1053.1780865724,
+        "folded25": 731.3736712308333,
+        "status": {
+          "OK": 72
+        },
+        "max_wall_s": 3.9634917990006215,
+        "mean_cpu_s": 2.877524722222222,
+        "max_rss_kib": 125268,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-03",
+          "CF-04",
+          "CF-05",
+          "CF-08",
+          "CF-09",
+          "CF-12",
+          "OF-V1-20"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 250.4512451309,
+        "folded25": 521.7734273560417,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.136210430999199,
+        "mean_cpu_s": 2.298824375,
+        "max_rss_kib": 91160,
+        "global_both_rounds_claimed": [
+          "CF-01",
+          "CF-02",
+          "CF-04",
+          "CF-05",
+          "CF-09"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 36,
+        "candidate": 1053.1780865724,
+        "baseline": 1052.80641143105,
+        "delta": 0.37167514135000346,
+        "folded25_delta": 0.2581077370486135,
+        "wins": 10,
+        "ties": 16,
+        "losses": 10
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 263.0818318114,
+        "baseline": 250.4512451309,
+        "delta": 12.630586680500002,
+        "folded25_delta": 26.31372225104167,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 63.55333009518078
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 63.14768516273078
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 75.77827184323078
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 96,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": true
+}

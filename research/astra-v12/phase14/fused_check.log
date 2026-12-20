@@ -1,0 +1,6 @@
+D1-01 free 45.144188442 3.825525860000198 45564 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 453, 'mode': 'mature', 'score': 45.14418844198, 'wall': 3.819311386, 'rss_kib': 45564}
+D1-02 flat 45.2896442854 3.9612956479995773 51352 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 286, 'mode': 'mature', 'score': 45.289644285392, 'wall': 3.952788015, 'rss_kib': 51352}
+D1-03 lattice 34.0777586911 3.880323895999936 90464 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 14, 'mode': 'mature', 'score': 34.077758691051, 'wall': 3.874344186, 'rss_kib': 90464}
+D1-05 tight 27.733000876 3.684538263999457 127836 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 181, 'mode': 'mature', 'score': 27.73300087602, 'wall': 3.668368887, 'rss_kib': 127836}
+C13-08 v10repo 20.4327615587 3.268450692999977 55180 {'proof': 'GLOBAL_OPTIMUM', 'global_exact': True, 'width': 3, 'mode': 'exact', 'score': 20.432761558743, 'wall': 3.258133489, 'rss_kib': 55180}
+PASS 5 legal runs, exact branch selection agrees, peak RSS KiB 127836

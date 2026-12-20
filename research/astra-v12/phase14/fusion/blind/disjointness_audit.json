@@ -1,0 +1,30 @@
+{
+  "new_inputs": 36,
+  "prior_manifests": {
+    "phase12/blind/manifest.csv": {
+      "rows": 37,
+      "sha256": "1fb3c6cb53d778fd8326d0e64db25e458f6d252d4da1ed13a198495ab280f87f"
+    },
+    "phase12/dev/manifest.csv": {
+      "rows": 35,
+      "sha256": "eceeee15c5bb36950623b22027cf043f33589b11c995acf643780245083b26e9"
+    },
+    "phase12/historical/manifest.csv": {
+      "rows": 28,
+      "sha256": "a3e118bb4868dbb30b2741694aa83c033f2b7b1fc057527e1d2c344c9f4eaaa2"
+    },
+    "phase13/chain_blind/manifest.csv": {
+      "rows": 12,
+      "sha256": "c3a9b4509b19e80ed576ea0987c57437c32083e68559c5ad08a028663e148ac2"
+    },
+    "phase14/benchmark/blind/manifest.csv": {
+      "rows": 24,
+      "sha256": "ba2a25201225757206f1cbc601210fd0163e1cc75cffc7ffaa192879e1108b9e"
+    },
+    "phase14/tide/blind/manifest.csv": {
+      "rows": 24,
+      "sha256": "2b525b577e156c7fbd80cae3067c3c17755354627c58d7519dd52c82436ab195"
+    }
+  },
+  "overlaps": 0
+}

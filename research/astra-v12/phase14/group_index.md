@@ -1,0 +1,59 @@
+- `phase14/group_index.md` — V14 group系列归档索引，以下均为独立数学、严格证书、旧开发诊断或源代码审查，未产生竞赛实得分盲测结果。
+- `phase14/group_report.md` — 共同层路径双瓶颈匹配、Hall支持闭包、群计数DP与剩余代价投影的完整理论、联网论文、复杂度、旧开发失败及复现命令。
+- `phase14/AstraGroupPath.cpp` — 独立C++17群计数及半图匹配容量核，输入`groups_dev/<case>.bin`和目标阈值/群大小/轮数参数，仅输出整数下界诊断与计时。
+- `phase14/group_prepare.py` — 使用Python3、NumPy/SciPy、V13已编译精确AP及旧开发根矩阵生成8个约化损失+合法基准二进制输入。
+- `phase14/groups_dev/{D1-01,D1-03,D1-05,D1-12,DS-04,DS-06,DS-08,DS-11}.bin` — 原8个旧开发共同层输入，二进制依次含int32 n、int64 RA与RD、int32零基基准任务排列。
+- `phase13/face_dev/*.bin` — `group_prepare.py`读取的固定V13原根权重矩阵（排除`.direction.bin`），是群路径诊断输入的可重复原始来源。
+- `phase13/face_joint.py` — `group_prepare.py`依赖的根矩阵读取、精确双AP oracle Python封装。
+- `phase13/face_layered.py` — `group_prepare.py`依赖的非负约化损失转换。
+- `phase13/FaceExactAP.cpp` — `phase13/bin/face_exact_ap`的C++17编译源，生成群路径输入所需精确最优匹配及对偶价格。
+- `phase13/bin/face_exact_ap` — 群路径输入准备使用的V13精确AP可执行文件，由上述源码重新编译即可，不作为源码归档的必需大文件。
+- `phase14/group_selftest.cpp` — 群计数/容量/投影小规模穷举校验，依赖`AstraGroupPath.cpp`包含编译，固定种子，无外部数据。
+- `phase14/group_selftest.log` — 早期8552次群投影与59010次真路径检查的零失败历史结果。
+- `phase14/group_selftest_final.log` — 最终600题11491次群投影、104410次真路径检查的零失败结果，包含半图匹配容量包络。
+- `phase14/group_development.log` — 初始大阈值群路径开发诊断原日志，显式走廊超过10M边主动停止亦有记录。
+- `phase14/group_development_near.log` — 小阈值群投影固定参数的旧开发日志，记录收紧量、规模和时间，不是实际得分。
+- `phase14/group_hall.cpp` — 基于两类min-marginal支持及SCC匹配闭包的严格截止阈值证伪核，包含编译`AstraGroupPath.cpp`，输入同一旧开发约化二进制。
+- `phase14/group_hall_check.cpp` — Hall/GAC支持及真路线安全性穷举校验，包含编译`group_hall.cpp`，不读实际盲数据。
+- `phase14/group_hall_check.log` — 1050匹配图、1200层图、4800阈值的零失败核验结果。
+- `phase14/group_hall_development.log` — 八组旧开发根矩阵的阈值Hall闭包界、删格计数和离线时间。
+- `phase14/group_hall_envelope_dev.log` — K48半图匹配容量包络16次旧开发诊断日志，含256MiB地址空间约束下退出状态。
+- `phase14/group_review_last.md` — `AstraLast.cpp`纯整数多价最后分歧证书、隐式几何图及128位范围的交叉静态审查；未另行运行重CPU或改动AstraLast。
+- `phase14/AstraLast.cpp` — 被静态审查的V14独立窄链最后分歧类实现，不由本group系列负责修改或冻结。
+- `phase14/group_last_report.md` — 宽链同根增量双AP、真实后缀和端点桥模式、精确整数切线cutoff理论及小例/两大开发诊断报告，含预算极值进一步推导。
+- `phase14/group_last_ap.cpp` — 增量添加行列及一次Dijkstra求强制尾列机会成本的C++17核，含`AstraGroupPath.cpp`，输入基础或带真实后缀扩展的二进制，输出逐最后分歧t整数界而非路线。
+- `phase14/group_last_root.cpp` — 从题面stdin、合法基准文件、输出路径导出固定RankJoint原根价格、真实模式suffix/bridge松弛及精确score cutoff，依赖`phase12/rank_primal_model.hpp`。
+- `phase14/group_last_ap_check.cpp` — 独立穷举全部前缀AP、强制尾列和真实最后分歧类的人工小矩阵校验，包含编译`group_last_ap.cpp`。
+- `phase14/group_last_ap_check.log` — 600例6019200个匹配排列、8300强制列条件、2700最后分歧类的零错误记录。
+- `phase14/group_last_realcheck.py` — 历史精确题前30例，调用`bin/group_last_root`、`bin/group_last_ap`并用Python Fraction穷举真账单/切线核验。
+- `phase14/group_last_realcheck.log` — 30历史小题31497合法非基准排列、134严格裁t类的零违反结果，非盲测。
+- `phase14/group_last_dev.log` — DS-06/D1-01两旧大型开发根导出与last核计时，DS-11 H=0主动拒绝，显示大题无非平凡t裁剪突破。
+- `phase14/{D1-01,DS-06}.group_last.csv` — 早期旧静态根矩阵的每t诊断（旧版直接avoid基准端点），仅失败历史记录，不能用粗静态基准损失作真实分数裁剪。
+- `phase14/{D1-01,DS-06}.group_last_actual.csv` — 真实后缀模式和桥弧固定价格的新鲜导出根逐t条件界及真实cutoff结果。
+- `phase14/groups_dev/{D1-01,DS-06}.last.bin` — 在基础二进制之后追加int64精确cutoff、n+1个固定后缀额外损失及(n+1)*n桥弧额外损失的实际模式根输入。
+- `phase14/group_budget_report.md` — 前缀条件精确自由顺序账单min/max、Cmin>B排斥与μ预算余量credit数学、700例人工/30历史小例严格同根验证报告。
+- `phase14/group_budget_extrema.hpp` — 自包含C++17条件账单极值/预算credit核，传入w、生成量、输入价和固定费用，以O(n²)时间计算前缀末任务表及向下精确余量credit。
+- `phase14/group_budget_check.cpp` — 700例O(n²)账单极值及μ余量安全性独立穷举校验，仅依赖`group_budget_extrema.hpp`。
+- `phase14/group_budget_check.log` — 5321700前缀排列、11900末端类极值、3227152预算可行credit检查零失败日志。
+- `phase14/group_last_budget_root.cpp` — 独立RankJoint根导出器，依赖`phase12/rank_primal_model.hpp`、`group_budget_extrema.hpp`，同一次训练可同时输出无预算条件和有预算条件的同根前后快照。
+- `phase14/group_last_budget_realcheck.py` — 30旧历史小例基于同根前后快照、`group_last_ap`及Fraction验证整数切线并比较真实裁t数。
+- `phase14/group_last_budget_realcheck.log` — 早期预算极值核在31497真实可行非基准路线上的零失败记录。
+- `phase14/group_last_budget_same_root.log` — 最终严格同一价格、同一cutoff下18个t界严格增强、裁134→142的30历史小题核验。
+- `phase14/group_budget_development_report.md` — 35旧开发题实际规模同根证书消融、高μ/极紧预算统计、失败、资源约束及复现报告，非实际提分。
+- `phase14/group_last_budget_diag.cpp` — 前后两个同根二进制输入的逐t和逐(t,i)严格整数证书对比，包含编译`group_last_ap.cpp`，区分Cmin>B与正credit跨cutoff。
+- `phase14/group_budget_dev.py` — 仅旧35开发输入，以CPU3顺序、根15s/诊断10s、256MiB RLIMIT_AS调用`bin/group_last_budget_root`和`bin/group_last_budget_diag`，逐题存CSV和日志并保留失败状态。
+- `phase14/group_budget_development.csv` — 35开发逐题同根消融总表，34成功/DS-11 H=0未认证，含两种新增末端裁剪机制、完整t计数、SHA256与计时。
+- `phase14/group_budget_development.log` — 同根规模开发实验逐题摘要，新增22337严格端点证书，无实得分数据。
+- `phase14/group_budget_dev/<case>.csv` — 每个成功旧开发题全t逐行原/新精确loss、原/新t和末端证伪计数、预算直接否定、正credit及加强端点数据。
+- `phase14/group_budget_dev/<case>.root.log` — 每个旧开发题同一原根训练导出器日志，包含mu、精确cutoff、真实基准分数、root UB或DS-11主动拒绝。
+- `phase14/group_budget_dev/<case>.diag.log` — 每个成功旧开发题同根对比端点汇总计数及研究计时，原始二进制临时快照在比对后删除且SHA保留于总表。
+- `phase12/dev/manifest.csv` — 35旧开发题的规模、结构类型、硬预算、Smith费和基准费元数据，供规模诊断分组。
+- `phase12/dev/inputs/*.in` — 同根旧开发规模诊断及原约化根输出版使用的真实题面输入。
+- `phase12/dev/witnesses/*.out` — 同一题旧开发合法基准全排列，仅作为研究种子/证书，不内置参赛程序，不把已有种子时间漏算为成绩。
+- `phase12/small_exact/inputs/*.in` — 两个真实小规模切线验证脚本读取的已知历史精确题输入，非新盲集。
+- `phase12/small_exact/optima/*.out` — 历史精确题合法最优基准仅用于核验，非提交时预存答案。
+- `phase12/rank_primal_model.hpp` — 两个last根导出器所需原RankJoint全局价格、实际弧槽模式和根常数实现。
+- `phase12/primal_model.hpp` — `rank_primal_model.hpp`的直接编译依赖，提供原Joint模型及账单pairMin/根预算乘子规则。
+- `phase12/incremental_assignment.hpp` — `primal_model.hpp`和V13精确AP oracle依赖的原整数Hungarian/增量指派实现。
+- `old/AstraJoint.cpp` — 被`primal_model.hpp`以改名入口包含的原始V11输入、评分、模型数学代码，不修改。
+- `phase14/bin/{AstraGroupPath,group_hall,group_hall_check,group_selftest,group_last_ap,group_last_ap_check,group_last_root,group_budget_check,group_last_budget_root,group_last_budget_diag}` — 对应同名C++源以GNU g++ `-O3 -march=native -std=c++17`编译产生的本机可执行物，归档可仅保存源码和依赖按各报告命令重建。

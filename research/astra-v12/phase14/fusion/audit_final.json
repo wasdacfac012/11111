@@ -1,0 +1,437 @@
+{
+  "freeze_sha256": "c85891100f4ac2a681353a5314f991b4b6fe668fb948273eeb4cb9a6f8d224ac",
+  "manifest_sha256": "4f191fd30da4ec00f4e2a578ac5f5d75a448dbcee6a95a52af8a9f8c3b755e86",
+  "seed_commitment": "b101f539f7c2152461ee7922d97f45d516cd9fb64aac2b24fd3666be5a9dca89",
+  "immutable_sources": 36,
+  "immutable_binaries": 12,
+  "prior_manifest_disjoint": 6,
+  "chronological_log_sequence_verified": true,
+  "all_168_grid_seed_cpu_order_verified": true,
+  "independent_decimal_and_integer_checks_verified": true,
+  "valid_runs": 168,
+  "statuses": {
+    "OK": 168
+  },
+  "summaries": {
+    "blind-chains": {
+      "baseline": {
+        "total": 262.67618687895,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.113593862000016,
+        "max_rss_kib": 72832,
+        "mean_cpu_s": 2.704082625
+      },
+      "candidate": {
+        "total": 263.0818318114,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 3.3550336139996944,
+        "max_rss_kib": 78172,
+        "mean_cpu_s": 1.2849861666666667
+      },
+      "v13": {
+        "total": 250.4512451309,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.136210430999199,
+        "max_rss_kib": 91160,
+        "mean_cpu_s": 2.298824375
+      },
+      "delta_vs_mixed": {
+        "delta": 0.40564493244999866,
+        "wins": 3,
+        "ties": 9,
+        "losses": 0
+      },
+      "delta_vs_V13": {
+        "delta": 12.630586680500002,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "blind-ordinary": {
+      "baseline": {
+        "total": 790.1302245521,
+        "run_count": 48,
+        "statuses": {
+          "OK": 48
+        },
+        "max_wall_s": 4.114718341001208,
+        "max_rss_kib": 127348,
+        "mean_cpu_s": 3.8016861041666665
+      },
+      "candidate": {
+        "total": 790.096254761,
+        "run_count": 48,
+        "statuses": {
+          "OK": 48
+        },
+        "max_wall_s": 3.9634917990006215,
+        "max_rss_kib": 125268,
+        "mean_cpu_s": 3.673794
+      },
+      "delta_vs_mixed": {
+        "delta": -0.033969791099995206,
+        "wins": 7,
+        "ties": 7,
+        "losses": 10
+      }
+    },
+    "ALL": {
+      "baseline": {
+        "total": 1052.80641143105,
+        "run_count": 72,
+        "statuses": {
+          "OK": 72
+        },
+        "max_wall_s": 4.114718341001208,
+        "max_rss_kib": 127348,
+        "mean_cpu_s": 3.435818277777778
+      },
+      "candidate": {
+        "total": 1053.1780865724,
+        "run_count": 72,
+        "statuses": {
+          "OK": 72
+        },
+        "max_wall_s": 3.9634917990006215,
+        "max_rss_kib": 125268,
+        "mean_cpu_s": 2.877524722222222
+      },
+      "v13": {
+        "total": 250.4512451309,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.136210430999199,
+        "max_rss_kib": 91160,
+        "mean_cpu_s": 2.298824375
+      },
+      "delta_vs_mixed": {
+        "delta": 0.37167514135000346,
+        "wins": 10,
+        "ties": 16,
+        "losses": 10
+      },
+      "delta_vs_V13": {
+        "delta": 12.630586680500002,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    }
+  },
+  "certificate_distribution": {
+    "blind-chains": {
+      "candidate": {
+        "per_round": {
+          "1": 8,
+          "2": 8
+        },
+        "both_rounds": [
+          "CF-01",
+          "CF-02",
+          "CF-03",
+          "CF-04",
+          "CF-05",
+          "CF-08",
+          "CF-09",
+          "CF-12"
+        ],
+        "report_types": {
+          "GLOBAL_OPTIMUM": 16,
+          "INCUMBENT": 8
+        }
+      },
+      "v13": {
+        "per_round": {
+          "1": 5,
+          "2": 5
+        },
+        "both_rounds": [
+          "CF-01",
+          "CF-02",
+          "CF-04",
+          "CF-05",
+          "CF-09"
+        ],
+        "report_types": {
+          "GLOBAL_OPTIMUM": 10,
+          "TIME_FRONTIER_CAP": 10,
+          "MEMORY_FRONTIER_CAP": 4
+        }
+      }
+    },
+    "blind-ordinary": {
+      "candidate": {
+        "per_round": {
+          "1": 1,
+          "2": 1
+        },
+        "both_rounds": [
+          "OF-V1-20"
+        ],
+        "report_types": {
+          "INCUMBENT": 46,
+          "GLOBAL_OPTIMUM": 2
+        }
+      }
+    }
+  },
+  "proof_records": 96,
+  "upper_conflicts": 0,
+  "own_interval_conflicts": 0,
+  "exact_claim_below_best": 0,
+  "claimed_score_mismatches": 0,
+  "attribution": {
+    "blind-chains": {
+      "exact_with_tangent_complete": {
+        "1": {
+          "cases": [
+            "CF-01",
+            "CF-02",
+            "CF-03",
+            "CF-08"
+          ],
+          "delta_mixed": 0.0002750793000014795,
+          "delta_v13": 0.06633247260000275,
+          "tangent_completes": 4,
+          "exact": 4
+        },
+        "2": {
+          "cases": [
+            "CF-01",
+            "CF-02",
+            "CF-03",
+            "CF-08"
+          ],
+          "delta_mixed": 0.00033834400000110065,
+          "delta_v13": 0.06633247260000275,
+          "tangent_completes": 4,
+          "exact": 4
+        }
+      },
+      "exact_other_or_tangent_incomplete": {
+        "1": {
+          "cases": [
+            "CF-04",
+            "CF-05",
+            "CF-09",
+            "CF-12"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.06935164600000121,
+          "tangent_completes": 0,
+          "exact": 4
+        },
+        "2": {
+          "cases": [
+            "CF-04",
+            "CF-05",
+            "CF-09",
+            "CF-12"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.06935164600000121,
+          "tangent_completes": 0,
+          "exact": 4
+        }
+      },
+      "rolling-warm": {
+        "1": {
+          "cases": [
+            "CF-06",
+            "CF-07",
+            "CF-10",
+            "CF-11"
+          ],
+          "delta_mixed": 0.4060402006999979,
+          "delta_v13": 12.494902561899998,
+          "tangent_completes": 0,
+          "exact": 0
+        },
+        "2": {
+          "cases": [
+            "CF-06",
+            "CF-07",
+            "CF-10",
+            "CF-11"
+          ],
+          "delta_mixed": 0.40463624089999684,
+          "delta_v13": 12.494902561899998,
+          "tangent_completes": 0,
+          "exact": 0
+        }
+      }
+    },
+    "blind-ordinary": {
+      "mature_width_gt16": {
+        "1": {
+          "cases": [
+            "OF-V1-01",
+            "OF-V1-02",
+            "OF-V1-05",
+            "OF-V1-16",
+            "OF-V1-19",
+            "OF-V1-22",
+            "OF-V2-03",
+            "OF-V2-04",
+            "OF-V2-06",
+            "OF-V2-08",
+            "OF-V2-13",
+            "OF-V2-17",
+            "OF-V2-22",
+            "OF-V3-04",
+            "OF-V3-09",
+            "OF-V3-15",
+            "OF-V3-18",
+            "OF-V3-22",
+            "OF-V3-23"
+          ],
+          "delta_mixed": 0.17178450649999277,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        },
+        "2": {
+          "cases": [
+            "OF-V1-01",
+            "OF-V1-02",
+            "OF-V1-05",
+            "OF-V1-16",
+            "OF-V1-19",
+            "OF-V1-22",
+            "OF-V2-03",
+            "OF-V2-04",
+            "OF-V2-06",
+            "OF-V2-08",
+            "OF-V2-13",
+            "OF-V2-17",
+            "OF-V2-22",
+            "OF-V3-04",
+            "OF-V3-09",
+            "OF-V3-15",
+            "OF-V3-18",
+            "OF-V3-22",
+            "OF-V3-23"
+          ],
+          "delta_mixed": -0.22104468990000115,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        }
+      },
+      "mature_possible_initial_probe": {
+        "1": {
+          "cases": [
+            "OF-V1-03",
+            "OF-V2-12",
+            "OF-V3-03",
+            "OF-V3-12"
+          ],
+          "delta_mixed": -0.003469871099994748,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        },
+        "2": {
+          "cases": [
+            "OF-V1-03",
+            "OF-V2-12",
+            "OF-V3-03",
+            "OF-V3-12"
+          ],
+          "delta_mixed": -0.015209527700001502,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        }
+      },
+      "exact_with_tangent_complete": {
+        "1": {
+          "cases": [
+            "OF-V1-20"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.0,
+          "tangent_completes": 1,
+          "exact": 1
+        },
+        "2": {
+          "cases": [
+            "OF-V1-20"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.0,
+          "tangent_completes": 1,
+          "exact": 1
+        }
+      }
+    }
+  },
+  "dispatch": {
+    "blind-chains": {
+      "runs": 24,
+      "matches": 24,
+      "mismatches": [],
+      "by_pair": {
+        "v10repo vs v10repo": {
+          "runs": 20,
+          "delta_sum": 0.0006134233000025802
+        },
+        "lattice vs lattice": {
+          "runs": 2,
+          "delta_sum": 0.0
+        },
+        "flat vs flat": {
+          "runs": 2,
+          "delta_sum": 0.8106764415999947
+        }
+      }
+    },
+    "blind-ordinary": {
+      "runs": 48,
+      "matches": 48,
+      "mismatches": [],
+      "by_pair": {
+        "free vs free": {
+          "runs": 2,
+          "delta_sum": -0.0030702196000049753
+        },
+        "flat vs flat": {
+          "runs": 6,
+          "delta_sum": -0.05138254220000249
+        },
+        "lattice vs lattice": {
+          "runs": 4,
+          "delta_sum": 0.023422558500001855
+        },
+        "tight vs tight": {
+          "runs": 8,
+          "delta_sum": 0.01039115069999852
+        },
+        "v10repo vs v10repo": {
+          "runs": 28,
+          "delta_sum": -0.04730052959999753
+        }
+      }
+    }
+  },
+  "notes": [
+    "Dispatch audit compares declared fused branch to the reference classifier program. Exact runs may not execute their declared mature branch. This is a declaration comparison, not a proof of identical implementation or scheduling.",
+    "Certificate audit checks consistency only against observed legal solutions; Fused emits a final exact flag, not a numeric bound or an independently replayable full mathematical proof.",
+    "Exact with completed tangent means that a completed tangent search is logged somewhere in that case, not that it is proven to be the only stage producing the final proof.",
+    "Fused logs do not include mature same-run witness score; no causal rolling gain inferred solely from mode-specific paired deltas.",
+    "Mature width >16 bypasses narrow probe gate. Mature width <=16 with no tangent record may have attempted a failed sparse graph build; logs do not establish it.",
+    "This audit reads final results and does not update any original freeze, input, output, or formal result."
+  ]
+}
