@@ -1,0 +1,11 @@
+T=8 relax=41692.3 tv=0.881089 elapsed=0.108374
+T=8 relax=38497.6 tv=0.626711 elapsed=0.160294
+T=8 relax=37553.2 tv=0.603929 elapsed=0.215328
+T=8 relax=37633.7 tv=0.621042 elapsed=0.267737
+T=8 relax=37484.9 tv=0.670529 elapsed=0.319925
+T=8 relax=37347.9 tv=0.662706 elapsed=0.377612
+T=8 relax=37457.2 tv=0.704291 elapsed=0.430948
+T=8 relax=37165.1 tv=0.598457 elapsed=0.489276
+T=8 relax=37215.1 tv=0.703563 elapsed=0.54242
+T=8 relax=37230.6 tv=0.618069 elapsed=0.596487
+mode=2 n=482 k=14 score=24.975082848818 pre=0.596488852 total=0.722497575

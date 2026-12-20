@@ -1,0 +1,2 @@
+cases nested_pairs valid both_singles_invalid
+100 96138 6882 75

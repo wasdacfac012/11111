@@ -1,0 +1,9 @@
+chain 7 pairs 113 nonzero hybrids 22 improved pairs 6 median_changed 272 median_cycles 9 median_largest_share 0.5399361022364217
+hybrids 1840146 one_cycle 1302 precedence 54 position 54 budget 54 beat_pair 9 beat_pool 3 tangent_positive 3 delta 0.000746204830408145336 score_bound 0.000770125790539468655 
+flat 7 pairs 37 nonzero hybrids 1 improved pairs 0 median_changed 128 median_cycles 4 median_largest_share 0.6568047337278107
+hybrids 1676 one_cycle 50 precedence 4 position 1 budget 1 beat_pair 0 beat_pool 0 tangent_positive 0 delta 0 score_bound 0 
+open 9 pairs 841 nonzero hybrids 462 improved pairs 5 median_changed 118 median_cycles 4 median_largest_share 0.6329113924050633
+hybrids 48900 one_cycle 1115 precedence 1115 position 1115 budget 1111 beat_pair 5 beat_pool 0 tangent_positive 0 delta 0 score_bound 0 
+all 23 pairs 991 nonzero hybrids 485 improved pairs 11 median_changed 126 median_cycles 5 median_largest_share 0.6257309941520468
+hybrids 1890722 one_cycle 2467 precedence 1173 position 1170 budget 1166 beat_pair 14 beat_pool 3 tangent_positive 3 delta 0.000746204830408145336 score_bound 0.000770125790539468655 
+{'case': 'V072', 'group': 'chain', 'n': '384', 'parents': '5', 'pairs': '10', 'max_cycles': '12', 'hybrids': '7384', 'one_cycle': '191', 'precedence': '37', 'position': '37', 'budget': '37', 'beat_pair': '7', 'beat_pool': '3', 'tangent_positive': '3', 'pool_best': '22.9550447647295043', 'new_best': '22.9557909695599125', 'delta': '0.000746204830408145336', 'log_bound': '3.35487419052778869e-05', 'score_bound': '0.000770125790539468655'}

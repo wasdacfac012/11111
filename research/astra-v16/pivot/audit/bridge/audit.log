@@ -1,0 +1,18 @@
+source frozen.inc 5c2f8a92002e818d15ceff925bab0726790f08377c3a172b8b3ce142f7fc3120
+cases 42 states 210
+sum scheduled 2685
+sum walks 1756750
+sum permutations 206920
+sum projected 30765
+sum budget_ok 30490
+sum neg_price 1955
+sum pos_price 1937
+max chain_err 4.596323321948148e-14
+max walk_err 4.1550096696596484e-14
+max gradient_err 8.981311531075162e-10
+max priced_err 4.728475176511704e-10
+min min_unary_slack -8.881784197001252e-15
+min min_gap -3.469446951953614e-18
+min min_prefix_gap -3.8219427622721014e-14
+min min_log_gap 0.00030095397527321274
+min actual upper gap 0.00923509920276544

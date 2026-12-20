@@ -1,0 +1,2 @@
+cases,walks_with_duplicates,subsequences,permutations,window_compatible,budget_ok,budget_fail,capacity_unknown,errors
+160,160,78208,1848000,107,81,26,160,0

@@ -1,0 +1,1 @@
+PASS V004 explicit row permutations counts [matchings, single, precedence, window, budget] [[2, 2, 2, 2, 2], [3, 0, 0, 0, 0], [273, 26, 8, 8, 8]]

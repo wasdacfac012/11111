@@ -1,0 +1,1 @@
+{"cases":48,"kernels":240,"hits":10656,"suffixes":33792,"orders":40800,"max_hit_error":2.0328790734e-19,"max_suffix_error":2.7105054312e-19,"methods":[{"mean_fraction":0.53849074912,"optimal":13},{"mean_fraction":0.64557341742,"optimal":18},{"mean_fraction":0.85716928006,"optimal":27},{"mean_fraction":0.84724125498,"optimal":28}]}

@@ -1,0 +1,15 @@
+{
+  "citing": {
+    "paperId": "133db4e6f71c654c1dd820f933c405d9053b4f9f",
+    "title": "An exact algorithm for the precedence-constrained single-machine scheduling problem",
+    "openAccessPdf": {
+      "url": "https://repository.kulib.kyoto-u.ac.jp/bitstreams/37f7717b-f478-4ed7-822e-03200fa14bf1/download",
+      "status": "GREEN",
+      "license": null
+    }
+  },
+  "citation_query": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s00453-008-9251-6?fields=title,openAccessPdf,citations.title,citations.openAccessPdf",
+  "doi": "https://doi.org/10.1016/j.ejor.2013.02.048",
+  "pdf": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/37f7717b-f478-4ed7-822e-03200fa14bf1/content",
+  "sha256": "3a256474fa4226a07bc128e8ae9d422839dfbaeebcb4682bae7e484f4af2110d"
+}

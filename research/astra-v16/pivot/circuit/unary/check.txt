@@ -1,0 +1,1 @@
+PASS cases 140 all_orders 924640 structural 260263 chain_cells 6955 unary_inequalities 7257560 unary_minima 4060 strict_route_bound 212145 chain_slot_patterns 3584 marginal_cells 4060 max_absolute 1.27673719138e-13 max_marginal 4.4408920985e-16
