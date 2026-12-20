@@ -1,0 +1,7 @@
+01 OK 0.002049814  iter=3038 cold=47.185322189660 aps=16636 joins=114774 tested=36680 valid=36680 improves=1 initial=4
+08 OK 0.0  iter=2875 cold=38.898153997561 aps=15627 joins=107457 tested=37914 valid=37595 improves=0 initial=3
+11 OK 0.0  iter=3243 cold=46.170917290658 aps=17762 joins=122079 tested=39515 valid=39197 improves=0 initial=4
+14 OK 0.0  iter=3035 cold=45.860225725961 aps=16675 joins=115589 tested=36369 valid=36369 improves=0 initial=4
+21 OK 0.0  iter=3022 cold=40.039880848655 aps=16423 joins=112766 tested=33530 valid=31583 improves=0 initial=4
+24 OK 0.0  iter=3145 cold=46.898273208543 aps=17230 joins=118451 tested=36780 valid=36682 improves=0 initial=4
+TOTAL 0.002049814199999389

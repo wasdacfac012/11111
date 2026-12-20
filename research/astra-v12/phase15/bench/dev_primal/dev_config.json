@@ -1,0 +1,26 @@
+{
+  "formal": false,
+  "candidate": {
+    "kind": "command",
+    "command": [
+      "/workspace/scratch/ccb9fc102510/phase15/bench/flow_primal",
+      "{limit}",
+      "{seed}"
+    ]
+  },
+  "uses_saved_witness": false,
+  "extra_time": false,
+  "seed": 15076213,
+  "limit": 4.05,
+  "external": 4.3,
+  "cpu": 6,
+  "source_sha": "c9cbde159d8afdca095b5b3e5967b46769e672292f88dcbb29f6b7f5ea5aca4e",
+  "binary_sha": "3de7b21736bee3306f27ecd64e832c3b8fb478caf750dd80e8fc4b3804c5dcf2",
+  "cases": [
+    "S03-02",
+    "S03-07",
+    "S03-10",
+    "S03-15",
+    "S03-19"
+  ]
+}

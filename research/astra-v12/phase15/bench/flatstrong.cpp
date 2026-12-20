@@ -1,0 +1,218 @@
+// Single-threaded diagnostic. No recipe, no identifier and no saved path in the program.
+// Uses the repository's input, assignment and integer exponential enclosure.
+#define main archive_joint_main
+#include "../../old/AstraJoint.cpp"
+#undef main
+namespace timed {
+using namespace routing;
+using exact::ensure;
+struct E {int i,j,cut; double w;};
+struct Cdf{int i,j,s;};
+struct Best{
+ L top=-inf,second=-inf;int from=-1;
+ inline void add(L v,int i){if(v>top){second=top;top=v;from=i;}else if(v>second)second=v;}
+ inline L except(int i)const{return from==i?second:top;}
+};
+struct Flow {
+ int H,k,dim;
+ L root,bill,base,record,witness;
+ L w[Max][Max];bool allowed[Max][Max]{};
+ vector<Cdf> cuts;vector<vector<int>> at;int offset[Max][Max];
+ vector<pair<int,int>> cand;
+ vector<vector<E>> pairs;
+ vector<int> active[Max];
+ VD x;
+ double b[Max][Max],F[Max][Max],C[Max][Max],P[Max][Max],Hstar[Max][Max];
+ double q[Max][Max],tempo;
+ Seq ref;
+ void build(const char*fname,int keep,int stride){
+   ensure(n>=2&&flat,"only equal-ratio n>=2");
+   ref.resize(n); ifstream fi(fname);for(int&i:ref){ensure(bool(fi>>i)&&i>=1&&i<=n,"bad witness");--i;}
+   auto y=eval(ref);ensure(y.bill<=capB,"infeasible"); H=Q+y.arcs.gain;ensure(H>=10000,"H too small");
+   bill=downward(Z(T)*y.bill,capB);
+   witness=downward(Z(T)*y.arcs.gain,H)-20000LL*y.arcs.risk;
+   auto ap=make_unique<Match>(n+1);
+   for(int i=0;i<=n;i++)for(int j=0;j<=n;j++){
+     if(i==j)continue;
+     if(i==n){if(Lo[j]>0)continue;}
+     else if(j==n){if(Hi[i]!=n-1)continue;}
+     else if(preds[i][j]||(succs[i]&preds[j]).any()||Lo[i]+1>Hi[j]||Lo[j]>Hi[i]+1)continue;
+     ap->w[i][j]=upward(Z(T)*arc[i][j].gain,H)-20000LL*arc[i][j].risk;
+   }
+   ap->solve();base=ap->score;record=base;
+   for(int i=0;i<=n;i++)for(int j=0;j<=n;j++){
+      allowed[i][j]=ap->w[i][j]!=-inf;
+      w[i][j]=allowed[i][j]?ap->w[i][j]+ap->u[i]+ap->v[j]:-inf;ensure(w[i][j]<=0,"reduced");
+   }
+   dim=n;at.resize(n);
+   for(int i=0;i<n;i++)for(int j:post[i]){
+     for(int s=max(0,Lo[j]-1);s<=min(n-2,Hi[i]);s+=stride){
+      at[s+1].push_back(dim);cuts.push_back({i,j,s});dim++;
+    }
+   }
+   k=keep;
+   x.assign(dim,0);for(int c=n;c<dim;c++)x[c]=.085;
+   for(int t=0;t<n;t++)for(int i=0;i<n;i++)if(Lo[i]<=t&&Hi[i]>=t)active[t].push_back(i);
+   set<pair<int,int>> st;
+   for(int i=0;i<n;i++){
+      for(int rev=0;rev<2;rev++){
+        vector<pair<L,int>> a;
+        for(int j=0;j<n;j++)if(rev?allowed[j][i]:allowed[i][j])a.emplace_back(-(rev?w[j][i]:w[i][j]),j);
+        sort(a.begin(),a.end());int cnt=0;
+        for(auto [d,j]:a){ if(cnt++>=k)break;st.insert(rev?make_pair(j,i):make_pair(i,j));}
+      }
+   }
+   for(auto [i,j,s]:cuts)if(allowed[i][j])st.insert({i,j});
+   for(int t=1;t<n;t++)st.insert({ref[t-1],ref[t]});
+   cand.assign(st.begin(),st.end());
+   pairs.resize(n);
+   for(auto [i,j]:cand)for(int t=max(Lo[i]+1,Lo[j]);t<=min(Hi[i]+1,Hi[j]);t++)pairs[t].push_back({i,j,0,0});
+   for(int t=1;t<n;t++){
+     for(int m:at[t]){auto [i,j,s]=cuts[m-n];offset[i][j]=m;}
+     for(auto&e:pairs[t])e.cut=offset[e.i][e.j];
+     for(int m:at[t]){auto [i,j,s]=cuts[m-n];offset[i][j]=0;}
+   }
+   cerr<<"variables "<<dim<<" active arcs "<<cand.size()<<" layers "<<n<<" build "<<sec()<<'\n';
+ }
+ // Integer certificate. Lambda_s*(1[a<s] - 1[b<=s+1] + 1[a=s and b=s+1])>=0 for each precedence a<b.
+ L verify(const VD&y){
+    auto p=make_unique<array<array<L,Max>,Max>>();
+    auto price=[](double a){ensure(isfinite(a)&&abs(a)<100.,"price range");return llround(Scale*a);};
+    int id=n;for(auto [u,v,s]:cuts){
+       L l=price(y[id]*y[id]); ++id;
+       if(s)(*p)[s-1][u]+=l;
+       (*p)[s+1][v]-=l;
+    }
+    L total=base;
+    for(int i=0;i<n;i++){
+       L sum=-price(y[i]);total-=sum;
+       for(int t=n-1;t>=0;t--){sum+=(*p)[t][i];(*p)[t][i]=sum;}
+    }
+    Best a[Max],b0[Max];
+    for(int i:active[0])if(allowed[n][i])a[i].add(w[n][i]+(*p)[0][i],n);
+    for(int t=1;t<n;t++){
+       for(int m:at[t]){auto [i,j,s]=cuts[m-n];w[i][j]+=price(y[m]*y[m]);}
+       for(int j:active[t])b0[j]=Best{};
+       for(int i:active[t-1])if(a[i].top!=-inf)
+         for(int j:active[t])if(allowed[i][j]){
+            L v=a[i].except(j);if(v!=-inf)b0[j].add(v+w[i][j]+(*p)[t][j],i);
+         }
+       for(int j:active[t])a[j]=b0[j];
+       for(int m:at[t]){auto [i,j,s]=cuts[m-n];w[i][j]-=price(y[m]*y[m]);}
+    }
+    L best=-inf;for(int i:active[n-1])if(allowed[i][n]&&a[i].top!=-inf)best=max(best,a[i].top+w[i][n]);
+    ensure(best!=-inf,"empty state");total+=best;
+    ensure(total>=witness,"invalid certificate");record=min(record,total);return total;
+ }
+ void prepare(double t){
+    tempo=t;
+    for(auto [i,j]:cand)q[i][j]=exp(max(-460.,w[i][j]/(Scale*t)));
+    for(int i=0;i<n;i++){
+        q[n][i]=allowed[n][i]?exp(max(-460.,w[n][i]/(Scale*t))):0;
+        q[i][n]=allowed[i][n]?exp(max(-460.,w[i][n]/(Scale*t))):0;
+    }
+    for(int r=1;r<n;r++)for(E&e:pairs[r])e.w=q[e.i][e.j];
+ }
+ double objective(const VD&y,VD&gr){
+    gr.assign(dim,0.);
+    double ans=base/Scale;
+    for(int i=0;i<n;i++){ans+=y[i];gr[i]=1.;}
+    for(int t=0;t<n;t++)fill_n(b[t],n,0.);
+    int id=n;
+    for(auto [u,v,s]:cuts){
+       double d=y[id]*y[id];++id;
+       if(s)b[s-1][u]+=d;
+       b[s+1][v]-=d;
+    }
+    for(int i=0;i<n;i++)b[n-1][i]-=y[i];
+    for(int t=n-2;t>=0;t--)for(int i=0;i<n;i++)b[t][i]+=b[t+1][i];
+    for(int t=0;t<n;t++){
+        auto a=C[t],z=F[t];
+        if(!t){for(int i:active[t])a[i]=q[n][i];}
+        else{
+           fill_n(a,n,0.);auto f=F[t-1];
+           for(auto&e:pairs[t]){
+               if(e.cut)e.w=q[e.i][e.j]*exp(min(110.,y[e.cut]*y[e.cut]/tempo));
+               a[e.j]+=f[e.i]*e.w;
+            }
+        }
+        double m=-1e50;
+        for(int i:active[t])if(a[i]>0)m=max(m,b[t][i]);
+        double sum=0;
+        for(int i:active[t]){
+           z[i]=a[i]>0?a[i]*exp(max(-240.,(b[t][i]-m)/tempo)):0;
+           sum+=z[i];
+        }
+        if(!(sum>1e-250))return 1e100;
+        ans+=m+tempo*log(sum);
+        for(int i:active[t])z[i]/=sum;
+    }
+    double f=0;
+    for(int i:active[n-1])f+=P[n-1][i]=F[n-1][i]*q[i][n];
+    if(!(f>1e-250))return 1e100;
+    ans+=tempo*log(f);for(int i:active[n-1])P[n-1][i]/=f;
+    double r[Max];
+    for(int t=n-1;t>0;t--){
+       for(int j:active[t])r[j]=C[t][j]>1e-250?P[t][j]/C[t][j]:0;
+       auto z=P[t-1];fill_n(z,n,0.);
+       for(const auto&e:pairs[t]){
+           double u=e.w*r[e.j];z[e.i]+=u;
+           if(e.cut)gr[e.cut]+=2*y[e.cut]*u*F[t-1][e.i];
+       }
+       for(int i:active[t-1])z[i]*=F[t-1][i];
+    }
+    for(int i=0;i<n;i++){
+       double v=0;
+       for(int t=0;t<n;t++)Hstar[t][i]=v+=(t>=Lo[i]&&t<=Hi[i]?P[t][i]:0.);
+       gr[i]-=v;
+    }
+    id=n;
+    for(auto [u,v,s]:cuts){
+        gr[id]+=2*y[id]*((s?Hstar[s-1][u]:0.)-Hstar[s+1][v]);id++;
+    }
+    return ans;
+ }
+ void fit(int its,double temp,double deadline){
+    prepare(temp);struct Step{VD s,y;double a,r;};deque<Step>cache;
+    auto dot=[](const VD&x,const VD&y){return inner_product(x.begin(),x.end(),y.begin(),0.);};
+    VD g,g2,d,z(dim);double val=objective(x,g),h=temp;int it=0;
+    for(;it<its&&sec()<deadline;it++){
+        d=g;
+        for(auto p=cache.rbegin();p!=cache.rend();++p){
+           p->a=p->r*dot(p->s,d);for(int i=0;i<dim;i++)d[i]-=p->a*p->y[i];
+        }
+        for(double&u:d)u*=h;
+        for(auto&t:cache){
+           double a=t.a-t.r*dot(t.y,d);for(int i=0;i<dim;i++)d[i]+=a*t.s[i];
+        }
+        double gd=dot(g,d);if(gd<1e-13)break;
+        double step=1.,nv;
+        for(;;){
+           for(int i=0;i<dim;i++)z[i]=x[i]-step*d[i];
+           nv=objective(z,g2);
+           if(nv<=val-1e-4*step*gd||step<1e-8)break;
+           step*=.5;
+        }
+        if(step<1e-8)break;
+        Step q;q.s.resize(dim);q.y.resize(dim);
+        for(int i=0;i<dim;i++){q.s[i]=z[i]-x[i];q.y[i]=g2[i]-g[i];}
+        double sy=dot(q.s,q.y);
+        if(sy>1e-14){q.r=1./sy;h=min(1.,sy/dot(q.y,q.y));cache.push_back(move(q));if(cache.size()>25)cache.pop_front();}
+        x.swap(z);g.swap(g2);val=nv;
+    }
+    L t=verify(x);
+    cerr<<"tau "<<temp<<" it "<<it<<" loss "<<val-witness/Scale<<" verified "<<(t-witness)/Scale<<" upper "<<exact::show(exact::ub(H,t-bill))<<" elapsed "<<sec()<<'\n';
+ }
+};
+}
+int main(int argc,char**argv){
+ using namespace timed;
+ try{
+   ensure(argc>=2&&(argc<4||atoi(argv[3])>=1),"flat witness [width] [stride] [iterations] [end]");AstraTextReader r;ensure(r.load()&&r.finish(),"input");
+   auto f=make_unique<Flow>();f->build(argv[1],argc>2?atoi(argv[2]):8,argc>3?atoi(argv[3]):20);
+   int it=argc>4?atoi(argv[4]):80;
+   double end=argc>5?atof(argv[5]):3.78;
+   for(double t:{.043,.015,.006,.0025})if(sec()<end)f->fit(it,t,end);
+   cout<<n<<" "<<f->H<<" "<<exact::show(exact::ub(f->H,f->base-f->bill))<<" "<<exact::show(exact::ub(f->H,f->record-f->bill))<<" "<<sec()<<'\n';
+ }catch(exception&e){cerr<<e.what()<<'\n';return 2;}
+}

@@ -1,0 +1,26 @@
+01 OK 0.015468818  step=3:4.27175e-05 step=5:0.000279603 passes=6 improves=2 dfs=329582 checked=243760 geo=55301 feas=
+02 OK 0.0  passes=4 improves=0 dfs=1116185 checked=1508519 geo=0 feas=0 pairs=1008911 candidates=10336 initial
+03 OK 0.0  passes=4 improves=0 dfs=8814866 checked=6073052 geo=51 feas=51 pairs=1377841 candidates=350438 init
+04 OK 0.0  passes=4 improves=0 dfs=2356896 checked=1765882 geo=359 feas=359 pairs=1133418 candidates=29005 ini
+05 OK 0.0  passes=4 improves=0 dfs=596466 checked=1135241 geo=36303 feas=201 pairs=809395 candidates=6698 init
+06 OK 0.0  passes=4 improves=0 dfs=9055613 checked=6365479 geo=45 feas=45 pairs=1421689 candidates=358624 init
+07 OK 0.0  passes=4 improves=0 dfs=1378231 checked=1637909 geo=0 feas=0 pairs=1024704 candidates=11660 initial
+08 OK 0.0  passes=4 improves=0 dfs=342603 checked=345982 geo=65626 feas=64905 pairs=153716 candidates=1936 ini
+09 OK 0.0  passes=4 improves=0 dfs=984526 checked=1307952 geo=350 feas=350 pairs=1064422 candidates=16105 init
+10 OK 0.002928777  step=5:7.98202e-05 passes=5 improves=1 dfs=1061773 checked=1794068 geo=1 feas=1 pairs=1330434 candi
+11 OK 0.0  passes=4 improves=0 dfs=220956 checked=195490 geo=34893 feas=34807 pairs=70845 candidates=1374 init
+12 OK 0.0  passes=4 improves=0 dfs=665063 checked=1308690 geo=24342 feas=304 pairs=939772 candidates=8230 init
+13 OK 0.0  passes=4 improves=0 dfs=7259359 checked=5318890 geo=44 feas=44 pairs=1359730 candidates=323698 init
+14 OK 0.0  passes=4 improves=0 dfs=331233 checked=293503 geo=58450 feas=58450 pairs=115685 candidates=1571 ini
+15 OK 0.003049886  step=3:6.84279e-05 passes=5 improves=1 dfs=1085424 checked=1685168 geo=1 feas=1 pairs=1219332 candi
+16 OK 0.0  passes=4 improves=0 dfs=883621 checked=1219510 geo=202 feas=202 pairs=1004679 candidates=12969 init
+17 OK 0.0  passes=4 improves=0 dfs=6636767 checked=4961404 geo=57 feas=57 pairs=1380685 candidates=330102 init
+18 OK 0.0  passes=4 improves=0 dfs=810454 checked=1427257 geo=33131 feas=302 pairs=981591 candidates=10922 ini
+19 OK 0.0  passes=4 improves=0 dfs=406208 checked=852819 geo=0 feas=0 pairs=689108 candidates=4496 initial=40.
+20 OK 0.0  passes=4 improves=0 dfs=2279 checked=275 geo=19 feas=19 pairs=25 candidates=39 initial=29.280896460
+21 OK 0.0  passes=4 improves=0 dfs=298128 checked=281974 geo=52268 feas=51687 pairs=120750 candidates=1712 ini
+22 OK 0.0  passes=4 improves=0 dfs=897987 checked=1500728 geo=38949 feas=263 pairs=990348 candidates=9961 init
+23 OK 0.0  passes=4 improves=0 dfs=7406382 checked=5134661 geo=60 feas=60 pairs=1364945 candidates=299789 init
+24 OK 0.0  passes=4 improves=0 dfs=87218 checked=50283 geo=13168 feas=13168 pairs=5599 candidates=635 initial=
+25 OK 0.0  passes=4 improves=0 dfs=1620648 checked=1580251 geo=259 feas=259 pairs=1093300 candidates=24240 ini
+TOTAL 0.02144748100000271

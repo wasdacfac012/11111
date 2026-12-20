@@ -1,0 +1,22 @@
+{
+  "formal": false,
+  "candidate": {
+    "kind": "command",
+    "command": [
+      "/workspace/scratch/ccb9fc102510/phase14/bin/fused",
+      "{limit}",
+      "{seed}"
+    ]
+  },
+  "uses_saved_witness": false,
+  "extra_time": false,
+  "seed": 15076213,
+  "limit": 0.2,
+  "external": 4.3,
+  "cpu": 6,
+  "source_sha": "c9cbde159d8afdca095b5b3e5967b46769e672292f88dcbb29f6b7f5ea5aca4e",
+  "binary_sha": "2e0b35a815e4a9d499359be8d43616f2cb5626cc75e9b9ff6be536b6e2b1c670",
+  "cases": [
+    "S03-20"
+  ]
+}

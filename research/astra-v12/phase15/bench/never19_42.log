@@ -1,0 +1,19 @@
+variables 1042 active arcs 9258 layers 225 build 0.0373306
+tau 0.024 it 180 loss 14.1928 verified 13.8199 upper 40.8371294886 elapsed 1.33452
+tau 0.009 it 180 loss 13.7518 verified 13.6446 upper 40.8299735230 elapsed 2.41049
+cuts 212 of 212 payments 893915 gap 0.609852 t 2.43861
+noreturn 139 gap 9.37397 incidence 197982 elapsed 2.48865
+tau 0.004 it 180 loss 13.1271 verified 13.0835 upper 40.8070712263 elapsed 4.44557
+cuts 243 of 243 payments 1056793 gap 0.551655 t 4.48308
+noreturn 98 gap 5.49203 incidence 256962 elapsed 4.52992
+tau 0.0025 it 180 loss 12.9024 verified 12.8792 upper 40.7987317824 elapsed 6.83961
+cuts 219 of 219 payments 1108277 gap 0.437636 t 6.87666
+noreturn 109 gap 2.97779 incidence 328900 elapsed 6.91586
+tau 0.0017 it 180 loss 12.7821 verified 12.7651 upper 40.7940794093 elapsed 9.89018
+cuts 207 of 207 payments 1203511 gap 0.429048 t 9.93799
+noreturn 93 gap 11.1691 incidence 256066 elapsed 9.97694
+tau 0.0012 it 180 loss 12.7062 verified 12.6938 upper 40.7911718496 elapsed 13.8266
+cuts 255 of 255 payments 1280191 gap 0.572418 t 13.9063
+noreturn 90 gap 3.65452 incidence 250759 elapsed 13.9867
+tau 0.0008 it 180 loss 12.6732 verified 12.6657 upper 40.7900229416 elapsed 18.4158
+225 31661816 41.7355075950 40.7900229416 18.4158

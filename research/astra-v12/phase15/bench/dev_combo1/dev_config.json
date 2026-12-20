@@ -1,0 +1,26 @@
+{
+  "formal": false,
+  "candidate": {
+    "kind": "command",
+    "command": [
+      "/workspace/scratch/ccb9fc102510/phase15/bench/combo",
+      "__WITNESS__",
+      "{limit}",
+      "1"
+    ]
+  },
+  "uses_saved_witness": true,
+  "extra_time": true,
+  "seed": 15076213,
+  "limit": 3.76,
+  "external": 4.3,
+  "cpu": 6,
+  "source_sha": "1a2c61d06f859e2dd06a549bb00afcb1ed083b86b1a35dfb49d3b77bc371ef0c",
+  "binary_sha": "84b1c52e96740a3a2d3ad1eb62b65ad66f9fe7c79d8216b1a3fea2cdee0d99f2",
+  "cases": [
+    "S03-01",
+    "S03-08",
+    "S03-14",
+    "S03-21"
+  ]
+}

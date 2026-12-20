@@ -1,0 +1,27 @@
+{
+  "formal": false,
+  "candidate": {
+    "kind": "command",
+    "command": [
+      "/workspace/scratch/ccb9fc102510/phase15/bin/hit",
+      "auto",
+      "3.93",
+      "{seed}"
+    ]
+  },
+  "uses_saved_witness": false,
+  "extra_time": false,
+  "seed": 15076213,
+  "limit": 4.05,
+  "external": 4.3,
+  "cpu": 8,
+  "source_sha": "1a2c61d06f859e2dd06a549bb00afcb1ed083b86b1a35dfb49d3b77bc371ef0c",
+  "binary_sha": "b75fff339a1fe3404a6acd1b90495c2f347f9d033f8c295b68612ea61c8f7256",
+  "cases": [
+    "S03-02",
+    "S03-07",
+    "S03-10",
+    "S03-15",
+    "S03-19"
+  ]
+}

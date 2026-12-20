@@ -1,0 +1,32 @@
+variables 7851 active arcs 13167 layers 445 build 0.237263
+tau 0.02 it 115 loss 13.0316 verified 12.2244 upper 44.4903732627 elapsed 4.2057
+tau 0.006 it 115 loss 11.9034 verified 11.7824 upper 44.4707129386 elapsed 7.49937
+noreturn 312 gap 0.708431 incidence 429756 elapsed 7.9063
+tau 0.003 it 115 loss 11.5953 verified 11.5459 upper 44.4601955958 elapsed 11.828
+noreturn 303 gap 0.820987 incidence 433289 elapsed 12.2978
+tau 0.002 it 115 loss 11.4424 verified 11.4131 upper 44.4542917095 elapsed 16.1155
+noreturn 302 gap 1.07728 incidence 399323 elapsed 16.9439
+tau 0.0015 it 115 loss 11.3476 verified 11.322 upper 44.4502436859 elapsed 21.0182
+noreturn 273 gap 0.489105 incidence 296721 elapsed 21.3842
+tau 0.0012 it 115 loss 11.2905 verified 11.2714 upper 44.4479938893 elapsed 24.9265
+noreturn 238 gap 0.251562 incidence 203407 elapsed 25.3317
+tau 0.001 it 115 loss 11.2502 verified 11.234 upper 44.4463327211 elapsed 28.5152
+noreturn 298 gap 0.462256 incidence 558762 elapsed 28.9494
+tau 0.0009 it 115 loss 11.2163 verified 11.2005 upper 44.4448433672 elapsed 32.3613
+noreturn 310 gap 0.317477 incidence 476051 elapsed 32.932
+tau 0.0008 it 115 loss 11.186 verified 11.1704 upper 44.4435060242 elapsed 36.683
+noreturn 223 gap 0.279845 incidence 294986 elapsed 37.2046
+tau 0.0007 it 115 loss 11.1628 verified 11.1497 upper 44.4425831288 elapsed 41.6908
+noreturn 181 gap 0.239666 incidence 210385 elapsed 42.176
+tau 0.0006 it 115 loss 11.1433 verified 11.1329 upper 44.4418372596 elapsed 47.0841
+noreturn 201 gap 0.2184 incidence 205096 elapsed 47.7383
+tau 0.00055 it 115 loss 11.1284 verified 11.1182 upper 44.4411822718 elapsed 53.1804
+noreturn 157 gap 0.205773 incidence 148554 elapsed 53.7682
+tau 0.0005 it 115 loss 11.1157 verified 11.1065 upper 44.4406633885 elapsed 59.1679
+noreturn 257 gap 0.312055 incidence 532048 elapsed 60.0291
+tau 0.00045 it 115 loss 11.1042 verified 11.0963 upper 44.4402088472 elapsed 65.3022
+noreturn 222 gap 0.256703 incidence 365586 elapsed 65.6869
+tau 0.0004 it 115 loss 11.0944 verified 11.087 upper 44.4397964129 elapsed 70.6411
+noreturn 200 gap 0.309037 incidence 248606 elapsed 71.1513
+tau 0.00035 it 93 loss 11.0872 verified 11.0802 upper 44.4394937878 elapsed 75.2914
+445 60339731 45.4630980804 44.4394937878 75.2915

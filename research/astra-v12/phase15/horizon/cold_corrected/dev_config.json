@@ -1,0 +1,24 @@
+{
+  "formal": false,
+  "candidate": {
+    "kind": "command",
+    "command": [
+      "/workspace/scratch/ccb9fc102510/phase15/bin/cold",
+      "3.90"
+    ]
+  },
+  "uses_saved_witness": false,
+  "extra_time": false,
+  "seed": 15076213,
+  "limit": 4.05,
+  "external": 4.3,
+  "cpu": 0,
+  "source_sha": "c9cbde159d8afdca095b5b3e5967b46769e672292f88dcbb29f6b7f5ea5aca4e",
+  "binary_sha": "2a83c643fb18961959699e4083e802ce0a3c8dd839484ea2d64dcfa5f98b80c8",
+  "cases": [
+    "S03-04",
+    "S03-09",
+    "S03-16",
+    "S03-25"
+  ]
+}

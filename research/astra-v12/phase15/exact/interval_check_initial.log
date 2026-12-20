@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ccb9fc102510/phase15/exact/interval_check.py", line 48, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase15/exact/interval_check.py", line 44, in main
+    for row in check(r,solver):
+               ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase15/exact/interval_check.py", line 21, in check
+    G=sum(g[i][j]for i,j in zip(x,x[1:]));R=sum(z[i][j]for i,j in zip(x,x[1:]))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase15/exact/interval_check.py", line 21, in <genexpr>
+    G=sum(g[i][j]for i,j in zip(x,x[1:]));R=sum(z[i][j]for i,j in zip(x,x[1:]))
+          ~~~~^^^
+IndexError: list index out of range

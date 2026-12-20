@@ -1,0 +1,21 @@
+{
+  "case": "P15-12",
+  "method": "pair",
+  "cmd": [
+    "./pair",
+    "../bench/B01/formal/r1/P15-12.baseline.out",
+    "350",
+    "2.65"
+  ],
+  "input": "../bench/B01/blind/inputs/P15-12.in",
+  "sha256": "f54a58895827eb11326d9498b09f53437e25fabe82428578eae1f564169c1e87",
+  "cpu": 0,
+  "witness": "../bench/B01/formal/r1/P15-12.baseline.out",
+  "witness_sha256": "a033dfda82cab20ea1af605064f956f0db261bbf1694b1650db1594b60cbe58e",
+  "witness_decimal": "62.4314901263574685640394512094504752065903749182731222414801",
+  "exit": 3,
+  "wall_s": 0.003323597999951744,
+  "binary_sha256": "85debd04bc70506db403208dbb5e65200514dee53214588da000cdf1e6ca45d8",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

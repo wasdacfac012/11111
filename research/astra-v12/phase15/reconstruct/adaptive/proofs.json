@@ -1,0 +1,21 @@
+{
+  "files": {
+    "S03-05.nums": [
+      860708,
+      "26a7a7cfd7601b148482268151c3ae3772bc80fe96389fcfe9117fa59dbd1ed0"
+    ],
+    "S03-12.nums": [
+      894448,
+      "85118ece534ccc9cba4668f520240544bda3a7ab5935abffa7f24402aca50ad9"
+    ],
+    "S03-18.nums": [
+      1024889,
+      "e720a10752b6b8b7a5c57aa24c0dc97d0e7d2b424263f8102cb6440c110cc1a8"
+    ],
+    "S03-22.nums": [
+      1363302,
+      "1d2db1ee5f099a66d5cba399afebef4ef5197c682c04475b87ffb15148f2f8ae"
+    ]
+  },
+  "parts": 13
+}

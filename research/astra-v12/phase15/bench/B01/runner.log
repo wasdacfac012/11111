@@ -1,0 +1,149 @@
+/workspace/scratch/ccb9fc102510/phase15/bench/B01/blind 37 manifest_sha256 53ec221433c37a90b01e324bf7fff7c35711c92b4771e318b5f5e5cbc8637d8c
+37 generation witnesses valid
+round 1 B15-01 [('baseline', 'OK', 45.2859035075), ('candidate', 'OK', 45.2859035075)]
+round 1 B15-02 [('candidate', 'OK', 44.1059168776), ('baseline', 'OK', 44.1059168776)]
+round 1 B15-03 [('candidate', 'OK', 37.4450688765), ('baseline', 'OK', 37.4733503048)]
+round 1 B15-04 [('baseline', 'OK', 32.835275715), ('candidate', 'OK', 33.0294884533)]
+round 1 B15-05 [('candidate', 'OK', 27.8698274583), ('baseline', 'OK', 27.8698274583)]
+round 1 B15-06 [('baseline', 'OK', 41.58768839), ('candidate', 'OK', 41.5487610464)]
+round 1 B15-07 [('baseline', 'OK', 33.697842787), ('candidate', 'OK', 33.697842787)]
+round 1 B15-08 [('baseline', 'OK', 39.050048263), ('candidate', 'OK', 39.050048263)]
+round 1 B15-09 [('baseline', 'OK', 29.2640366533), ('candidate', 'OK', 29.3020907509)]
+round 1 B15-10 [('candidate', 'OK', 36.1288422259), ('baseline', 'OK', 36.1310619166)]
+round 1 B15-11 [('baseline', 'OK', 45.2846322113), ('candidate', 'OK', 45.2846322113)]
+round 1 B15-12 [('candidate', 'OK', 26.8309846168), ('baseline', 'OK', 26.8309846168)]
+round 1 B15-13 [('candidate', 'OK', 28.3316199147), ('baseline', 'OK', 28.2883756846)]
+round 1 B15-14 [('candidate', 'OK', 45.2222941756), ('baseline', 'OK', 45.2222941756)]
+round 1 B15-15 [('candidate', 'OK', 45.9715608623), ('baseline', 'OK', 45.9715608623)]
+round 1 B15-16 [('candidate', 'OK', 35.9014224561), ('baseline', 'OK', 35.8187791826)]
+round 1 B15-17 [('candidate', 'OK', 31.5136409606), ('baseline', 'OK', 31.5393146579)]
+round 1 B15-18 [('baseline', 'OK', 27.7513262329), ('candidate', 'OK', 27.7702328265)]
+round 1 B15-19 [('baseline', 'OK', 42.4257546019), ('candidate', 'OK', 42.4257546019)]
+round 1 B15-20 [('baseline', 'OK', 31.2713974401), ('candidate', 'OK', 31.2713974401)]
+round 1 B15-21 [('baseline', 'OK', 39.489643374), ('candidate', 'OK', 39.489643374)]
+round 1 B15-22 [('candidate', 'OK', 27.2243842645), ('baseline', 'OK', 27.2243842645)]
+round 1 B15-23 [('baseline', 'OK', 33.6913231426), ('candidate', 'OK', 33.6710449156)]
+round 1 B15-24 [('candidate', 'OK', 49.8096090771), ('baseline', 'OK', 49.8096090771)]
+round 1 B15-25 [('candidate', 'OK', 28.0438448305), ('baseline', 'OK', 27.912698168)]
+round 1 P15-01 [('candidate', 'OK', 66.3289204554), ('baseline', 'OK', 66.3289204554)]
+round 1 P15-02 [('candidate', 'OK', 33.6215666248), ('baseline', 'OK', 33.6215666248)]
+round 1 P15-03 [('candidate', 'OK', 35.8486124662), ('baseline', 'OK', 36.2583587515)]
+round 1 P15-04 [('baseline', 'OK', 41.3695457246), ('candidate', 'OK', 41.307291988)]
+round 1 P15-05 [('candidate', 'OK', 29.6655257257), ('baseline', 'OK', 28.8293201337)]
+round 1 P15-06 [('candidate', 'OK', 32.5073050905), ('baseline', 'OK', 32.56317267)]
+round 1 P15-07 [('candidate', 'OK', 31.1556735598), ('baseline', 'OK', 31.1556735598)]
+round 1 P15-08 [('baseline', 'OK', 30.1546885797), ('candidate', 'OK', 30.1578366618)]
+round 1 P15-09 [('candidate', 'OK', 27.9758932706), ('baseline', 'OK', 27.9758932706)]
+round 1 P15-10 [('candidate', 'OK', 34.7867860432), ('baseline', 'OK', 34.7867860432)]
+round 1 P15-11 [('baseline', 'OK', 0.0), ('candidate', 'OK', 0.0)]
+round 1 P15-12 [('baseline', 'OK', 62.4314901264), ('candidate', 'OK', 62.4314901264)]
+round 2 B15-01 [('candidate', 'OK', 45.2887041439), ('baseline', 'OK', 45.3135222797)]
+round 2 B15-02 [('baseline', 'OK', 44.1059168776), ('candidate', 'OK', 44.1059168776)]
+round 2 B15-03 [('baseline', 'OK', 37.475595632), ('candidate', 'OK', 37.4673538038)]
+round 2 B15-04 [('candidate', 'OK', 33.0272523711), ('baseline', 'OK', 32.878632946)]
+round 2 B15-05 [('baseline', 'OK', 27.8818883352), ('candidate', 'OK', 27.8698274583)]
+round 2 B15-06 [('candidate', 'OK', 41.5732334109), ('baseline', 'OK', 41.598252388)]
+round 2 B15-07 [('candidate', 'OK', 33.7015815878), ('baseline', 'OK', 33.7015815878)]
+round 2 B15-08 [('candidate', 'OK', 39.0239419539), ('baseline', 'OK', 39.0302785938)]
+round 2 B15-09 [('candidate', 'OK', 29.3020907509), ('baseline', 'OK', 29.2801407188)]
+round 2 B15-10 [('baseline', 'OK', 36.1310619166), ('candidate', 'OK', 36.1288422259)]
+round 2 B15-11 [('candidate', 'OK', 45.2846322113), ('baseline', 'OK', 45.2846322113)]
+round 2 B15-12 [('baseline', 'OK', 26.8309846168), ('candidate', 'OK', 26.8309846168)]
+round 2 B15-13 [('baseline', 'OK', 28.2924520677), ('candidate', 'OK', 28.2933249491)]
+round 2 B15-14 [('baseline', 'OK', 45.1827368711), ('candidate', 'OK', 45.1827368711)]
+round 2 B15-15 [('baseline', 'OK', 45.9630738848), ('candidate', 'OK', 45.9630738848)]
+round 2 B15-16 [('baseline', 'OK', 35.8521702714), ('candidate', 'OK', 35.9014224561)]
+round 2 B15-17 [('baseline', 'OK', 31.5022752313), ('candidate', 'OK', 31.5042097495)]
+round 2 B15-18 [('candidate', 'OK', 27.7684431656), ('baseline', 'OK', 27.7513262329)]
+round 2 B15-19 [('candidate', 'OK', 42.4257546019), ('baseline', 'OK', 42.4257546019)]
+round 2 B15-20 [('candidate', 'OK', 31.2713974401), ('baseline', 'OK', 31.2713974401)]
+round 2 B15-21 [('candidate', 'OK', 39.4856875431), ('baseline', 'OK', 39.4856875431)]
+round 2 B15-22 [('baseline', 'OK', 27.2243842645), ('candidate', 'OK', 27.2243842645)]
+round 2 B15-23 [('candidate', 'OK', 33.6986926982), ('baseline', 'OK', 33.6613459337)]
+round 2 B15-24 [('baseline', 'OK', 49.8096090771), ('candidate', 'OK', 49.8096090771)]
+round 2 B15-25 [('baseline', 'OK', 27.9009816982), ('candidate', 'OK', 28.0176294512)]
+round 2 P15-01 [('baseline', 'OK', 66.3747481235), ('candidate', 'OK', 66.3601114599)]
+round 2 P15-02 [('baseline', 'OK', 33.6215666248), ('candidate', 'OK', 33.6215666248)]
+round 2 P15-03 [('baseline', 'OK', 35.9690413364), ('candidate', 'OK', 35.9768736077)]
+round 2 P15-04 [('candidate', 'OK', 41.3481366549), ('baseline', 'OK', 41.2471973978)]
+round 2 P15-05 [('baseline', 'OK', 28.4488952195), ('candidate', 'OK', 28.8704130604)]
+round 2 P15-06 [('baseline', 'OK', 32.4882165802), ('candidate', 'OK', 32.4915354885)]
+round 2 P15-07 [('baseline', 'OK', 31.1556735598), ('candidate', 'OK', 31.1556735598)]
+round 2 P15-08 [('candidate', 'OK', 30.1556870516), ('baseline', 'OK', 30.1411545164)]
+round 2 P15-09 [('baseline', 'OK', 27.9758932706), ('candidate', 'OK', 27.9758932706)]
+round 2 P15-10 [('baseline', 'OK', 34.7867860432), ('candidate', 'OK', 34.7867860432)]
+round 2 P15-11 [('candidate', 'OK', 0.0), ('baseline', 'OK', 0.0)]
+round 2 P15-12 [('candidate', 'OK', 62.4314901264), ('baseline', 'OK', 62.4314901264)]
+{
+  "freeze_sha256": "8e7a3aa38535fdac5e5ac81b041f13e08843fa7596ea35a72f232bab87adaa68",
+  "runs": 148,
+  "failures": 0,
+  "internal_failures": 0,
+  "S03_915": "UNVERIFIED",
+  "groups": {
+    "blind-ordinary": {
+      "cases": 25,
+      "wins": 7,
+      "ties": 11,
+      "losses": 7,
+      "delta": "0.35393577590",
+      "upper": "1147.890687564105",
+      "baseline": {
+        "round1": "905.8330295653",
+        "round2": "905.8356832214",
+        "mean": "905.83435639335",
+        "decimal_mean": "905.83435639331300640527427751862048213749804304883443970001325",
+        "upper_gap": "242.05633117079199359472572248137951786250195695116556029998675",
+        "statuses": {
+          "OK": 50
+        },
+        "max_wall_s": 3.975654351999765,
+        "max_rss_kib": 134432
+      },
+      "candidate": {
+        "round1": "906.2258567740",
+        "round2": "906.1507275645",
+        "mean": "906.18829216925",
+        "decimal_mean": "906.18829216926317166140507905147977639996432343539219159431055",
+        "upper_gap": "241.70239539484182833859492094852022360003567656460780840568945",
+        "statuses": {
+          "OK": 50
+        },
+        "max_wall_s": 3.9699025300001267,
+        "max_rss_kib": 139944
+      }
+    },
+    "blind-stress": {
+      "cases": 12,
+      "wins": 3,
+      "ties": 6,
+      "losses": 3,
+      "delta": "0.42249511095",
+      "upper": "625.691005415990",
+      "baseline": {
+        "round1": "425.4754159397",
+        "round2": "424.6406627986",
+        "mean": "425.05803936915",
+        "decimal_mean": "425.058039369186080088561350587405726897635557136022885570609400",
+        "upper_gap": "200.63296604680391991143864941259427310236444286397711442939060",
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 3.962586377000207,
+        "max_rss_kib": 145952
+      },
+      "candidate": {
+        "round1": "425.7869020124",
+        "round2": "425.1741669478",
+        "mean": "425.4805344801",
+        "decimal_mean": "425.480534480139984848888790641978478455769825597191096184087300",
+        "upper_gap": "200.21047093585001515111120935802152154423017440280890381591270",
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 3.972451670999817,
+        "max_rss_kib": 145052
+      }
+    }
+  }
+}

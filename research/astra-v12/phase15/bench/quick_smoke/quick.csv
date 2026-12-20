@@ -1,0 +1,2 @@
+case,role,type,n,solver,program,round,run_order,seed,out_sha256,status,returncode,wall_s,cpu_s,rss_kib,reason,score,cost,gain_milli,risk_milli,cpu,input_sha256,upper,fused_score,fused_wall,delta,gap,extra_time_warm,witness_sha
+S03-20,historical-S03,exact,13,candidate,candidate,1,1,15076213,92872ff70756f54a6aa9a0a055e96dfefbaa020ec19f3ab4347ab6325607503f,OK,0,0.011589328000013666,0.006262,28168,,29.2808964608,12706347900,749475,4675,6,b281d6d7689f61cd1c9bc67f488551a52416b9946e41364b34a2306eb3f96ba1,29.280896460766,29.2808964608,0.011831043999961821,0E-10,0,False,

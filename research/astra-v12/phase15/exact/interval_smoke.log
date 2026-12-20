@@ -1,0 +1,6 @@
+{"n":200,"k":58,"initial":47.02569834085427,"best":47.02569834085427,"gain":0,"roots":12,"complete":4,"skip":0,"positive":0,"nodes":236314,"leaves":10,"hits":0,"sec":0.888287668,"rss":5392}
+{"n":500,"k":58,"initial":35.14867351392361,"best":35.14867351392361,"gain":0,"roots":22,"complete":0,"skip":0,"positive":0,"nodes":512000,"leaves":0,"hits":0,"sec":1.500412889,"rss":6608}
+{"n":445,"k":58,"initial":43.94981485463153,"best":43.95222421767603,"gain":0.002409363044491408,"roots":29,"complete":29,"skip":0,"positive":1,"nodes":3374,"leaves":30,"hits":1,"sec":0.019940632,"rss":6628}
+{"n":445,"k":58,"initial":47.98428789668688,"best":47.98633771093803,"gain":0.002049814251150205,"roots":29,"complete":28,"skip":0,"positive":1,"nodes":49883,"leaves":30,"hits":1,"sec":0.320854998,"rss":6556}
+{"n":445,"k":58,"initial":32.72414647812156,"best":32.72414647812156,"gain":0,"roots":23,"complete":0,"skip":0,"positive":0,"nodes":537600,"leaves":0,"hits":0,"sec":1.500198157,"rss":6256}
+{"n":320,"k":58,"initial":29.82379174773272,"best":29.82379174773272,"gain":0,"roots":12,"complete":0,"skip":0,"positive":0,"nodes":273408,"leaves":0,"hits":0,"sec":1.502363126,"rss":5392}

@@ -1,0 +1,11 @@
+In file included from /usr/include/c++/14/algorithm:60,
+                 from /usr/include/x86_64-linux-gnu/c++/14/bits/stdc++.h:51,
+                 from phase15/corridor/../../phase14/fused.cpp:5,
+                 from phase15/corridor/cross.cpp:7:
+In function ‘typename __gnu_cxx::__enable_if<std::__is_scalar<_Tp>::__value, void>::__type std::__fill_a1(_ForwardIterator, _ForwardIterator, const _Tp&) [with _ForwardIterator = int*; _Tp = int]’,
+    inlined from ‘void std::__fill_a(_FIte, _FIte, const _Tp&) [with _FIte = int*; _Tp = int]’ at /usr/include/c++/14/bits/stl_algobase.h:998:21,
+    inlined from ‘void std::fill(_ForwardIterator, _ForwardIterator, const _Tp&) [with _ForwardIterator = int*; _Tp = int]’ at /usr/include/c++/14/bits/stl_algobase.h:1029:20,
+    inlined from ‘void crossing::makecover()’ at phase15/corridor/cross.cpp:33:19:
+/usr/include/c++/14/bits/stl_algobase.h:952:18: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ specified bound between 18446744065119617028 and 18446744073709551612 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+  952 |         *__first = __tmp;
+      |         ~~~~~~~~~^~~~~~~

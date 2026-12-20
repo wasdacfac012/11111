@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ccb9fc102510/phase15/exact/clock_check.py", line 56, in <module>
+    if __name__=='__main__':check()
+                            ^^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase15/exact/clock_check.py", line 47, in check
+    assert not r.returncode,(e,r.stderr)
+           ^^^^^^^^^^^^^^^^
+AssertionError: ({'case': 'E000', 'n': '7', 'valid': '12', 'opt_score': '29.2629080950831751590503330041407191151684988606353046615288', 'cost': '7847589175', 'gain': '378723', 'risk': '2960', 'sha256': '570ed7d85796b2c4262258d8feb55a1154d83cc163118a2612414a76e76a3ac0'}, b'dual overflow\n')

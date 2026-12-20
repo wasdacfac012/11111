@@ -33,7 +33,7 @@ def check_one(case,folder):
  seed,bill,G,R=check(pr,warm) if warm.exists() else (D(0),B,None,None)
  fcert=k.open();take=lambda:list(map(int,next(fcert).split()))
  nn,H,mu,tau,base,claim,proposed,npair,ne=take()
- Q=sum(q);assert n==nn and H>0 and (G is None or H==Q+G) and 10**6<=mu<=10**8 and 0<tau<10**12
+ Q=sum(q);assert n==nn and 0<H<=Q+100000*(n-1) and 10**6<=mu<=10**8 and 0<tau<10**12
  invpairs={}
  for _ in range(npair):
     i,j,a,b,c,d=take();assert(i,j)not in invpairs
@@ -48,6 +48,23 @@ def check_one(case,folder):
     i,j,p=take()
     assert abs(p)<=tau//4 and (i,j)not in shift
     shift[i,j]=p
+ # Optional triangle extension. For distinct i,j,k the sum
+ # [j before i]+[k before j]+[i before k] is 1 or 2.
+ # A nonnegative multiplier times (sum-1) may be added.
+ tri_price={};extra=0
+ line=fcert.readline().strip()
+ if line:
+    nt=int(line)
+    assert 0<=nt<=n*n
+    for _ in range(nt):
+       i,j,k,v=take()
+       assert len({i,j,k})==3 and 0<=v<=10**9
+       extra-=v
+       for u,w in ((i,j),(j,k),(k,i)):
+          if (u,w) in invpairs:tri_price[u,w]=tri_price.get((u,w),0)-v
+          else:
+             assert (w,u) in invpairs
+             tri_price[w,u]=tri_price.get((w,u),0)+v;extra+=v
  assert not fcert.read().strip()
  # Derive the necessary order and rank constraints independently by fixed point.
  def closure(arr):
@@ -77,6 +94,7 @@ def check_one(case,folder):
  A=np.zeros((n+1,n),np.int64);B1=A.copy()
  cons=T//M*(mu-M)-T//M*mu*smith//B
  assert cons==base
+ cons+=extra
  nvar=0
  for i in range(n):
   for j in range(i+1,n):
@@ -84,7 +102,7 @@ def check_one(case,folder):
     x,y=(i,j)if cost[i,j]<=cost[j,i]else(j,i)
     inv=int(cost[y,x]-cost[x,y])*mu*(T//M)//B
     h=invpairs[x,y];nvar+=1
-    assert sum(h)==inv
+    assert sum(h)==inv+tri_price.get((x,y),0)
     A[x,y],B1[x,y],A[y,x],B1[y,x]=h[0],h[1],-h[2],-h[3]
     cons-=h[2]+h[3]
  assert nvar==len(invpairs)

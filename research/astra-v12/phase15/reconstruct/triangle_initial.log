@@ -1,0 +1,3 @@
+First run exited 4 with an overstrict assertion |sqrt(lambda)|<1 in integer conversion.
+The input was from adapt_check.py; mu=31000000 initial and H=929690 in the first stage. This was a diagnostic refusal before certification and not a negative slack.
+Integer conversion now projects the nonnegative price to <=100 (10^9 integer units) before splitting the inversion coefficients. Any nonnegative value gives the same validity argument.

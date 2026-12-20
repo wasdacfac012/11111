@@ -1,0 +1,9 @@
+variables 1245 active arcs 5113 layers 445 build 0.0868748
+tau 0.065 it 80 loss 21.5062 verified 15.8659 upper 44.6526793113 elapsed 0.51681
+tau 0.023 it 80 loss 13.2106 verified 13.8523 upper 44.5628572019 elapsed 0.816048
+tau 0.009 it 80 loss 12.0492 verified 13.9207 upper 44.5659031327 elapsed 1.17431
+tau 0.0035 it 80 loss 16.3167 verified 16.2732 upper 44.6708709363 elapsed 1.56184
+tau 0.0015 it 80 loss 29.7985 verified 27.6742 upper 45.1830790340 elapsed 1.8989
+tau 0.0006 it 18 loss 43.0328 verified 36.6842 upper 45.5920140679 elapsed 2.10637
+tau 0.00025 it 73 loss 47.8943 verified 42.1785 upper 45.8431994313 elapsed 2.71616
+445 60339731 45.4630980804 44.5628572019 2.7162

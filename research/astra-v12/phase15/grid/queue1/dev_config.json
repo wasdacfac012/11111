@@ -1,0 +1,26 @@
+{
+  "formal": false,
+  "candidate": {
+    "kind": "command",
+    "command": [
+      "/workspace/scratch/ccb9fc102510/phase15/bin/queue",
+      "3.86",
+      "9"
+    ]
+  },
+  "uses_saved_witness": false,
+  "extra_time": false,
+  "seed": 15076213,
+  "limit": 4.05,
+  "external": 4.3,
+  "cpu": 8,
+  "source_sha": "1a2c61d06f859e2dd06a549bb00afcb1ed083b86b1a35dfb49d3b77bc371ef0c",
+  "binary_sha": "ae32e52506ba79ef7b63eff246b4367ea96b075fc640523cfe6b367f17430af5",
+  "cases": [
+    "S03-03",
+    "S03-06",
+    "S03-13",
+    "S03-17",
+    "S03-23"
+  ]
+}

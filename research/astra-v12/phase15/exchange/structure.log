@@ -1,0 +1,12 @@
+01 n 445 moving [ 14.  62. 158.] windows [ 22.  89. 222.] gain_loss quantiles [    0.  4428. 34884. 53032. 63017.] rank avg 3.3
+02 n 445 moving [ 22. 132. 292.] windows [ 6. 29. 78.] gain_loss quantiles [    0.  8403. 43648. 59492. 70068.] rank avg 5.3
+03 n 500 moving [ 10.  50. 135.] windows [ 24.  76. 133.] gain_loss quantiles [    0. 25742. 49226. 64866. 86619.] rank avg 19.6
+07 n 500 moving [ 28. 151. 349.] windows [ 7. 33. 90.] gain_loss quantiles [    0. 11368. 45304. 56570. 70329.] rank avg 5.5
+08 n 320 moving [ 7. 38. 99.] windows [ 16.  64. 160.] gain_loss quantiles [    0.  5039. 35917. 59332. 72580.] rank avg 3.7
+10 n 410 moving [ 21. 130. 284.] windows [ 5. 25. 74.] gain_loss quantiles [    0.  7847. 43703. 60181. 64178.] rank avg 5.7
+11 n 200 moving [ 4. 28. 63.] windows [ 10.  40. 100.] gain_loss quantiles [    0.  5308. 24225. 48115. 60530.] rank avg 2.9
+14 n 410 moving [  8.  49. 145.] windows [ 20.  82. 204.] gain_loss quantiles [    0.  4825. 35217. 55316. 65640.] rank avg 3.7
+15 n 445 moving [ 21. 124. 305.] windows [ 5. 27. 76.] gain_loss quantiles [    0. 10447. 46000. 62084. 79779.] rank avg 5.6
+19 n 225 moving [ 11.  64. 159.] windows [ 3. 14. 41.] gain_loss quantiles [    0.  5656. 40434. 55064. 75108.] rank avg 4.2
+21 n 320 moving [  7.  39. 101.] windows [ 16.  64. 160.] gain_loss quantiles [    0.  6086. 36508. 55382. 79690.] rank avg 3.8
+24 n 100 moving [ 3. 12. 26.] windows [ 5. 20. 50.] gain_loss quantiles [    0.  3711. 14343. 17283. 18303.] rank avg 2.9

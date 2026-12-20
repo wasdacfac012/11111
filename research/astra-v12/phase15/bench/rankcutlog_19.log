@@ -1,0 +1,14 @@
+variables 781 active arcs 3513 layers 225 build 0.0238642
+tau 0.024 it 170 loss 14.2085 verified 14.4984 upper 40.8648490202 elapsed 0.593006
+tau 0.009 it 170 loss 13.7669 verified 14.6347 upper 40.8704190662 elapsed 1.0808
+cuts 122 of 122 payments 32271 gap 0.377557 t 1.08518
+tau 0.004 it 170 loss 13.4626 verified 14.6912 upper 40.8727294791 elapsed 1.49732
+cuts 116 of 116 payments 35429 gap 0.37541 t 1.50245
+tau 0.0025 it 170 loss 13.3229 verified 14.8685 upper 40.8799742034 elapsed 1.93455
+cuts 116 of 116 payments 31521 gap 0.407186 t 1.93994
+tau 0.0017 it 170 loss 13.2413 verified 14.9904 upper 40.8849593460 elapsed 2.49691
+cuts 114 of 114 payments 30423 gap 0.36372 t 2.50213
+tau 0.0012 it 170 loss 13.1947 verified 14.9785 upper 40.8844732062 elapsed 2.98771
+cuts 105 of 105 payments 29718 gap 0.230421 t 2.99295
+tau 0.0008 it 170 loss 13.1619 verified 14.9644 upper 40.8838955986 elapsed 3.49834
+225 31661816 41.7355075950 40.8648490202 3.49836

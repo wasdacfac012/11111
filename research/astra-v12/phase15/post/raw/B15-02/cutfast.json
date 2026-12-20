@@ -1,0 +1,24 @@
+{
+  "case": "B15-02",
+  "method": "cutfast",
+  "cmd": [
+    "../bench/cutfast",
+    "../bench/B01/formal/r1/B15-02.candidate.out",
+    "16",
+    "5",
+    "85",
+    "10",
+    "0"
+  ],
+  "input": "../bench/B01/blind/inputs/B15-02.in",
+  "sha256": "2f3da772081d51a3261fd4080ce6e46a3ce93f2750c65b8e4ec3dd48a8dc5042",
+  "cpu": 1,
+  "witness": "../bench/B01/formal/r1/B15-02.candidate.out",
+  "witness_sha256": "03e96bbb3d9f7d51b6496488515af3146ecb4a994773c110dced0d855fa2058d",
+  "witness_decimal": "44.1059168776008758780352712579225357912847015716403256569750",
+  "exit": 0,
+  "wall_s": 10.137060715000189,
+  "binary_sha256": "84485da31b36eeeba05bad3dcd8a5ac9930bb7d179dfd5a5ec0b9813e2c063ba",
+  "stdout_sha256": "8962501e441c50856dbdfb8667d3167eefc4aaac0bbf37e339548783b151b8eb",
+  "stderr_sha256": "fa86c3d393a6899a5f4ced07e5a4360f7f939827a5ec2a54b5a76ec0e0e7056a"
+}

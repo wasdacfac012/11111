@@ -1,0 +1,32 @@
+variables 1042 active arcs 7051 layers 225 build 0.0317613
+tau 0.024 it 95 loss 14.463 verified 14.0812 upper 40.8478042431 elapsed 0.546184
+tau 0.009 it 95 loss 13.8077 verified 13.7115 upper 40.8327039473 elapsed 0.92767
+noreturn 217 gap 0.646665 incidence 422087 elapsed 1.12793
+tau 0.005 it 95 loss 13.336 verified 13.2862 upper 40.8153406662 elapsed 1.87198
+noreturn 203 gap 0.901365 incidence 434650 elapsed 1.99739
+tau 0.004 it 95 loss 13.0221 verified 12.9819 upper 40.8029251528 elapsed 2.72354
+noreturn 209 gap 1.42202 incidence 356128 elapsed 2.83579
+tau 0.003 it 95 loss 12.7912 verified 12.7579 upper 40.7937863864 elapsed 3.90147
+noreturn 201 gap 0.71131 incidence 231086 elapsed 4.06087
+tau 0.0025 it 95 loss 12.6056 verified 12.5793 upper 40.7865014462 elapsed 5.08282
+noreturn 193 gap 0.628648 incidence 185286 elapsed 5.15814
+tau 0.002 it 95 loss 12.4483 verified 12.4301 upper 40.7804138871 elapsed 6.3811
+noreturn 216 gap 0.943422 incidence 532506 elapsed 6.57499
+tau 0.0017 it 95 loss 12.3157 verified 12.2977 upper 40.7750152725 elapsed 7.69738
+noreturn 208 gap 0.4978 incidence 442897 elapsed 7.8231
+tau 0.0015 it 95 loss 12.2266 verified 12.2111 upper 40.7714835140 elapsed 9.40328
+noreturn 206 gap 0.48153 incidence 350739 elapsed 9.58947
+tau 0.0012 it 95 loss 12.1568 verified 12.1428 upper 40.7687009389 elapsed 11.365
+noreturn 191 gap 0.356715 incidence 222475 elapsed 11.4689
+tau 0.001 it 95 loss 12.1042 verified 12.0927 upper 40.7666583885 elapsed 12.833
+noreturn 173 gap 0.422918 incidence 186998 elapsed 13.0158
+tau 0.0008 it 95 loss 12.0668 verified 12.0574 upper 40.7652178914 elapsed 14.6256
+noreturn 165 gap 0.291822 incidence 149702 elapsed 14.7039
+tau 0.0007 it 95 loss 12.0381 verified 12.0295 upper 40.7640803743 elapsed 16.5199
+noreturn 207 gap 0.474883 incidence 454446 elapsed 16.6954
+tau 0.0006 it 95 loss 12.0128 verified 12.0061 upper 40.7631287357 elapsed 18.5132
+noreturn 213 gap 0.512502 incidence 438812 elapsed 18.7268
+tau 0.0005 it 95 loss 11.9951 verified 11.9889 upper 40.7624271716 elapsed 20.5489
+noreturn 199 gap 0.394573 incidence 315425 elapsed 20.659
+tau 0.0004 it 95 loss 11.9797 verified 11.976 upper 40.7618990693 elapsed 22.428
+225 31661816 41.7355075950 40.7618990693 22.428

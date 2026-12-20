@@ -1,0 +1,19 @@
+{
+  "case": "B15-17",
+  "method": "joint",
+  "cmd": [
+    "./joint",
+    "../bench/B01/formal/r1/B15-17.baseline.out"
+  ],
+  "input": "../bench/B01/blind/inputs/B15-17.in",
+  "sha256": "b9ae57d45d766998043a16ff3f9d7faef47009f12f8c767f22b69a5a4a233f7c",
+  "cpu": 0,
+  "witness": "../bench/B01/formal/r1/B15-17.baseline.out",
+  "witness_sha256": "3f0066cbdf743fa911f71f6796c3a74bfa18da9ff676b911f69e223dee3c25f8",
+  "witness_decimal": "31.5393146579354154567952761192602490293153155699136962907086",
+  "exit": 0,
+  "wall_s": 1.217101200000343,
+  "binary_sha256": "39dcb6e849a6f0a956e1b1b749f4d7058d823f30edd9f712c20d1dbe6edffe37",
+  "stdout_sha256": "dfa148933142169097b02764bb7291ecde8d37afab3aa60dadcc31e56eca76cf",
+  "stderr_sha256": "631ffb300ad158538ef5ac7403e8cc0c9b5a6dcc22b56c4d288eecfc27d35fde"
+}

@@ -1,0 +1,12 @@
+02 OK 0.0  passes=3 improves=0 dfs=477900 checked=562870 geo=0 feas=0 candidates=21238 homes=11947 tested=1923
+07 OK 0.0  passes=2 improves=0 dfs=316084 checked=613288 geo=0 feas=0 candidates=10632 homes=8522 tested=17149
+10 OK 0.002928777  move=5:7.98202e-05 passes=3 improves=1 dfs=382414 checked=1078770 geo=1 feas=1 candidates=18123 hom
+15 OK 0.003049886  move=3:6.84279e-05 passes=2 improves=1 dfs=188369 checked=1066244 geo=1 feas=1 candidates=5966 home
+19 OK 0.0  passes=4 improves=0 dfs=266734 checked=149899 geo=0 feas=0 candidates=15115 homes=17366 tested=2129
+01 OK 0.015468818  move=3:4.27175e-05 move=5:0.000279603 passes=6 improves=2 dfs=299730 checked=49039 geo=18867 feas=1
+08 OK 0.0  passes=4 improves=0 dfs=219440 checked=36771 geo=13708 feas=13640 candidates=5626 homes=5288 tested
+11 OK 0.0  passes=4 improves=0 dfs=135635 checked=21799 geo=7297 feas=7290 candidates=4029 homes=3422 tested=6
+14 OK 0.0  passes=4 improves=0 dfs=223457 checked=38524 geo=14670 feas=14670 candidates=4173 homes=3936 tested
+21 OK 0.0  passes=4 improves=0 dfs=195767 checked=32723 geo=11830 feas=11775 candidates=4489 homes=4084 tested
+24 OK 0.0  passes=4 improves=0 dfs=52824 checked=8516 geo=3137 feas=3137 candidates=1556 homes=750 tested=298 
+TOTAL 0.02144748100000271

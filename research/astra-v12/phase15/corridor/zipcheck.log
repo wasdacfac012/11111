@@ -1,0 +1,3 @@
+0 60 {'paths': 24072, 'feasible': 12243, 'distinct': 24072, 'matched': 60, 'improved': 35}
+1 60 {'paths': 24072, 'feasible': 537, 'distinct': 24072, 'matched': 58, 'improved': 27}
+2 60 {'paths': 24072, 'feasible': 1007, 'distinct': 24072, 'matched': 60, 'improved': 24}

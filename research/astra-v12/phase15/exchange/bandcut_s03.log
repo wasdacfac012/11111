@@ -1,0 +1,12 @@
+02 OK 0.002409363  sampled=106 fixed=94 root=45 cnt=37002 cycles=4741 conflicts=32183 valid=1 wins=1 initial=43.949814
+07 OK 0.0  sampled=120 fixed=111 root=60 cnt=32185 cycles=4315 conflicts=27811 valid=0 wins=0 initial=32.30159
+10 OK 0.004009362  sampled=96 fixed=76 root=36 cnt=49136 cycles=8863 conflicts=40139 valid=2 wins=2 initial=36.6907330
+15 OK 0.007421752  sampled=108 fixed=95 root=55 cnt=31222 cycles=3608 conflicts=27544 valid=2 wins=2 initial=44.569273
+19 OK 0.0  sampled=51 fixed=36 root=15 cnt=41328 cycles=4206 conflicts=36945 valid=0 wins=0 initial=40.2766476
+01 OK 0.002049814  sampled=89 fixed=70 root=0 cnt=48610 cycles=35028 conflicts=0 valid=13564 wins=1 initial=47.9842878
+08 OK 0.0  sampled=66 fixed=42 root=0 cnt=65889 cycles=46694 conflicts=0 valid=19171 wins=0 initial=39.8054379
+11 OK 0.0  sampled=65 fixed=36 root=0 cnt=66646 cycles=47910 conflicts=0 valid=18707 wins=0 initial=47.0256983
+14 OK 0.0  sampled=81 fixed=66 root=0 cnt=44246 cycles=31741 conflicts=0 valid=12490 wins=0 initial=46.7664253
+21 OK 0.0  sampled=66 fixed=41 root=0 cnt=63125 cycles=44764 conflicts=0 valid=18336 wins=0 initial=41.0881078
+24 OK 0.0  sampled=32 fixed=12 root=0 cnt=127045 cycles=91278 conflicts=0 valid=35747 wins=0 initial=47.822956
+TOTAL 0.015890291200001627

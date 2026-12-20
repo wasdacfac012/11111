@@ -1,0 +1,12 @@
+01 OK 0.0  domains=13 patterns=14177 skipped=0 screened=320 tested=5222846 positive=0 feasible_pos=0 verified=
+02 OK 0.0  domains=61 patterns=211712 skipped=115591 screened=54445 tested=7000 positive=7000 feasible_pos=0 v
+07 OK 0.0  domains=59 patterns=185600 skipped=89803 screened=61099 tested=4486 positive=4486 feasible_pos=0 ve
+08 OK 0.0  domains=2 patterns=42 skipped=0 screened=19 tested=8794443 positive=0 feasible_pos=0 verified=0 ini
+10 OK 0.0  domains=36 patterns=95842 skipped=48272 screened=23562 tested=20672 positive=20672 feasible_pos=0 v
+11 OK 0.0  domains=2 patterns=37 skipped=0 screened=22 tested=7335211 positive=0 feasible_pos=0 verified=0 ini
+14 OK 0.0  domains=11 patterns=13868 skipped=0 screened=187 tested=6592394 positive=0 feasible_pos=0 verified=
+15 OK 0.0  domains=41 patterns=138624 skipped=70369 screened=40992 tested=22844 positive=22844 feasible_pos=0 
+19 OK 0.0  domains=95 patterns=327168 skipped=233433 screened=63566 tested=49391 positive=49391 feasible_pos=0
+21 OK 0.0  domains=2 patterns=48 skipped=0 screened=28 tested=9563232 positive=0 feasible_pos=0 verified=0 ini
+24 OK 0.0  domains=6 patterns=13340 skipped=0 screened=8996 tested=7873567 positive=0 feasible_pos=0 verified=
+TOTAL 0.0

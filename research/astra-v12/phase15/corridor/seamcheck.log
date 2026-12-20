@@ -1,0 +1,3 @@
+0 42 {'tot': 277392, 'valid': 277392, 'inside': 22944, 'matched': 42, 'improved': 37}
+1 42 {'tot': 277392, 'valid': 27938, 'inside': 4021, 'matched': 42, 'improved': 33}
+2 42 {'tot': 277392, 'valid': 12322, 'inside': 2911, 'matched': 42, 'improved': 34}

@@ -1,0 +1,12 @@
+D1-01 OK 0.0  passes=4 improves=0 dfs=347463 checked=367351 geo=59524 feas=59524 pairs=182902 candidates=1854 ini
+D1-02 OK 0.0  passes=4 improves=0 dfs=1067465 checked=1570598 geo=0 feas=0 pairs=1081948 candidates=12105 initial
+D1-07 OK 0.0  passes=4 improves=0 dfs=1251073 checked=1629072 geo=0 feas=0 pairs=1047177 candidates=11947 initial
+D1-11 OK 0.0  passes=4 improves=0 dfs=159979 checked=91629 geo=19393 feas=19382 pairs=8976 candidates=624 initial
+D1-15 OK 0.0  passes=4 improves=0 dfs=1247160 checked=1620372 geo=0 feas=0 pairs=1075221 candidates=12916 initial
+D1-24 OK 0.0  passes=4 improves=0 dfs=94895 checked=53619 geo=13992 feas=13990 pairs=5312 candidates=600 initial=
+D2-01 OK 0.0  passes=4 improves=0 dfs=565408 checked=562883 geo=1991 feas=1991 pairs=227107 candidates=2870 initi
+D2-03 OK 0.0  passes=4 improves=0 dfs=2253288 checked=2104854 geo=281 feas=281 pairs=1117369 candidates=17129 ini
+DS-01 OK 0.016357557  step=6:0.000248756 passes=5 improves=1 dfs=661522 checked=460221 geo=101967 feas=101967 pairs=89317
+DS-02 OK 0.002524547  step=3:7.97007e-05 passes=5 improves=1 dfs=1343765 checked=2050027 geo=1 feas=1 pairs=1409590 candi
+DS-12 OK 0.0  passes=4 improves=0 dfs=45991 checked=27927 geo=6353 feas=6353 pairs=6017 candidates=591 initial=59
+TOTAL 0.01888210420001002
