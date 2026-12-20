@@ -1,0 +1,1 @@
+{"case": "ordinary/01", "round": 1, "seed": 15076213, "version": "baseline", "order": 1, "cpu": 0, "status": "OK", "exit": 0, "wall": 3.86913, "rss": 41504, "output": "e0a0c3de889e3221806b4b38d739a24fa5ffeb0741ac780f06f689ff3c20083b", "points": "48.4173149906", "cost": 6499691084392, "gain": 37758583, "risk": 112442, "decimal": "48.41731499058988812363761186"}

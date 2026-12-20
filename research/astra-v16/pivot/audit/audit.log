@@ -1,0 +1,7 @@
+source_sha256 d79fa1c8efe53afc08578d5816334b6cd712a287b9c162206030d0edc625028c manifest_entries 10 rebuild_byte_equal True
+binary_sha256 87ac7eb507aa171ba0b121dddf2ea17b5636fe59fccefead2965960f9cb6a83d
+ELF_libraries ['libstdc++.so.6', 'libm.so.6', 'libgcc_s.so.1', 'libc.so.6']
+selected_imports ['fread', 'getrusage', 'malloc_trim']
+baseline n 38 wall_max 4.002429 rss_KiB_max 111076 abs_error_max 4.96200912415477961582065383949324613E-11
+candidate n 38 wall_max 3.994247 rss_KiB_max 111992 abs_error_max 4.96200912415477961582065383949324613E-11
+candidate_modes {'tight / weighted': 14, 'tight / dual-mature': 14, 'v10repo / survival': 2, 'lattice / mature': 2, 'flat / mature': 2, 'free / mature': 2, 'tight / mature': 2} all_orders_reversed True

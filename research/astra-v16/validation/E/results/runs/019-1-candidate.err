@@ -1,0 +1,4 @@
+fused branch=v10repo
+Tangent passes=16 calls=1 leaves=0 complete=1
+single exact validated progress=87 states=197
+{"proof":"GLOBAL_OPTIMUM","global_exact":true,"width":4,"mode":"exact","score":29.052114993734,"wall":0.001227696,"rss_kib":69640}

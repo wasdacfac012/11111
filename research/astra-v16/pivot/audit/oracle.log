@@ -1,0 +1,13 @@
+family-centered Pearson n H_c 0.144007
+family-centered Pearson n c_abs 0.2472361
+family-centered Pearson H_c c_abs 0.4182678
+distinct counts {4: 17, 2: 9, 3: 10, 1: 14}
+ranked restart losses [('V-470256139/06', 'chains', '0.1134550782'), ('V-631982047/06', 'chains', '0.0491661847'), ('V-470256139/03', 'chains', '0.0355869736'), ('V-631982047/02', 'flat', '0.0353076655')]
+both V16c runs over 4.30 s 47
+approx target gap 6.71517509605
+nonidentical V16c pairs 21
+active Pearson and Spearman n H_c 0.3192976 0.4081566
+active Pearson and Spearman n c_abs 0.5149442 0.7102194
+active Pearson and Spearman H_c c_abs 0.3664691 0.3441558
+share of restart, chains 0.638387374131515602530408562746318371337836285920
+share of restart, n>=400 0.894031440651440423751745601648760832718445092380

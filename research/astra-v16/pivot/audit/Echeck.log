@@ -1,0 +1,15 @@
+frozen baseline V15a, candidate V16e, scorer, runner and input manifest verified
+ordinary baseline 50 3.997726 104364 {'mature': 40, 'survival': 8, 'exact': 2}
+ordinary candidate 50 4.047166 101036 {'mature': 40, 'survival': 8, 'exact': 2}
+weighted cases [] delta 0
+stressE baseline 50 3.986262 110704 {'survival': 16, 'mature': 30, 'exact': 4}
+stressE candidate 50 3.990416 121724 {'survival': 16, 'mature': 26, 'weighted': 4, 'exact': 4}
+weighted cases ['stressE/08', 'stressE/10'] delta 1.44322810705
+cases 50 cpus [0, 1, 2] status {'OK': 200} failures []
+resource flags 0 []
+baseline wall 3.997726 rss 110704 max_error 4.96516849757326708370773629172444829E-11
+{'flat/mature': 10, 'free/mature': 22, 'lattice/mature': 10, 'tight/mature': 16, 'v10repo/exact': 6, 'v10repo/mature': 12, 'v10repo/survival': 24}
+claims {'INCUMBENT': 94, 'GLOBAL_OPTIMUM': 6}
+candidate wall 4.047166 rss 121724 max_error 4.99355084406208739524087056230953988E-11
+{'flat/mature': 10, 'free/mature': 22, 'lattice/mature': 10, 'tight/mature': 12, 'tight/weighted': 4, 'v10repo/exact': 6, 'v10repo/mature': 12, 'v10repo/survival': 24}
+claims {'INCUMBENT': 94, 'GLOBAL_OPTIMUM': 6}

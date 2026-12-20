@@ -1,0 +1,10 @@
+archive,inputs,matched
+validation/BlindC,75,50
+validation/Blind,50,0
+validation/BlindB,25,0
+validation/S03,25,0
+validation/HistoryC,25,0
+ordertrial/results,17,0
+rotation/results,20,0
+rotation/dev_regression,10,0
+v16e/regression,19,0
