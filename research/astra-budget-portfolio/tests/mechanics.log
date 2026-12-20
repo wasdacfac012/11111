@@ -1,0 +1,14 @@
+compensation	oracle0	1 2 3 4 5	1	9.5648654705	125 / 125
+compensation	oracle1	1 2 3 5 4	0	0.0	
+compensation	oracle2	2 1 3 4 5	1	8.6342104686	105 / 125
+compensation	oracle3	2 1 3 5 4	1	11.7721421175	125 / 125
+compensation	one	1 2 3 4 5	1	9.5648654705	125 / 125
+compensation	nodebt	1 2 3 4 5	1	9.5648654705	125 / 125
+compensation	pair	2 1 3 5 4	1	11.7721421175	125 / 125
+unsupported	oracle0	1 2 3 4 5	1	17.2400001434	1485 / 10000
+unsupported	oracle1	1 2 3 5 4	1	17.1222614172	8485 / 10000
+unsupported	oracle2	2 1 3 4 5	1	18.0419099423	5085 / 10000
+unsupported	oracle3	2 1 3 5 4	0	0.0	
+unsupported	one	2 1 3 4 5	1	18.0419099423	5085 / 10000
+unsupported	nodebt	2 1 3 4 5	1	18.0419099423	5085 / 10000
+unsupported	pair	2 1 3 4 5	1	18.0419099423	5085 / 10000

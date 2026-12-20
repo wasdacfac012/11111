@@ -1,0 +1,49 @@
+blind 100 Counter({'OK': 100}) max time 4.16575 max rss 85444
+1 844.2103892822 844.1917074196 -0.018681862600033128
+2 844.5127510412 844.4062625333 -0.10648850789993958
+averages 844.3615701617 844.29898497645
+warm mean sum gain 0.0015067405499991082 changed 3 warm max 0.001808223299999412
+W/T/L 12 3 10
+trials 55937
+accepted 5
+paired 0
+crosswin 0
+rescued 0
+supported_bands 227130
+other_bands 276491
+admissible_memberships 0
+legal 0
+arc_hit 0
+edge 40 Counter({'OK': 40}) max time 4.14699 max rss 79724
+1 259.6425761394 259.2866784092 -0.3558977301999562
+2 259.4399331337 259.4181387443 -0.021794389399985903
+averages 259.54125463655 259.35240857675
+warm mean sum gain 0.041251371399997794 changed 6 warm max 0.04273129769999784
+W/T/L 3 1 6
+trials 8060
+accepted 28
+paired 14
+crosswin 14
+rescued 0
+supported_bands 90648
+other_bands 45973
+admissible_memberships 0
+legal 0
+arc_hit 0
+transfer 40 Counter({'OK': 40}) max time 4.15603 max rss 88072
+1 256.6151653679 256.6316689047 0.01650353680003036
+2 256.8256532763 256.5998872388 -0.22576603749996593
+averages 256.72040932209995 256.61577807175
+warm mean sum gain 0.01047858254999845 changed 3 warm max 0.013112381299997367
+W/T/L 3 1 6
+trials 46062
+accepted 6
+paired 0
+crosswin 0
+rescued 0
+supported_bands 0
+other_bands 0
+admissible_memberships 6191
+legal 5934
+arc_hit 5
+independent audit 180 of 180
