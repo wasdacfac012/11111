@@ -1,0 +1,627 @@
+#include <bits/stdc++.h>
+#define kA double
+#define kB return
+using namespace std;
+#pragma GCC optimize("O3")
+namespace routing{using I64=long long;using Seq=vector<int>;using xa=chrono::steady_clock;constexpr int Max=501;constexpr I64 INF=(1LL<<61);
+constexpr kA rho=2e-6;const auto yF=xa::now();kA bA=4.30;kA sec(){kB chrono::duration<kA>(xa::now()-yF).count();}
+uint64_t cM=20261208;unsigned rng(){cM ^=cM>>12;cM ^=cM<<25;cM ^=cM>>27;kB(cM*2685821657736338717ULL)>>32;
+}int rnd(int count){kB(uint64_t(rng())*count)>>32;}kA cu(){kB(rng()+0.5)/4294967296.;}struct xf{char buffer[65536];
+size_t bL=0,size=0;int next(){if(bL==size){size=fread(buffer,1,sizeof buffer,stdin);bL=0;if(!size)kB -1;}kB buffer[bL++];
+}I64 bJ(bool fixed=false){int c=next();while(c>=0&&c<=' ')c=next();I64 value=0;while(c>='0'&&c<='9'){value=10*value+c-'0';c=next();
+}if(!fixed)kB value;value*=1000;if(c=='.'){int place=100;for(c=next();c>='0'&&c<='9';c=next(),place/=10)
+value+=place*(c-'0');}kB value;}}bq;struct ac{int bj=0,ct=0;ac operator+(ac b)const{kB{bj+b.bj,ct+b.ct};}
+ac operator-(ac b)const{kB{bj-b.bj,ct-b.ct};}};struct ad{I64 tok=0,fee=0;ad operator+(ad b)const{kB{tok+b.tok,fee+b.fee};}
+ad operator-(ad b)const{kB{tok-b.tok,fee-b.fee};}};I64 bf(ad a,ad b){kB b.tok*a.fee-a.tok*b.fee;}int n,Q,Lo[Max],Hi[Max];I64 aB,bd;
+kA br;ad job[Max];ac arc[Max][Max];int zV[Max][Max];Seq pre[Max],cd[Max],cY;
+bitset<Max>cf[Max],cP[Max];bool bh=true,be=true;struct Sol{I64 aw=INF;ac aj;
+kA df()const{kB log(max(1e-100,kA(Q+aj.bj)))- aw*br - aj.ct*rho;
+}bool beats(const Sol& bO)const{if(aw==INF)kB false;if(aw>aB||bO.aw>aB)kB aw<bO.aw;kB df()>bO.df()+1e-13;}
+};Sol au,aE;Seq ans,al;bool yp(){n=bq.bJ();if(n<1||n>=Max)kB false;
+I64 xQ=bq.bJ();aB=bq.bJ();br=1./aB;for(int i=0;i<n;++i){Q+=bq.bJ(true);job[i]={bq.bJ(),bq.bJ()};bd+=xQ*job[i].fee+bq.bJ()*job[i].tok;
+if(bf(job[i],job[0]))be=false;}for(int i=0;i<n;++i)for(int j=0;j<n;++j)arc[i][j].bj=bq.bJ(true);
+for(int i=0;i<n;++i)for(int j=0;j<n;++j){auto& e=arc[i][j];e.ct=bq.bJ(true);zV[i][j]=(e.bj<<13)+e.ct;}
+int m=bq.bJ();bh=(m==0);while(m--){int u=bq.bJ()-1,v=bq.bJ()-1;cd[u].push_back(v);pre[v].push_back(u);
+}vector<int>zP(n);for(int u=0;u<n;++u){Lo[u]=bq.bJ()-1;Hi[u]=bq.bJ()-1;
+bh &=Lo[u]==0&&Hi[u]==n-1;zP[u]=pre[u].size();if(!zP[u])cY.push_back(u);}for(int i=0;i<n;++i){if(i>=int(cY.size()))kB false;int u=cY[i];
+Lo[u]=max(Lo[u],int(cf[u].count()));for(int v:cd[u]){cf[v]|=cf[u];cf[v].set(u);Lo[v]=max(Lo[v],Lo[u]+1);if(!--zP[v])cY.push_back(v);}
+}for(int i=n-1;i>=0;--i){int v=cY[i];Hi[v]=min(Hi[v],n-1-int(cP[v].count()));
+for(int u:pre[v]){cP[u]|=cP[v];cP[u].set(v);Hi[u]=min(Hi[u],Hi[v]-1);}if(Hi[v]<Lo[v])kB false;}kB true;
+}Sol aZ(const Seq& bW){if(int(bW.size())!=n)kB{};Sol value{bd,{}};I64 context=0;bitset<Max>cE;int bw=n;for(int k=0;k<n;++k){int u=bW[k];
+if(u<0||u>=n||cE[u]||Lo[u]>k||Hi[u]<k)kB{};for(int v:pre[u])if(!cE[v])kB{};
+cE.set(u);value.aw+=context*job[u].fee;context+=job[u].tok;value.aj=value.aj+arc[bw][u];bw=u;}kB value;
+}void bs(const Seq& bW){Sol v=aZ(bW);if(v.aw<aE.aw){aE=v;al=bW;}if(v.beats(au)){au=v;ans=bW;}
+}bool yB(){if(n>20)kB false;const int all=(1<<n)-1;vector<int>zK(n),ah(n),ai(all+1);vector<I64>cS(all+1,INF);for(int u=0;u<n;++u){
+for(int v:pre[u])zK[u]|=1<<v;for(int i=Lo[u];i<=Hi[u];++i)ah[i]|=1<<u;}for(int bE=1;bE<=all;++bE)
+ai[bE]=ai[bE&(bE-1)]+job[__builtin_ctz(bE)].tok;cS[all]=0;for(int bE=all-1;bE>=0;--bE){
+for(int s=ah[__builtin_popcount(bE)]&~bE;s;s&=s-1){int u=__builtin_ctz(s);if(!(zK[u]&~bE))
+cS[bE]=min(cS[bE],cS[bE|(1<<u)]+ai[bE]*job[u].fee);}}Seq bN;int bE=0;for(int k=0;k<n;++k){for(int s=ah[k]&~bE;s;s&=s-1){
+int u=__builtin_ctz(s),next=bE|(1<<u);if(!(zK[u]&~bE)&&cS[bE]==cS[next]+ai[bE]*job[u].fee){bN.push_back(u);bE=next;break;}}
+}bs(bN);if(n>11)kB false;bN.clear();bool aV=true;int calls=0;auto dfs=[&](auto&& visit,int de,Sol cur,int prev)->void{
+if((++calls&4095)==0&&sec()>bA*.55)aV=false;if(!aV)kB;if(de==all){if(cur.beats(au))bs(bN);kB;
+}for(int s=ah[bN.size()]&~de;s;s&=s-1){int u=__builtin_ctz(s),next=de|(1<<u);
+I64 aw=cur.aw+ai[de]*job[u].fee;if(zK[u]&~de||aw+cS[next]>aB)continue;bN.push_back(u);
+visit(visit,next,{aw,cur.aj+arc[prev][u]},u);bN.pop_back();if(!aV)break;}};dfs(dfs,0,{bd,{}},n);kB aV;
+}Seq cz(const Seq& hint,bool am,kA xH){vector<int>due(n),rel(n),slack(n),zP(n),rank(n);for(int k=0;k<n;++k){int u=hint[k];
+rank[u]=am?n-1-k:k;rel[u]=am?n-1-Hi[u]:Lo[u];due[u]=am?n-1-Lo[u]:Hi[u];++slack[due[u]];zP[u]=(am?cd[u]:pre[u]).size();
+}for(int i=0,cZ=0;i<n;++i){cZ+=slack[i];slack[i]=i+1-cZ;}Seq cq;int bw=n;kA zL=max(1.,Q+80000.*(n-1));for(int i=0;i<n;++i){int ay=i;
+while(ay<n&&slack[ay]>0)++ay;int cb=-1;kA aq=-1e100;for(int u=0;u<n;++u){if(zP[u]||rel[u]>i||due[u]>ay)continue;
+ac aW=am?arc[u][bw]:arc[bw][u];kA bid=-kA(rank[u])/n;if(xH>0)
+bid+=xH*(n*(aW.bj/zL-rho*aW.ct)+.04*cu());if(bid>aq){aq=bid;cb=u;}}if(cb<0)kB{};zP[cb]=-1;for(int v:(am?pre[cb]:cd[cb]))--zP[v];
+for(int j=i+1;j<due[cb];++j)--slack[j];cq.push_back(cb);bw=cb;}if(am)reverse(cq.begin(),cq.end());kB cq;
+}Seq xx(bool am=false){Seq bT(n,-1),zO(n,-1);auto augment=[&](auto&& self,int u,int cL)->bool{for(int v:(am?pre[u]:cd[u]))if(zO[v]!=cL){
+zO[v]=cL;if(bT[v]<0||self(self,bT[v],cL)){bT[v]=u;kB true;}}kB false;};for(int u:cY)augment(augment,u,u);kB bT;
+}Seq xv(Seq bT,bool am,bool& unique){vector<ad>size(job,job+n);vector<Seq>ax(n);for(int i=0;i<n;++i)ax[i]={i};
+Seq cx;unique=true;for(int left=n;left;--left){int u=-1;
+bool tie=false;for(int v=0;v<n;++v)if(!ax[v].empty()){I64 aU=u<0?0:bf(size[u],size[v]);if(u<0||(am?aU>0:aU<0)){u=v;tie=false;
+}else if(!aU)tie=true;}if(tie)unique=false;auto& dest=bT[u]<0?cx:ax[bT[u]];dest.insert(dest.end(),ax[u].begin(),ax[u].end());ax[u].clear();
+if(bT[u]>=0)size[bT[u]]=size[bT[u]]+size[u];for(int& p:bT)if(p==u)p=bT[u];}if(am)reverse(cx.begin(),cx.end());kB cx;
+}void xR(const Seq& a,const Seq& b,kA aO,int rounds){if(a.empty()||b.empty()||sec()>=aO)kB;const Seq*bB[2]={&a,&b};
+int cG[Max],di[Max],zK[Max]={};int count[2]={int(a.size()),int(b.size())};
+I64 tok[2][Max]={};for(int s=0;s<2;++s)for(int j=0;j<count[s];++j){int u=(*bB[s])[j];cG[u]=s;di[u]=j;tok[s][j+1]=tok[s][j]+job[u].tok;
+}for(int u=0;u<n;++u)for(int p:pre[u]){if(cG[u]!=cG[p])zK[u]=max(zK[u],di[p]+1);else if(di[p]>=di[u])kB;
+}const int stride=count[1]+1,cZ=(count[0]+1)*stride;struct Step{I64 ba;int u,to;};struct Cell{I64 low=INF;Step move[2];int zP=0;
+};vector<Cell>bl(cZ);bl.back().low=0;for(int i=count[0];i>=0;--i){
+for(int j=count[1];j>=0;--j){const int pos=i+j,at=i*stride+j;auto& cM=bl[at];
+for(int s=0;s<2;++s){int index=s?j:i;if(index==count[s])continue;int u=(*bB[s])[index],to=at+(s?1:stride);
+if(pos<Lo[u]||pos>Hi[u]||zK[u]>pos-index||bl[to].low==INF)continue;I64 aJ=job[u].fee*(tok[0][i]+tok[1][j])+bl[to].low;cM.low=min(cM.low,aJ);
+cM.move[cM.zP++]={aJ,u,to};}for(int k=0;k<cM.zP;++k)cM.move[k].ba-=cM.low;}
+}if(bl[0].low==INF)kB;I64 allowance=aB-bd-bl[0].low;Seq bW;for(int at=0;at!=cZ-1;){
+const auto& aC=bl[at];const Step& move=aC.move[aC.move[0].ba!=0];bW.push_back(move.u);at=move.to;
+}bs(bW);if(allowance<0)kB;vector<array<kA,2>>value(cZ);kA dh=1,low=1,bo=0;
+for(int it=0;it<rounds&&sec()<aO;++it){kA zL=max(1,Q+au.aj.bj);auto aW=[&](int u,int v){kB arc[u][v].bj/zL-arc[u][v].ct*rho;};
+for(int at=cZ-2;at>=0;--at){const auto& aC=bl[at];for(int k=0;k<aC.zP;++k){
+const Step& x=aC.move[k];const auto& aF=bl[x.to];kA future=aF.zP ? -1e100:0.;for(int h=0;h<aF.zP;++h)
+future=max(future,aW(x.u,aF.move[h].u)+value[x.to][h]);value[at][k]=future-dh*x.ba*br;}
+}int bw=n;I64 zT=allowance;bW.clear();bool constrained=false;for(int at=0;at!=cZ-1;){auto& aC=bl[at];int k=0;if(aC.zP==2){
+k=value[at][1]+aW(bw,aC.move[1].u)>value[at][0]+aW(bw,aC.move[0].u);if(aC.move[k].ba>zT){constrained=true;k^=1;}
+}auto x=aC.move[k];zT-=x.ba;bw=x.u;bW.push_back(bw);at=x.to;
+}bs(bW);if(constrained)low=dh;else if(dh>1)bo=dh;else if(Q+au.aj.bj==zL)break;else continue;
+dh=bo?sqrt(low*bo):low*6;if(bo&&bo<1.00001*low)break;}
+}bool weave(Seq cw,const Seq& next){int a[3][Max],l[3]={},id[Max],at[Max],bH[Max][3]={};
+I64 sum[3][Max]={};for(int j=0;j<3;j++){a[j][0]=n;for(int u=cw[j];u>=0;u=next[u]){
+int h=++l[j];a[j][h]=u;id[u]=j;at[u]=h;sum[j][h]=sum[j][h-1]+job[u].tok;}}for(int u=0;u<n;u++)for(int v:pre[u])
+bH[u][id[v]]=max(bH[u][id[v]],at[v]);int s[]={1,l[0]+1,(l[0]+1)*(l[1]+1)},N=s[2]*(l[2]+1),M=2*s[2];
+vector<array<unsigned char,3>>from(N);vector<array<kA,3>>dp(M);
+kA zL=max(1,Q+70000*(n-1)),fee=1;for(int bU=0;bU<9&&sec()<bA*.55;bU++){int x[3];
+for(int z=1;z<N;z++){if(!(z&32767)&&sec()>bA*.65)kB false;x[0]=z%s[1];x[1]=z/s[1]%(l[1]+1);x[2]=z/s[2];int k=x[0]+x[1]+x[2]-1;
+I64 t=sum[0][x[0]]+sum[1][x[1]]+sum[2][x[2]];for(int i=0;i<3;i++){
+kA &aq=dp[z%M][i];aq=-1e90;int u=a[i][x[i]];if(u==n||k<Lo[u]||k>Hi[u])continue;if(bH[u][0]>x[0]||bH[u][1]>x[1]||bH[u][2]>x[2])continue;
+auto &p=dp[(z-s[i])%M];for(int j=0;j<3;j++){ac e=arc[a[j][x[j]-(i==j)]][u];kA d=(!k?0:p[j])+e.bj/zL-e.ct*rho;if(d>aq){aq=d;from[z][i]=j;}
+}aq-=(t-job[u].tok)*job[u].fee*br*fee;}}auto &v=dp[(N-1)%M];int i=max_element(v.begin(),v.end())-v.begin();if(v[i]<-1e80)kB false;
+Seq q(n);for(int z=N-1,k=n;z;){q[--k]=a[i][x[i]--];int j=from[z][i];z-=s[i];i=j;
+}Sol r=aZ(q);bs(q);if(r.aw>aB){fee*=10;continue;}if(fee>1)kB false;if(zL==Q+r.aj.bj)kB true;zL=max(1,Q+r.aj.bj);}kB false;
+}kA zI[2][Max],yo=1;bool pr;template<class F>void xm(F c,kA xt,int rounds,kA bw){
+kA rows[2][Max]={};for(int h=0;h<rounds&&sec()<bw;h++){int a=h&1;for(int i=0;i<n;i++){
+kA aq[10]={};for(int j=0;j<n;j++)if(i!=j){kA q=(a?c(j,i):c(i,j))-rows[1-a][j];if(q<=aq[9])continue;
+int k=9;while(k&&q>aq[k-1])aq[k]=aq[k-1],k--;aq[k]=q;}kA v=aq[9];for(int k=8;k>=0;k--)v+=(aq[k]-v)*xt;rows[a][i]+=(v-rows[a][i])*.76;}
+}memcpy(zI,rows,sizeof rows);}void braid(Seq cw,const Seq& next,int dj,kA fee,kA aX,bool rev,kA zU){
+int m=cw.size();if(m<2||m>32||sec()>=aX)kB;int nx[Max],id[Max],due[Max],zN[Max],zY[Max]={};Seq bB[96];ad suf[Max];for(int i=0;i<m;i++){
+auto& l=bB[i];for(int u=cw[i];u>=0;u=next[u])l.push_back(u);if(rev)reverse(l.begin(),l.end());int bw=n;for(int j=int(l.size())-1;j>=0;--j){
+int u=l[j];nx[u]=bw;id[u]=i;due[u]=rev?n-1-Lo[u]:Hi[u];zN[u]=rev?n-1-Hi[u]:Lo[u];
+ad a=job[u];if(rev)swap(a.fee,a.tok);suf[u]=suf[bw]+a;zY[u]=zY[bw]+1;bw=u;}}static I64 D[Max][Max],ba[Max][Max];static kA link[Max][Max];
+kA zL=max(1,Q+max(au.aj.bj,int(60000)*(n-1)));I64 ao=bd;for(int i=0;i<m;i++)for(int u:bB[i]){
+ao+=(suf[u].tok-suf[nx[u]].tok)*suf[nx[u]].fee;}for(int i=0;i<m;i++)for(int j=0;j<i;j++){
+for(int a=int(bB[i].size())-1;a>=0;a--)for(int b=int(bB[j].size())-1;b>=0;b--){int u=bB[i][a],v=bB[j][b];auto first=[&](int x,int y){
+if((rev?cP[x]:cf[x])[y]||zN[x]>=due[y])kB INF;kB D[nx[x]][y]+(suf[x].tok-suf[nx[x]].tok)*suf[y].fee;
+};I64 x=first(u,v),y=first(v,u),z=min(x,y);D[u][v]=D[v][u]=z;ba[u][v]=x-z;ba[v][u]=y-z;}ao+=D[bB[i][0]][bB[j][0]];
+}for(int u=0;u<=n;u++)for(int v=0;v<=n;v++){ac e=rev?arc[v][u]:arc[u][v];link[u][v]=e.bj/zL-e.ct*rho;}
+static kA extra[Max][Max],forced[Max][Max];bool many=m>=20;kA w=many?.27:.5,leak=many?.33:.15;
+for(int i=0;i<m;i++)for(int j=0;j<i;j++){for(int u:bB[i])for(int v:bB[j])extra[u][v]=1e50;extra[bB[i][0]][bB[j][0]]=0.;
+for(int u:bB[i])for(int v:bB[j]){int x=nx[u],y=nx[v];kA p=extra[u][v];
+extra[x][v]=min(extra[x][v],p+ba[u][v]);extra[u][y]=min(extra[u][y],p+ba[v][u]);forced[u][v]=w*br*m*(p+ba[u][v]+ba[v][x]);
+forced[v][u]=w*br*m*(p+ba[v][u]+ba[u][y]);}}for(int i=0;i<m;i++)for(int u:bB[i])for(int v:bB[i])forced[u][v]=v==nx[u]?0:1;
+if(m>=5&&m<=25){xm([&](int i,int j){
+kB(rev?cf[j][i]:cf[i][j])||zN[i]+1>due[j]||zN[j]>due[i]+1?0.:link[i][j]-forced[i][j];},.175,6,aX);kA decay=many?.52:.46;
+for(int i=0;i<n;i++)for(int j=0;j<n;j++)link[i][j]-=decay*(zI[0][i]+zI[1][j]);
+}static kA A[Max][Max],Z[Max][Max],P[Max][Max];bool efit=m>=5&&m<=25;if(efit){
+kA T=many?.029:rev?.031:.023,yA=many?.115:rev?.12:.13,mul=many?.65:.46;
+auto sum=[&](kA x,kA y){kA g=abs(x-y)/T;kB max(x,y)+(g>20?0:T*log1p(exp(-g)));};
+auto tax=[&](int x,int y){kB ba[x][y]*br*n*fee;};auto xt=[&](int p,int q){
+if((rev?cP[p]:cf[p])[q]||zN[p]+1>due[q]||zN[q]>due[p]+1)kB -1e7;
+kA c=tax(p,q)+tax(q,nx[p]);kB n*(link[p][q]-leak*forced[p][q])-c-yA-.11*min(c,.25);};for(int i=0;i<m;i++)for(int j=0;j<i;j++)
+for(int a=int(bB[i].size())-1;a>=0;a--)for(int b=int(bB[j].size())-1;b>=0;b--){
+int u=bB[i][a],v=bB[j][b],x=nx[u],y=nx[v];kA b1=tax(u,v),b2=tax(v,u);kA f=sum(A[x][v]-b1,A[u][y]-b2);
+kA g=sum(sum(Z[x][v]-b1,Z[u][y]-b2),Z[x][y]+sum(xt(u,v),xt(v,u)));
+A[u][v]=A[v][u]=f;Z[u][v]=Z[v][u]=g;P[u][v]=mul*(g-f-Z[x][v]+A[x][v])/n;P[v][u]=mul*(g-f-Z[u][y]+A[u][y])/n;}
+}struct End{kA val;int prev,bw;};const End nil{-1e90,-1,n};struct xh{unsigned short bm[32];uint64_t key;End top,alt;};
+struct xb{uint64_t key;End top,alt;int src,i;kA bF;};struct xg{int prev,u;};
+vector<xg>hist;hist.reserve(2*dj*n);xh first{};first.alt=nil;first.top={0,-1,n};for(int i=0;i<m;i++)first.bm[i]=bB[i][0];
+vector<xh>bx(1,first),bi;int size=1;while(size<max(8*dj,2*m*dj))size*=2;struct Slot{uint64_t key;int cL,index;};
+vector<Slot>slots(size,{0,-1,0});vector<xb>buf;buf.reserve(m*dj);uint64_t hashval[Max],cD=67438199;
+for(int i=0;i<n;i++){cD^=cD<<13;cD^=cD>>7;cD^=cD<<17;hashval[i]=cD;}kA unit=fee*br;
+static float xw[Max][Max];for(int i=0;i<n;i++)for(int j=0;j<=n;j++)xw[i][j]=ba[i][j]*unit+(efit?P[i][j]:0);
+kA damp=.04/n;kA pad=.034/n;int z=6;kA cut;kA av[Max];for(int u=0;u<n;u++)av[u]=log(zY[u])*zU/n;for(int k=0;k<n;k++){
+if(sec()>aX)kB;buf.clear();cut=-1e80;for(int s=0;s<int(bx.size());s++){const auto& p=bx[s];auto a=p.bm;
+if(s==dj/z&&s>32&&int(buf.size())>s*3){static kA vals[20000];for(int i=0;i<int(buf.size());i++)vals[i]=buf[i].bF;
+nth_element(vals,vals+2*s,vals+buf.size(),greater<kA>());cut=vals[2*s]-pad;}int bg=-1;for(int i=0;i<m;i++)if(a[i]!=n&&due[a[i]]<=k){
+if(bg!=-1||due[a[i]]<k){bg=-2;break;}bg=i;}if(bg==-2)continue;for(int i=bg<0?0:bg;i<(bg<0?m:bg+1);i++){
+int u=a[i];if(u==n||zN[u]>k)continue;bool ok=true;for(int v:(rev?cd[u]:pre[u]))if(zY[a[id[v]]]>=zY[v]){ok=false;break;}if(!ok)continue;
+kA x=p.top.val+link[p.top.bw][u],y=p.alt.val+link[p.alt.bw][u];kA val=max(x,y)+av[u];if(val<cut-damp)continue;
+float xN=0;for(int j=0;j<m;j++)xN+=xw[u][a[j]];val-=xN;if(val<cut)continue;const auto &q=x>=y?p.top:p.alt;End e{val,q.prev,u};
+uint64_t key=p.key^hashval[u];int h=key&(size-1);while(slots[h].cL==k&&slots[h].key!=key)h=(h+1)&(size-1);if(slots[h].cL!=k){
+slots[h]={key,k,int(buf.size())};buf.push_back({key,e,nil,s,i,e.val});
+}else{auto& b=buf[slots[h].index];if(e.val>b.top.val){b.alt=b.top;b.top=e;b.bF=e.val;}else if(e.val>b.alt.val)b.alt=e;}}
+}if(buf.empty())kB;if(int(buf.size())>dj){nth_element(buf.begin(),buf.begin()+dj,buf.end(),[](auto&a,auto&b){kB a.bF>b.bF;});
+buf.resize(dj);}bi.resize(buf.size());for(int j=0;j<int(buf.size());j++){auto& b=buf[j];auto& t=bi[j];
+t=bx[b.src];t.key=b.key;t.bm[b.i]=nx[t.bm[b.i]];t.top=b.top;t.alt=b.alt;for(auto e:{&t.top,&t.alt})if(e->val>-1e80){
+hist.push_back({e->prev,e->bw});e->prev=hist.size()-1;}}bx.swap(bi);}for(auto e:{bx[0].top,bx[0].alt})if(e.val>-1e80){Seq bW;
+for(int k=e.prev;k>=0;k=hist[k].prev)bW.push_back(hist[k].u);if(!rev)reverse(bW.begin(),bW.end());bs(bW);}
+}bool zF(){Seq zQ=cY;stable_sort(zQ.begin(),zQ.end(),[](int x,int y){kB Hi[x]<Hi[y];});
+bs(cz(zQ,false,0));bs(cY);if(n==1||equal(Lo,Lo+n,Hi))kB au.aw<=aB;if(yB())kB true;Seq bT=xx();Seq next(n,-1),cw;for(int u=0;u<n;++u){
+if(bT[u]<0)cw.push_back(u);else next[bT[u]]=u;}if(cw.size()==1)kB au.aw<=aB;if(cw.size()==3&&weave(cw,next))kB true;int cH=0;
+for(int u=0;u<n;u++)cH+=Hi[u]-Lo[u];if(cw.size()>=4&&int(cw.size())<=min(32,max(24,n/6))&&cH>60*n){int m=cw.size();
+int dj=m>=20?1850:3000;for(int z=0;z<3&&sec()<2.85;z++){braid(cw,next,z?dj:int(dj*.55),z==2?1.1:1.,3.15,z==1,z==1?.15:z==2?.09:.045);}
+}if(cw.size()==2){Seq bB[2];for(int s=0;s<2;++s)
+for(int u=cw[s];u>=0;u=next[u])bB[s].push_back(u);xR(bB[0],bB[1],min(bA*.65,sec()+.25),22);
+}if(be)kB false;Seq rank(n);for(int k=0;k<n;++k)rank[cY[k]]=k;
+for(int bG=0;bG<14&&sec()<bA*.25;++bG){bool back=bG%2;Seq forest(n,-1);if(bG==0)forest=bT;
+else if(bG==1)forest=xx(true);else for(int u=0;u<n;++u){const auto& bM=back?cd[u]:pre[u];
+for(int p:bM){int& old=forest[u];if(old<0||(back?rank[p]<rank[old]:rank[p]>rank[old]))old=p;}
+}bool unique=false;Seq bW=xv(forest,back,unique);for(int i=0;i<n;++i)rank[bW[i]]=i;
+Sol v=aZ(bW);bs(bW);if(v.aw==aB&&unique)kB true;if(v.aw>aB){bs(cz(bW,back,0));bs(cz(bW,!back,0));}if(au.aw<=aB&&bG>=2)break;
+}stable_sort(zQ.begin(),zQ.end(),[](int x,int y){kB bf(job[x],job[y])>0;});bs(cz(zQ,false,0));bs(cz(zQ,true,0));kB false;
+}bool xB=false;Seq yb(kA zL,kA fee,kA yi,kA aX,const vector<Seq>& cc={}){
+const bool cn=!cc.empty();int m=cn?int(cc.size()):n+1;auto expand=[&](const Seq& next){
+Seq bW;bW.reserve(n);for(int u=next[m-1];u!=m-1;u=next[u]){if(!cn)bW.push_back(u);else bW.insert(bW.end(),cc[u].begin(),cc[u].end());
+}kB bW;};vector<kA>costs(m*m);auto aJ=[&](int u,int v)->kA&{kB costs[u*m+v];};
+for(int u=0;u<m;++u)for(int v=0;v<m;++v){if(u==v){aJ(u,v)=1e10;continue;}if(cn){
+ac e=arc[cc[u].back()][cc[v].front()];aJ(u,v)=rho*e.ct-e.bj/zL;continue;}kA w=rho*arc[u][v].ct-arc[u][v].bj/zL;if(u<n&&v<n){
+if(cf[u][v]||Lo[u]+1>Hi[v]||Hi[u]+1<Lo[v])w+=5.;w+=fee*max(0LL,-bf(job[u],job[v]))*br;}aJ(u,v)=w+yi*cu()/n;
+}vector<int>bQ(m,-1),next(m,-1),prev(m);vector<kA>ce(m),distance(m);vector<char>aV(m);
+vector<char>locked(m),forbidden(m*m);auto augment=[&](int startRow,kA aM=1e70)->bool{
+fill(distance.begin(),distance.end(),1e80);fill(aV.begin(),aV.end(),0);int u=startRow,cT=-1;
+kA bz=0;while(u!=-1){kA ao=u==startRow?0:bz-aJ(u,next[u])+ce[next[u]];int v=-1;
+for(int j=0;j<m;++j)if(!aV[j]&&!locked[j]){kA d=ao+aJ(u,j)-ce[j];if(!forbidden[u*m+j]&&d<distance[j]){distance[j]=d;prev[j]=u;
+}if(v<0||distance[j]<distance[v]||(distance[j]==distance[v]&&bQ[j]<0))v=j;
+}if(v<0||distance[v]>1e60||distance[v]>aM+1e-12)kB false;bz=distance[v];aV[v]=1;cT=v;u=bQ[v];
+}for(int j=0;j<m;++j)if(aV[j])ce[j]+=distance[j]-bz;while(cT>=0){u=prev[cT];bQ[cT]=u;swap(next[u],cT);}kB true;
+};for(int row=0;row<m;++row){if((row&15)==0&&sec()>=aX)kB{};if(!augment(row))kB{};
+}if(be&&fee==0&&yi==0&&zL==Q+au.aj.bj){kA internal=0;if(cn)for(auto& bW:cc)for(int i=1;i<int(bW.size());++i){ac e=arc[bW[i-1]][bW[i]];
+internal+=rho*e.ct-e.bj/zL;}int explored=0;bool complete=true;kA leafBound=-1e100;auto solve=[&](auto&& dfs,int aS)->void{
+if(sec()>=aX||aS>40||++explored>40000){complete=false;kB;}kA sum=internal;for(int i=0;i<m;++i)sum+=aJ(i,next[i]);
+kA upper=log(zL)-1.+Q/zL-sum-aE.aw*br;if(upper<=au.df()+1e-12)kB;vector<int>xy;bitset<Max>cE;
+for(int i=0;i<m;++i)if(!cE[i]){int size=0;vector<int>change;for(int u=i;!cE[u];u=next[u]){
+cE.set(u);++size;if(!locked[next[u]])change.push_back(u);}if(size==m){leafBound=max(leafBound,upper);bs(expand(next));kB;
+}if(change.empty())kB;if(xy.empty()||change.size()<xy.size())xy=move(change);
+}auto oldNext=next,oldOwner=bQ;auto oldPotential=ce;int fixed=0;for(int u:xy){
+if(sec()>=aX||explored>40000){complete=false;break;}int v=next[u];next[u]=bQ[v]=-1;
+forbidden[u*m+v]=1;kA aM=aJ(u,v)-ce[v]+upper-au.df();if(augment(u,aM))dfs(dfs,aS+1);
+forbidden[u*m+v]=0;next=oldNext;bQ=oldOwner;ce=oldPotential;locked[v]=1;++fixed;}for(int k=0;k<fixed;++k)locked[next[xy[k]]]=0;
+};solve(solve,0);if(complete&&!cn&&leafBound<=au.df()+1e-11)
+xB=true;}struct Join{kA bD;int a,b,c,d;bool operator<(const Join& x)const{kB bD>x.bD;}
+};vector<int>bu(m,-1);int components=0;for(int i=0;i<m;++i)if(bu[i]<0){for(int j=i;bu[j]<0;j=next[j])bu[j]=components;++components;
+}priority_queue<Join>heap;auto bK=[&](int u,int v){if(bu[u]==bu[v])kB;
+int x=next[u],y=next[v];heap.push({aJ(u,y)+aJ(v,x)-aJ(u,x)-aJ(v,y),u,v,x,y});};if(components>1)
+for(int u=0;u<m;++u)for(int v=0;v<u;++v)bK(u,v);while(components>1){if(sec()>=aX||heap.empty())kB{};
+auto[bD,u,v,x,y]=heap.top();heap.pop();if(bu[u]==bu[v]||next[u]!=x||next[v]!=y)continue;int old=bu[v];for(int& id:bu)if(id==old)id=bu[u];
+swap(next[u],next[v]);--components;for(int i=0;i<m;++i){bK(u,i);bK(v,i);}}kB expand(next);
+}void yu(kA aX){if(n<12)kB;vector<kA>rank(n);Seq aN(n-1);
+iota(aN.begin(),aN.end(),1);for(int iter=0;sec()<aX;++iter){kA zL=max(1,Q+au.aj.bj);
+int size=min(n-1,25+rnd(min(n,120)));int aD=rnd(n),pivot=ans[aD];
+auto aW=[&](int u,int v){kB n*(arc[u][v].bj/zL-rho*arc[u][v].ct);};for(int i=1;i<n;++i){
+int u=ans[i-1],v=ans[i];kA z=cu();switch(iter%4){case 0: z+=3.*aW(u,v);break;
+case 1: z-=2.*max({aW(u,pivot),aW(pivot,u),aW(v,pivot),aW(pivot,v)});break;
+case 2: z+=aW(u,v)+(abs(i-aD)<=size/3?-.85:0.);break;default: break;}rank[i]=z;}if(size<n-1)
+nth_element(aN.begin(),aN.begin()+size,aN.end(),[&](int a,int b){kB rank[a]<rank[b];});
+bitset<Max>cI;for(int i=0;i<size;++i)cI.set(aN[i]);vector<Seq>piece(1);for(int i=0;i<n;++i){if(cI[i])piece.emplace_back();
+piece.back().push_back(ans[i]);}piece.push_back({n});bs(yb(zL,0.,0.,min(aX,sec()+.014),piece));}}struct af{I64 tok,cQ;int begin,end;
+};struct ab{int u,to;I64 ba;kA value;};kA xZ=1;kA yK=numeric_limits<kA>::infinity();bool yz(){
+kB au.aw<=aB&&yK<=au.df()+1e-11;}void yD(vector<af>& net,vector<ab>& aj,kA aX,bool cr=false,bool full=false){
+auto yH=[&](const Seq& bN,I64=INF){if(cr)bs(Seq(bN.rbegin(),bN.rend()));else bs(bN);
+};int end=net.size()-1;net[end].cQ=0;for(int i=end-1;i>=0;--i){af& bI=net[i];
+int bs=bI.begin;for(int j=bI.begin;j<bI.end;++j){ab x=aj[j];if(net[x.to].cQ==INF)continue;
+x.ba+=net[x.to].cQ;bI.cQ=min(bI.cQ,x.ba);aj[bs++]=x;}bI.end=bs;for(int j=bI.begin;j<bI.end;++j)aj[j].ba-=bI.cQ;
+}if(net[0].cQ>=INF)kB;const I64 cap=aB-bd-net[0].cQ;Seq bW;bW.reserve(n);
+for(int i=0;i!=end;){int e=net[i].begin;while(aj[e].ba)++e;bW.push_back(aj[e].u);i=aj[e].to;
+}yH(bW,aB-cap);if(cap<0)kB;vector<I64>yE(net.size(),INF);yE[0]=0;int de=0;
+for(int i=0;i<end;++i){auto& bI=net[i];int begin=bI.begin;bI.begin=de;
+if(yE[i]<=cap)for(int j=begin;j<bI.end;++j){ab x=aj[j];I64 aJ=yE[i]+x.ba;if(aJ>cap)continue;yE[x.to]=min(yE[x.to],aJ);aj[de++]=x;}bI.end=de;
+}aj.resize(de);kA bv=xZ,lo=1,hi=0;kA lowGain=0,highGain=0;
+I64 lowCost=-1,highCost=-1;kA zL=max(1,Q+au.aj.bj);auto cs=[&](int u,int v){if(cr)swap(u,v);kB arc[u][v].bj/zL-rho*arc[u][v].ct;
+};kA lambdaUsed=1;for(int bU=0;bU<17&&sec()<aX;++bU){for(int i=end-1;i>=0;--i){if((i&4095)==0&&sec()>=aX)kB;
+const auto& bI=net[i];for(int j=bI.begin;j<bI.end;++j){ab& x=aj[j];const auto& dest=net[x.to];kA aq=x.to==end?0.:-1e80;
+for(int p=dest.begin;p<dest.end;++p)
+aq=max(aq,aj[p].value+cs(x.u,aj[p].u));x.value=aq-bv*br*x.ba;}
+}lambdaUsed=bv;int zX=n;I64 aR=0;kA bj=0;for(int i=0;i!=end;){const af& bI=net[i];
+int aG=bI.begin;kA aq=-1e80;for(int p=bI.begin;p<bI.end;++p){kA d=aj[p].value+cs(zX,aj[p].u);if(d>aq){aq=d;aG=p;}
+}const auto& x=aj[aG];aR+=x.ba;bj+=cs(zX,x.u);zX=x.u;i=x.to;
+}I64 left=cap;bW.clear();int bw=n;for(int i=0;i!=end;){const af& bI=net[i];int aG=-1;
+kA aq=-1e80;for(int p=bI.begin;p<bI.end;++p){kA d=aj[p].value+cs(bw,aj[p].u);if(d>aq&&aj[p].ba<=left){aq=d;aG=p;}
+}auto& x=aj[aG];bW.push_back(x.u);left-=x.ba;bw=x.u;i=x.to;}yH(bW,aB-left);if(full){kA ay=log(zL)-1.+Q/zL+bj
++br*(kA(cap)-aB-bv*aR+(bv-1)*cap);yK=min(yK,ay);if(yz())kB;if(aR<=cap&&(bv==1||aR==cap)&&
+zL!=max(1,Q+au.aj.bj)&&bU<4){zL=max(1,Q+au.aj.bj);bv=lo=1;hi=0;lowCost=highCost=-1;continue;}}if(aR>cap){lo=bv;lowGain=bj;lowCost=aR;
+}else{hi=bv;highGain=bj;highCost=aR;if(bv==1||aR==cap)break;}if(!hi)bv=lo*8;else if(lowCost<0)bv=max(1.,hi/4);else{
+bv=(lowGain-highGain)*aB/(lowCost-highCost);if(hi<=lo*1.000001||bv<=lo*(1.+1e-9)||bv>=hi*(1.-1e-9))break;}
+}bv=xZ=lambdaUsed;if(bv<=1||sec()>=aX||cap==0||zL<=1)kB;const kA bL=log(zL)-1.+Q/zL-(aB-cap)*br;kA cT=au.df()-bL;
+struct xc{kA cs;I64 money;int next;};vector<int>first(aj.size(),-1);vector<xc>xV;xV.reserve(65536);bW.clear();int calls=0;bool cO=false;
+auto explore=[&](auto&& go,int bI,int prev,I64 cash,kA cA)->void{if((++calls&2047)==0&&(sec()>=aX||calls>=350000)){cO=true;kB;
+}if(bI==end){if(cA>cT+1e-12){yH(bW);cT=au.df()-bL;}kB;
+}pair<kA,int>choices[64];int count=0;for(int p=net[bI].begin;p<net[bI].end;++p){
+const ab& x=aj[p];if(x.ba>cash)continue;kA value=cs(prev,x.u)+x.value;if(cA+value+(bv-1)*cash*br<=cT+1e-12)continue;if(count==64)break;
+int j=count++;while(j&&choices[j-1].first<value){choices[j]=choices[j-1];--j;}choices[j]={value,p};
+}for(int k=0;k<count&&!cO;++k){int p=choices[k].second;const ab& x=aj[p];I64 rest=cash-x.ba;
+kA dd=cA+cs(prev,x.u)-x.ba*br;bool dominated=false;int*link=&first[p],cE=0;while(*link>=0&&cE++<32){xc& z=xV[*link];
+if(z.money>=rest&&z.cs>=dd){dominated=true;break;}if(z.money<=rest&&z.cs<=dd)*link=z.next;else link=&z.next;
+}if(dominated)continue;xV.push_back({dd,rest,first[p]});first[p]=int(xV.size())-1;bW.push_back(x.u);go(go,x.to,x.u,rest,dd);bW.pop_back();}
+};explore(explore,0,n,cap,0.);}void xE(kA aX){using Set=bitset<Max>;if(bh&&n>16)kB;int peak=0;
+for(int k=0;k<n;++k){int dj=0;for(int u=0;u<n;++u)dj+=Lo[u]<=k&&Hi[u]>=k;peak=max(peak,dj);
+}if(peak>32&&n>20){Seq bT=xx();if(count(bT.begin(),bT.end(),-1)>4)kB;
+}struct xe{Set de;uint64_t key;};uint64_t hashes[Max];uint64_t cD=913187;for(int u=0;u<n;++u){cD^=cD<<13;cD^=cD>>7;cD^=cD<<17;hashes[u]=cD;
+}vector<xe>bx(1),bi;vector<af>net(1,{0,INF,0,0});vector<ab>aj;
+vector<int>table(65536,-1),cL(65536,-1);int ao=0;for(int k=0;k<n;++k){Seq zT;int due=0;
+for(int u=0;u<n;++u)if(Lo[u]<=k&&Hi[u]>=k){zT.push_back(u);if(Hi[u]==k)++due;
+}sort(zT.begin(),zT.end(),[](int a,int b){kB Hi[a]<Hi[b];});bi.clear();int startNext=net.size();for(const auto& p:bx){
+if((ao&255)==0&&(sec()>aX||aj.size()>680000||net.size()>240000))kB;
+net[ao].begin=int(aj.size());int forced=-1;for(int j=0;j<due;++j)if(!p.de[zT[j]]){if(forced>=0){forced=-2;break;}forced=zT[j];
+}int branches=0;if(forced!=-2)for(int u:zT){if(forced>=0&&Hi[u]>k)break;if(p.de[u]||(cf[u]&~p.de).any())continue;if(++branches>30)kB;
+Set add=p.de;add.set(u);uint64_t key=p.key^hashes[u];int h=key&65535;while(cL[h]==k&&bi[table[h]].de!=add)h=(h+1)&65535;
+if(cL[h]!=k){if(bi.size()>=25000)kB;cL[h]=k;table[h]=int(bi.size());bi.push_back({add,key});
+net.push_back({net[ao].tok+job[u].tok,INF,0,0});}aj.push_back({u,startNext+table[h],net[ao].tok*job[u].fee,0});
+}net[ao].end=int(aj.size());++ao;}if(bi.empty())kB;bx.swap(bi);}if(sec()<aX&&bx.size()==1)yD(net,aj,aX,false,true);
+}struct ae{int yF,xW,yv,end;};struct ag{Seq seq;short pos[Max]{};struct xe{int tok,fee;ad operator-(xe b)const{kB{tok-b.tok,fee-b.fee};}
+}cg[Max]{};ag()=default;Sol value;kA zM=0;I64 cap;explicit ag(Seq bN):seq(move(bN)),value(aZ(seq)),cap(aB){yr(0,n);
+}void yr(int l,int r){for(int k=l;k<r;++k){int u=seq[k];pos[u]=k;cg[k+1]={cg[k].tok+int(job[u].tok),cg[k].fee+int(job[u].fee)};}
+}int at(int i)const{kB i>=0&&i<n?seq[i]:n;}bool xX(ae m)const{if(bh)kB true;
+auto[a,b,c,d]=m;if(b==c){if(b-a<=d-b){for(int i=a;i<b;i++){int u=seq[i];if(i+d-b>Hi[u])kB false;
+for(int v:cd[u])if(unsigned(pos[v]-b)<unsigned(d-b))kB false;}for(int i=b;i<d;i++)if(i-b+a<Lo[seq[i]])kB false;
+}else{for(int i=b;i<d;i++){int u=seq[i];if(i-b+a<Lo[u])kB false;for(int v:pre[u])if(unsigned(pos[v]-a)<unsigned(b-a))kB false;
+}for(int i=a;i<b;i++)if(i+d-b>Hi[seq[i]])kB false;}kB true;}for(int i=a;i<b;++i){int u=seq[i];if(i+d-b>Hi[u])kB false;
+for(int v:cd[u])if(pos[v]>=b&&pos[v]<d)kB false;}for(int i=c;i<d;++i){int u=seq[i];if(i-(c-a)<Lo[u])kB false;
+for(int v:pre[u])if(pos[v]>=b&&pos[v]<c)kB false;}int yA=(d-c)-(b-a);if(yA>0){for(int k=b;k<c;++k)if(k+yA>Hi[seq[k]])kB false;
+}else if(yA<0){for(int k=b;k<c;++k)if(k+yA<Lo[seq[k]])kB false;}kB true;
+}kA test(ae m,kA zS,Sol& da,bool xU=false,kA draw=0,kA zc=0)const{auto[a,b,c,d]=m;if(a<0||d>n||a>=b||b>c||c>=d)kB zS;
+if(!bh&&(a+d-b>Hi[seq[a]]||a<Lo[seq[c]]))kB zS;I64 aQ=0;if(!be){aQ=bf(cg[b]-cg[a],cg[d]-cg[b]);if(b!=c)aQ+=bf(cg[c]-cg[b],cg[d]-cg[c]);
+}I64 aw=value.aw+aQ;if(aw>cap)kB zS;int bm=at(a-1),cS=at(d),x=seq[a],y=seq[b-1],u=seq[c],v=seq[d-1];
+I64 z=I64(zV[bm][u])+zV[y][cS]-zV[bm][x]-zV[v][cS];if(b==c)z+=zV[v][x]-zV[y][u];else{
+int f=seq[b],l=seq[c-1];z+=I64(zV[v][f])+zV[l][x]-zV[y][f]-zV[l][u];
+}ac aU{int((z+4096)>>13),int((z+4096)&8191)-4096};kA charge=aQ*br+rho*aU.ct;if(aw>aB||value.aw>aB)
+charge+=zM*br*(max(0LL,aw-aB)-max(0LL,value.aw-aB));if(draw)zS=zc*log(draw);
+int ao=Q+value.aj.bj;kA bk=0;if(aU.bj){if(ao>0&&ao+aU.bj>0){kA r=kA(aU.bj)/ao;if(r-charge<=zS)kB draw?-1e50:zS;bk=log1p(r);
+}else bk=aU.bj>0?250.:-250.;}kA deltaScore=bk-charge;if(deltaScore<=zS||(!xU&&!xX(m)))kB draw?-1e50:zS;da={aw,value.aj+aU};
+kB deltaScore;}void xP(const ag& src,ae m,Sol da){auto[a,b,c,d]=m;seq.resize(n);
+const int*y=src.seq.data();int*x=seq.data();memcpy(x,y,a*sizeof(*x));
+memcpy(x+a,y+c,(d-c)*sizeof(*x));if(c>b)memcpy(x+a+d-c,y+b,(c-b)*sizeof(*x));
+memcpy(x+a+d-b,y+a,(b-a)*sizeof(*x));memcpy(x+d,y+d,(n-d)*sizeof(*x));memcpy(pos,src.pos,n*sizeof(*pos));memcpy(cg,src.cg,(a+1)*sizeof(*cg));
+memcpy(cg+d+1,src.cg+d+1,(n-d)*sizeof(*cg));yr(a,d);value=da;cap=src.cap;zM=src.zM;if(value.beats(au)||value.aw<aE.aw)bs(seq);
+}void apply(ae m,Sol da){auto[a,b,c,d]=m;auto begin=seq.begin();if(b==c){int tmp[Max],*x=seq.data()+a;int l=b-a,h=d-b;if(l<=h){
+memcpy(tmp,x,l*sizeof(int));memmove(x,x+l,h*sizeof(int));memcpy(x+h,tmp,l*sizeof(int));}else{
+memcpy(tmp,x+l,h*sizeof(int));memmove(x+h,x,l*sizeof(int));memcpy(x,tmp,h*sizeof(int));}
+}else if(b-a==d-c)swap_ranges(begin+a,begin+b,begin+c);else{rotate(begin+a,begin+c,begin+d);rotate(begin+a+(d-c),begin+b+(d-c),begin+d);
+}yr(a,d);value=da;if(value.beats(au)||value.aw<aE.aw)bs(seq);
+}void aT(kA aX,int sweeps){cap=max(aB,value.aw);zM=value.aw>aB?1e9:0;Seq xk(n);
+iota(xk.begin(),xk.end(),0);const int zG[]={1,2,3,1,4,6,8,2};for(int bU=0;bU<sweeps&&sec()<aX;++bU){int len=zG[bU%8];
+for(int k=n-1;k>0;--k)swap(xk[k],xk[rnd(k+1)]);for(int i:xk){int end=i+len;if(end>n)continue;if((i&15)==0&&sec()>=aX)kB;
+kA zS=1e-13;Sol da;ae aq{};auto consider=[&](ae m){Sol dd;kA d=test(m,zS,dd);if(d>zS){zS=d;aq=m;da=dd;}
+};int lo=Lo[seq[i]],hi=Hi[seq[end-1]]-len+1;for(int j=i-1;j>=lo;--j){if(Hi[seq[j]]<j+len)break;consider({j,i,i,end});
+}for(int j=i+1;j<=hi;++j){if(Lo[seq[j+len-1]]>j-1)break;consider({i,end,end,j+len});}if(len<=3){for(int j=end+1;j<=hi;++j)
+if(Lo[seq[j]]<=i)consider({i,end,j,j+len});}if(aq.end){apply(aq,da);cap=max(aB,value.aw);}}}}
+};vector<int>bP[Max],inE[Max];void ym(){int cH=0;for(int i=0;i<n;i++)cH+=Hi[i]-Lo[i];
+pr=cH>=70*n&&n>50&&sec()<1.14;if(pr&&!be&&aB>=aE.aw&&aB-aE.aw<=aB/82)
+yo=clamp(.047*aB/(aB-aE.aw+.001*aB),1.,32.);kA zL=max(1.,Q+88000.*(n-1));if(au.aw<=aB)zL=max(zL*.8,kA(Q+au.aj.bj));Seq s=cY;
+sort(s.begin(),s.end(),[](int i,int j){kB bf(job[i],job[j])>0;});int loc[Max];
+ad cum[Max];for(int i=0;i<n;i++){loc[s[i]]=i;cum[i+1]=cum[i]+job[s[i]];}static float zQ[Max][Max];for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+kA z=rho*arc[i][j].ct-arc[i][j].bj/zL;if(!be){ad p=job[i]+job[j];int a=min(loc[i],loc[j]),b=max(loc[i],loc[j]);int l=a+1,h=b;while(l<h){
+int k=(l+h)/2;if(bf(job[s[k]],p)>0)l=k+1;else h=k;}I64 d=bf(job[s[a]],cum[l]-cum[a+1])+bf(cum[b]-cum[l],job[s[b]]);
+if(loc[i]>loc[j])d+=bf(job[j],job[i]);z+=d*br*.95*yo;}zQ[i][j]=z;}if(pr){xm([&](int i,int j){
+kB cf[i][j]||Hi[i]+1<Lo[j]||Lo[i]+1>Hi[j]||(cP[i]&cf[j]).any()?0.:-kA(zQ[i][j]);},be?.34:.64,15,sec()+.062);
+for(int i=0;i<n;i++)for(int j=0;j<n;j++)zQ[i][j]+=.82*(zI[0][i]+zI[1][j]);
+}for(int u=0;u<n;++u)for(bool backward:{false,true}){vector<pair<kA,int>>cm;
+for(int v=0;v<n;++v)if(u!=v){int i=backward?v:u,j=backward?u:v;if(cf[i][j]||Hi[i]+1<Lo[j]||Lo[i]+1>Hi[j]||(cP[i]&cf[j]).any())continue;
+cm.emplace_back(zQ[i][j],v);}int count=min(18,int(cm.size()));partial_sort(cm.begin(),cm.begin()+count,cm.end());
+auto& list=backward?inE[u]:bP[u];list.clear();for(int k=0;k<count;k++)list.push_back(cm[k].second);}
+}ae yk(const ag& bW){int i=rnd(n),j=0;unsigned bt=rnd(16);if(bt<8){int u=bW.seq[i];
+bool rev=bt&1;const auto& wanted=rev?inE[u]:bP[u];if(wanted.empty())kB{};
+int rank=min(rnd(wanted.size()),rnd(wanted.size()));j=bW.pos[wanted[rank]];if(rev)swap(i,j);if(j==i+1)kB{};
+int len=1;if(bt>=2)len+=rnd(bt>=6?min(33,n):7);if(rnd(2)){if(j>i)kB{i+1,j,j,min(n,j+len)};kB{j,min(i,j+len),min(i,j+len),i+1};
+}if(j>i)kB{max(0,i+1-len),i+1,i+1,j};int cI=max(j+1,i+1-len);kB{j,cI,cI,i+1};
+}if(bt>=13)j=rnd(n);else{int ck=min(n,bt<11?13:49);j=i+rnd(2*ck+1)-ck;if(j<0||j>=n)kB{};}if(i==j)kB{};if(i>j)swap(i,j);int cH=j+1-i;
+if(bt==8||bt==11||bt==13)kB{i,i+1,j,j+1};if(bt==9||bt==12||bt==14){
+int left=1+rnd(min(cH/2,8));int right=rnd(2)?left:1+rnd(min(cH-left,8));kB{i,i+left,j+1-right,j+1};
+}int len=1+rnd(min(cH-1,12));int k=rnd(2)?i+len:j+1-len;kB{i,k,k,j+1};}void xL(ag& r,kA cU){int i=rnd(n);int len=1;
+if(rnd(3))len+=rnd(min(n-i,rnd(3)?4:14));int e=i+len;const Seq& seq=r.seq;int lo=0,hi=n-len;
+for(int j=i;j<e;++j){int u=seq[j];lo=max(lo,Lo[u]-(j-i));hi=min(hi,Hi[u]-(j-i));for(int p:pre[u])if(r.pos[p]<i)lo=max(lo,r.pos[p]+1);
+for(int s:cd[u])if(r.pos[s]>=e)hi=min(hi,r.pos[s]-len);}if(lo==i&&hi==i)kB;const int x=seq[i],y=seq[e-1];
+const kA slope=1./max(1,Q+r.value.aj.bj);auto aW=[&](int a,int b){int e=zV[a][b];kB(e>>13)*slope-(e&8191)*rho;
+};auto insert=[&](int a,int b){kB aW(a,x)+aW(y,b)-aW(a,b);};ad xY=r.cg[e]-r.cg[i];kA cC[Max];I64 zb=r.cap-r.value.aw;
+cC[i]=insert(r.at(i-1),r.at(e));kA aq=cC[i];for(int j=i-1;j>=lo;--j){int u=seq[j];
+if(Hi[u]<j+len){lo=j+1;break;}I64 aJ=bf(r.cg[i]-r.cg[j],xY);cC[j]=aJ<=zb?insert(r.at(j-1),u)-aJ*br:-1e80;aq=max(aq,cC[j]);
+}for(int j=i+1;j<=hi;++j){int u=seq[j+len-1];if(Lo[u]>j-1){hi=j-1;break;}
+I64 aJ=bf(xY,r.cg[j+len]-r.cg[e]);cC[j]=aJ<=zb?insert(u,r.at(j+len))-aJ*br:-1e80;aq=max(aq,cC[j]);
+}if(lo==hi)kB;kA sum=0;for(int j=lo;j<=hi;++j){if(cC[j]+9*cU>aq)sum+=exp((cC[j]-aq)/cU);cC[j]=sum;
+}int j=lower_bound(cC+lo,cC+hi+1,cu()*sum)-cC;if(j==i||j>hi)kB;
+ae m=j<i?ae{j,i,i,e}:ae{i,e,e,j+len};Sol da;if(r.test(m,-1e50,da,true)>-1e50)r.apply(m,da);
+}void aI(Seq a,Seq b,bool am,kA aX){if(a==b||sec()>=aX)kB;
+if(am){reverse(a.begin(),a.end());reverse(b.begin(),b.end());}int ia[Max],ib[Max];
+for(int i=0;i<n;++i){ia[a[i]]=i;ib[b[i]]=i;}struct Pair{int x,y;};
+vector<Pair>bx(1,{0,0}),next;vector<af>net;vector<ab>aj;net.reserve(12*n);aj.reserve(20*n);
+net.push_back({0,INF,0,0});int index[Max]={},at=0;for(int k=0;k<n;++k){if((k&15)==0&&sec()>=aX)kB;
+int bL=net.size();next.clear();for(auto entry:bx){int x=entry.x,y=entry.y;net[at].begin=int(aj.size());auto extend=[&](int u){
+int pos=am?n-1-k:k;if(pos<Lo[u]||pos>Hi[u])kB;int i=x,j=y;while(i<n&&(a[i]==u||ib[a[i]]<y))++i;while(j<n&&(b[j]==u||ia[b[j]]<x))++j;
+ad cN=job[u];if(am)swap(cN.tok,cN.fee);if(index[i]<bL){index[i]=int(net.size());
+net.push_back({net[at].tok+cN.tok,INF,0,0});next.push_back({i,j});}aj.push_back({u,index[i],net[at].tok*cN.fee,0});
+};extend(a[x]);if(a[x]!=b[y])extend(b[y]);net[at++].end=int(aj.size());}if(next.empty())kB;bx.swap(next);}yD(net,aj,aX,am);
+}void xp(ag& r,kA cU){int k=rnd(n),u=r.seq[k];bool am=rnd(2);const auto& adj=am?inE[u]:bP[u];if(adj.empty())kB;
+int v=adj[min(rnd(adj.size()),rnd(adj.size()))],j=r.pos[v];if(am)swap(k,j);if(j==k+1)kB;
+ae aq{};Sol cb;kA bA=cU*log(cu());auto bK=[&](ae m){Sol val;kA d=r.test(m,bA,val);if(d>bA){bA=d;aq=m;cb=val;}
+};if(k<j){int i=k+1;int maxLeft=min(j-i,Hi[r.seq[i]]-i);if(Lo[r.seq[j]]<=i&&maxLeft>=1){
+int a=min(8,j-i),b=min({8,n-j,maxLeft});for(int s=1;s<=b;++s){if(Lo[r.seq[j+s-1]]>i+s-1)break;
+for(int t=1;t<=a;++t){if(j+s-t>Hi[r.seq[i]])continue;bK({i,i+t,j,j+s});}}}for(int h=1;h<=min(11,i);++h)bK({i-h,i,i,j});
+}else{for(int h=1;h<=min(14,(k-j+2)/2);++h){bK({j,j+h,j+h,k+1});if(k+1-j!=2*h)bK({j,k+1-h,k+1-h,k+1});}}if(aq.end)r.apply(aq,cb);
+}void xl(ag& cx,kA aX,int ca){kA begin=sec();if(aX<=begin)kB;
+bool cX=!be&&aE.aw>=aB-aB/200;kA bn=(ca%3==0?.15:ca%3==1?.075:.24)/n;if(be&&bh)bn*=.48;if(!be&&bh&&!ca)bn=.094/n;
+if(!cX&&!be&&ca)bn=(ca%3==1?.054:ca%3==2?.082:.117)/n;kA yg=.15;Seq zD=cx.seq;cx.cap=cX&&ca%3!=0?aB+aB/500:aB;for(;;){
+kA t=(sec()-begin)/(aX-begin);if(t>=1.)break;kA cU=bn*exp((cX||be?-4.35:ca?-1.55:-2.15)*t);if(t>yg&&!bh&&!cX){Seq au=ans;
+aI(au,cx.seq,ca&1,min(aX,sec()+.006));aI(zD,cx.seq,!(ca&1),min(aX,sec()+.006));zD=cx.seq;yg+=.16;
+}cx.zM=5+200*t*t*t;if(t>.83&&cx.value.aw>aB)cx=ag(ans);if(t>.83)cx.cap=aB;if(!cX&&!be){for(int k=0;k<100;++k)xp(cx,cU*.87);int ye=bh?10:52;
+for(int k=0;k<ye;++k)xL(cx,cU*.92);}for(int cN=0,cZ=cX||be?1024:448;cN<cZ;++cN){ae move=yk(cx);if(!move.end)continue;
+Sol da;if(cx.test(move,-1e50,da,false,cu(),cU)>-1e50)cx.apply(move,da);}}}Seq xI(Seq ref,int ck,int dj,bool cr,kA fee,
+kA av,kA aX,bool optimize=false){using aa=uint64_t;if(sec()>=aX||int(ref.size())!=n)kB{};if(cr)reverse(ref.begin(),ref.end());
+int loc[Max],rel[Max],due[Max];for(int i=0;i<n;++i){int u=ref[i];loc[u]=i;
+rel[u]=max(i-ck,cr?n-1-Hi[u]:Lo[u]);due[u]=min(i+ck,cr?n-1-Lo[u]:Hi[u]);
+}kA zL=max(1,Q+au.aj.bj);auto worth=[&](int u,int v){const ac& e=cr?arc[v][u]:arc[u][v];kB n*(e.bj/zL-rho*e.ct);
+};kA row[Max]={},col[Max]={};for(int cN=0;cN<(optimize?4:8)&&av>0;++cN){for(int a=0;a<=n;++a){
+kA first=-1e10,second=-1e10;int left=a==n?0:max(0,loc[a]-2*ck-1);
+int right=a==n?n:min(n,loc[a]+2*ck+2);for(int j=left;j<=right;++j){int b=j==right?n:ref[j];if(a==b)continue;
+int u=(cN&1)?b:a,v=(cN&1)?a:b;if(u==n){if(rel[v])continue;}else if(v==n){if(due[u]<n-1)continue;}else if(rel[u]+1>due[v]||due[u]+1<rel[v]||
+(cr?cf[v][u]:cf[u][v]))continue;kA z=worth(u,v)-((cN&1)?row[u]:col[v]);if(z>first){second=first;first=z;}else if(z>second)second=z;
+}if(first>-1e9)(cN&1?col[a]:row[a])=second<-1e9?first:(first+second)*.5;}
+}vector<kA>cn((n+1)*(n+1));for(int u=0;u<=n;++u)for(int v=0;v<=n;++v)
+cn[u*(n+1)+v]=worth(u,v)-av*(row[u]+col[v]);struct xi{int u,ci;};struct End{kA cA;int u,ci;};struct Group{aa bE;End aq,bO;};vector<xi>xM;
+xM.reserve(2*dj*n);vector<Group>zR,next;const End empty{-1e80,n,-1};
+zR.push_back({(aa(1)<<ck)-1,{0,n,-1},empty});int size=1;while(size<dj*(4*ck+8))size*=2;
+vector<int>slot(size,-1),cL(size,-1);vector<aa>keys(size);next.reserve(dj*(ck+2));
+vector<af>net;vector<ab>aj;struct Proposal{int from,u,aF;};vector<Proposal>list;
+vector<int>za;int baseLayer=0;if(optimize){net.reserve(n*dj+1);net.push_back({0,INF,0,0});
+aj.reserve(min(650000,n*dj*4));list.reserve(dj*(ck+2));za.resize(dj*(ck+2)+1);}const kA unit=(cr?-1.:1.)*n*fee*br;for(int k=0;k<n;++k){
+if((k&3)==0&&sec()>=aX)kB{};int left=k-ck,right=min(n-1,k+ck);aa bH[64]={},aO[64]={},released=0;aa full=(aa(1)<<(right-left+1))-1;
+for(int j=max(left,0);j<=right;++j){int u=ref[j],p=j-left;if(rel[u]<=k)released|=aa(1)<<p;
+aO[max(0,due[u]-k)]|=aa(1)<<p;for(int a:(cr?cd[u]:pre[u]))
+if(loc[a]>=left)bH[p]|=aa(1)<<(loc[a]-left);}int dueAt[64],events=0;for(int d=0;d<ck;d++){if(aO[d])dueAt[events++]=d;if(d)aO[d]|=aO[d-1];}
+kA gate=-1e80;next.clear();list.clear();for(const Group& g:zR){if(!optimize && &g-zR.data()==dj/8 && int(next.size())>dj/3){
+static kA sample[20000];for(int i=0;i<int(next.size());i++)sample[i]=next[i].aq.cA;
+int h=dj/5;nth_element(sample,sample+h,sample+next.size(),greater<kA>());gate=sample[h]-.05;}aa remaining=full&~g.bE;
+aa ah=remaining&released;if(!(g.bE&1))ah&=1;for(int ev=0;ev<events&&ah;++ev){
+int d=dueAt[ev];aa zW=remaining&aO[d];if(__builtin_popcountll(zW)>=d+1){ah&=zW;break;}
+}if(!ah)continue;const kA*a=&cn[g.aq.u*(n+1)];const kA*b=&cn[g.bO.u*(n+1)];
+ad crossed;while(ah){int p=__builtin_ctzll(remaining);int u=ref[left+p];aa bit=aa(1)<<p;
+remaining^=bit;if(ah&bit){ah^=bit;if(!(bH[p]&~g.bE)){kA s=g.aq.cA+a[u],t=g.bO.cA+b[u];
+kA value=max(s,t)-unit*bf(crossed,job[u]);if(k==n-1)value+=cn[u*(n+1)+n];
+if(value<gate&&((g.bE|bit)>>1)!=((aa(1)<<ck)-1)){crossed=crossed+job[u];continue;}End end{value,u,s>=t?g.aq.ci:g.bO.ci};aa aF=(g.bE|bit)>>1;
+int h=int((aF*11995408973635179863ULL)>>(64-__builtin_ctz(size)));while(cL[h]==k&&keys[h]!=aF)h=(h+1)&(size-1);
+if(cL[h]!=k){cL[h]=k;keys[h]=aF;slot[h]=int(next.size());next.push_back({aF,end,empty});
+}else{auto& e=next[slot[h]];if(end.cA>e.aq.cA){e.bO=e.aq;e.aq=end;}else if(end.cA>e.bO.cA)e.bO=end;
+}if(optimize)list.push_back({baseLayer+int(&g-zR.data()),u,slot[h]});}}crossed=crossed+job[u];}
+}if(next.empty())kB{};int generated=next.size();if(int(next.size())>dj){nth_element(next.begin(),next.begin()+dj,next.end(),
+[](const Group& a,const Group& b){kB a.aq.cA>b.aq.cA;});{aa ys=(aa(1)<<ck)-1;
+int hash=int((ys*11995408973635179863ULL)>>(64-__builtin_ctz(size)));while(cL[hash]==k&&keys[hash]!=ys)hash=(hash+1)&(size-1);
+if(cL[hash]==k)for(int i=dj;i<int(next.size());++i)if(next[i].bE==ys){swap(next[i],next[dj-1]);break;}}next.resize(dj);
+}if(optimize){int bL=net.size();net.resize(bL+next.size(),{0,INF,0,0});
+fill_n(za.begin(),generated,-1);for(int i=0;i<int(next.size());++i){aa key=next[i].bE;
+int h=int((key*11995408973635179863ULL)>>(64-__builtin_ctz(size)));while(cL[h]==k&&keys[h]!=key)h=(h+1)&(size-1);if(cL[h]!=k)kB{};
+za[slot[h]]=bL+i;}int it=0;for(int j=baseLayer;j<bL;++j){af& bI=net[j];bI.begin=aj.size();
+for(;it<int(list.size())&&list[it].from==j;++it){const auto& x=list[it];int to=za[x.aF];if(to<0)continue;
+int u=x.u;ad cN=job[u];if(cr)swap(cN.tok,cN.fee);net[to].tok=bI.tok+cN.tok;aj.push_back({u,to,bI.tok*cN.fee,0});}bI.end=aj.size();
+}baseLayer=bL;if(aj.size()>850000)kB{};}for(auto& g:next){auto save=[&](End& e){xM.push_back({e.u,e.ci});e.ci=int(xM.size())-1;
+};save(g.aq);if(g.bO.cA>-1e75)save(g.bO);}zR.swap(next);}Seq bW;for(int i=zR[0].aq.ci;i>=0;i=xM[i].ci)bW.push_back(xM[i].u);
+if(!cr)reverse(bW.begin(),bW.end());bs(bW);if(optimize&&sec()<aX)yD(net,aj,aX,cr);kB bW;
+}void xo(Seq ao,int w,kA aX){if(sec()>=aX||ao.empty())kB;vector<af>net;
+vector<ab>aj;net.reserve(65536);aj.reserve(230000);net.push_back({0,INF,0,0});
+vector<int>masks(1,(1<<w)-1),next;vector<int>lookup(1<<(2*w),-1);int di[Max],zK[Max];for(int k=0;k<n;++k)di[ao[k]]=k;
+int startLayer=0;for(int k=0;k<n;++k){if((k&7)==0&&sec()>=aX)kB;int left=k-w,right=min(k+w,n-1);
+for(int j=max(0,left);j<=right;++j){int u=ao[j];int bE=0;for(int p:pre[u])if(di[p]>=left)bE|=1<<(di[p]-left);zK[j-left]=bE;
+}int nextLayer=net.size();next.clear();unsigned ah=0;for(int i=max(0,left);i<=right;++i){int u=ao[i];if(Lo[u]<=k&&k<=Hi[u])ah|=1u<<(i-left);
+}for(int bE:masks){int id=startLayer++;net[id].begin=aj.size();I64 tok=net[id].tok;
+unsigned bM=(bE&1)?ah&~bE:ah&1;for(;bM;bM&=bM-1){int j=__builtin_ctz(bM);if(zK[j]&~bE)continue;int u=ao[left+j],aF=(bE|(1<<j))>>1;
+if(w>5&&__builtin_popcount(unsigned(aF)>>w)>(w==7?2:1))continue;if(lookup[aF]<nextLayer){
+lookup[aF]=net.size();net.push_back({tok+job[u].tok,INF,0,0});next.push_back(aF);}aj.push_back({u,lookup[aF],tok*job[u].fee,0});
+}net[id].end=aj.size();}masks.swap(next);if(aj.size()>800000||masks.empty())kB;}yD(net,aj,aX);
+}void yt(const Seq& bW,kA aX,int rounds){Seq bB[2];int run=1+rnd(6),cG=0;for(int u:bW){if(!rnd(run))cG^=1;bB[cG].push_back(u);
+}xR(bB[0],bB[1],aX,rounds);}void rescue(kA aX){for(int k=0;k<90&&sec()<aX&&au.aw>aB;++k){bool back=k%2,unique;
+auto& net=back?pre:cd;for(int u:cY){auto& aj=net[u];for(int i=int(aj.size())-1;i>0;--i)swap(aj[i],aj[rnd(i+1)]);
+}Seq bW=xv(xx(back),back,unique);bs(bW);if(au.aw>aB)bs(cz(bW,back,0));}for(int it=0;au.aw>aB&&sec()<aX;++it){if(!al.empty()){ag work(al);
+work.aT(min(aX,sec()+.08),12);if(au.aw>aB)xo(al,4,aX);if(au.aw>aB&&sec()<aX)
+xI(al,14+it%3*5,160,it%2,1e11,0.,min(aX,sec()+.25),true);if(au.aw<=aB)kB;for(int t=0;t<4&&sec()<aX;++t)yt(al,aX,0);
+}if(au.aw<=aB)kB;Seq bT(n,-1);bool back=it%2,unique;for(int u:cY){auto& bM=back?cd[u]:pre[u];if(!bM.empty())bT[u]=bM[rnd(bM.size())];
+}Seq bW=xv(bT,back,unique);bs(bW);for(int dir=0;dir<2;++dir){Seq da=cz(bW,dir,0);
+bs(da);if(au.aw<=aB)kB;if(!da.empty()&&sec()<aX){ag repair(da);repair.aT(min(aX,sec()+.04),8);}}}
+}Seq xq(const Seq& ys,kA xT,bool xS){struct Block{Seq bW;int rel,due;kA aD;bitset<Max>in,prev,next;
+};vector<Block>ax(n);int bQ[Max],location[Max];for(int k=0;k<n;++k){int u=ys[k];
+bQ[u]=u;location[u]=k;auto& b=ax[u];b.bW={u};b.rel=Lo[u];b.due=Hi[u];b.prev=cf[u];b.next=cP[u];b.in.set(u);b.aD=k;
+}auto profit=[&](int u,int v){kB n*(arc[u][v].bj/max(1.,Q+88000.*(n-1))-arc[u][v].ct*rho);
+};vector<tuple<kA,int,int>>bids;for(int u=0;u<n;++u){const auto& out=bP[u];
+for(int v:out){const auto& in=inE[v];if(in.empty())continue;kA cA=profit(u,v);
+kA row=out[0]==v&&out.size()>1?profit(u,out[1]):profit(u,out[0]);
+kA col=in[0]==u&&in.size()>1?profit(in[1],v):profit(in[0],v);kA aU=cA-.5*(row+col);
+kA dh=aU+.27*cA+xT*(cu()-.5);dh-=.12*abs(location[u]-location[v])/n;if(dh>.034)bids.emplace_back(-dh,u,v);}
+}sort(bids.begin(),bids.end());for(auto[bid,u,v]:bids){int a=bQ[u],b=bQ[v];if(a==b)continue;
+auto& x=ax[a];auto& y=ax[b];int len=x.bW.size(),sz=len+y.bW.size();if(sz>30||x.bW.back()!=u||y.bW.front()!=v||(x.prev&y.in).any())continue;
+auto all=x.in|y.in;auto pre=(x.prev|y.prev)&~all;auto cd=(x.next|y.next)&~all;if((pre&cd).any())continue;
+int lo=max({x.rel,y.rel-len,int(pre.count())});int hi=min({x.due,y.due-len,n-sz-int(cd.count())});if(lo>hi)continue;for(int z:y.bW)bQ[z]=a;
+x.bW.insert(x.bW.end(),y.bW.begin(),y.bW.end());x.rel=lo;x.due=hi;x.in=all;x.prev=pre;x.next=cd;x.aD+=y.aD;y.bW.clear();
+}vector<pair<kA,int>>sorted;for(int a=0;a<n;++a){auto& b=ax[a];if(b.bW.empty())continue;
+kA k=b.aD/b.bW.size();kA place=.75*k+.25*(b.rel+b.due+b.bW.size()-1)*.5;sorted.emplace_back(place,a);
+}sort(sorted.begin(),sorted.end());Seq hint;for(auto[t,a]:sorted){auto& bW=ax[a].bW;hint.insert(hint.end(),bW.begin(),bW.end());
+}kB cz(hint,xS,0);}void chase(kA cO,kA bn){if(n<6||sec()>=cO)kB;kA begin=sec();int db=0;
+struct xj{float c;int ya;kA gap;};static xj xO[Max][Max];static int cL=0;
+kA denom=1./max(1,Q+au.aj.bj);kA out[Max]={},in[Max]={};auto w=[&](int u,int v){ac z=arc[u][v];kB z.bj*denom-z.ct*rho;
+};for(int i=0;i<n;i++){if(!bP[i].empty())out[i]=w(i,bP[i][0]);if(!inE[i].empty())in[i]=w(inE[i][0],i);
+}if(pr)for(int i=0;i<n;i++){out[i]=.095*out[i]+1.81*zI[0][i];in[i]=.095*in[i]+1.81*zI[1][i];}auto bD=[&](int u,int v){kB xO[u][v].gap;};
+int cH=0;for(int i=0;i<n;i++)cH+=Hi[i]-Lo[i];bool yf=cH<n*100;int yq=0;for(int i=0;i<n;i++)yq+=pre[i].empty();bool zZ=!be&&!bh&&yq*7>=n;
+kA zL=bn/n;int cE[Max]={},yJ=0;Seq zR=ans;kA prev=au.df();for(int i=0;i<=n;i++)for(int j=0;j<=n;j++){kA t=w(i,j);
+xO[i][j]={float(t),0,i==n||j==n?0.:.5*(out[i]+in[j])-t};}static float zJ[Max][Max];vector<pair<int,int>>touched;auto cZ=[&](const Seq& a){
+kA p=0;for(int j=1;j<n;j++)p+=zJ[a[j-1]][a[j]];kB p;
+};auto reset=[&](){for(auto[u,v]:touched){zJ[u][v]=0;xO[u][v].c=w(u,v);}touched.clear();
+};auto bump=[&](int k){int u=zR[k-1],v=zR[k];if(!zJ[u][v])touched.push_back({u,v});zJ[u][v]+=.064/n;xO[u][v].c=w(u,v)-zJ[u][v];
+};kA xC=.029/n,wgt[4]={1,1,1,1};int cK=0,ai=6;ag cv(ans),r;kA bR=0;while(sec()<cO){kA rent=0;if(yo>1){prev=cv.value.df()-bR;
+rent=(yo-1)*br*clamp(6.2*(cO-sec())/(cO-begin)-.54,0.,1.);}kA bS=bR,yh=0;Seq az;kA bC=-1e90;kA as=au.df();++db;++cL;int op=0;
+kA ticket=cu()*accumulate(wgt,wgt+4,0.);while(op<3&&(ticket-=wgt[op])>0)op++;int aS=4+rnd(ai);kA credit=db%5==0?.25:db%5==1?.76:.56;
+kA floorGap=(db%3==0?.28:.43)/n;bool aH=rnd(2);kA zc=zL*(.3+cu())*(1.25-.82*(sec()-begin)/(cO-begin));bool xH=db%6==0;
+int cut=rnd(n+1);if(op==0&&cut){auto& list=bP[cv.at(cut-1)];if(!list.empty())cut=cv.pos[list[rnd(min(7,int(list.size())))]];
+}if(op==3){int l=min(n-1,aS);cut=rnd(n+1-l);if(rnd(2))cut+=l;}for(int z=op==1?2+rnd(14):0;z>0;--z){int k=1+rnd(n-1);
+if(bD(cv.at(k-1),cv.at(k))>bD(cv.at(cut-1),cv.at(cut)))cut=k;}bool beam=yo>1||((zZ||!yf)&&rnd(8));if(beam){struct xb{ag r;int zW;kA zM;
+};struct xd{ae m;Sol v;int next,who,u,vv;kA cA,tax;};static xb pool[2][7];xb*bx=pool[0],*queue=pool[1];int zA=1;bx[0].zW=cut;bx[0].zM=bR;
+kA keepOpen=.81+.14*cu();int zB=4+rnd(4);for(int z=0;z<min(aS,17)&&sec()<cO;z++){
+xd top[10];int num=0;kA zS=prev-.24/n;kA zC=au.df();for(int j=0;j<zA;j++){
+auto& bI=bx[j];auto& p=z?bI.r:cv;int k=bI.zW;xO[p.at(k-1)][p.at(k)].ya=cL;kA ao=p.value.df()-bI.zM;auto xD=[&](auto item){
+constexpr int bG=decltype(item)::value;auto xn=[&](int a,int b,int d,int u,int v,I64 aQ,kA val){if(val+.3*zc<=zS)kB;
+val+=.3*zc*cu();if(val<=zS)kB;int pos=num;for(int r=0;r<num;r++)if(top[r].u==u&&top[r].vv==v){pos=r;break;}
+if(pos<num&&val<=top[pos].cA)kB;int l=p.at(a-1),x=p.seq[a],m=p.seq[b-1],y=p.seq[b],h=p.seq[d-1],t=p.at(d);
+ae mv{a,b,b,d};Sol tsol;if(bG!=1&&!p.xX(mv))kB;
+tsol={p.value.aw+aQ,p.value.aj+arc[l][y]+arc[m][t]+arc[h][x]-arc[l][x]-arc[m][y]-arc[h][t]};if(tsol.df()>zC+1e-13)val=1e10;
+kA pen=bI.zM+zJ[l][y]+zJ[m][t]+zJ[h][x]-zJ[l][x]-zJ[m][y]-zJ[h][t];if(pos==num)num=min(num+1,zB);
+while(pos&&top[pos-1].cA<val){top[pos]=top[pos-1];pos--;}top[pos]={mv,tsol,k==a?d:k==d?a:a+d-b,j,u,v,val,pen};if(num==zB)zS=top[num-1].cA;
+};auto push=[&](int a,int b,int d)__attribute__((always_inline)){if(a<0||d>n||a>=b||b>=d)kB;
+if constexpr(bG!=1)if(a+d-b>Hi[p.seq[a]]||Lo[p.seq[b]]>a)kB;int l=p.at(a-1),x=p.seq[a],m=p.seq[b-1],y=p.seq[b],h=p.seq[d-1],t=p.at(d);
+int u=k==a?m:k==d?l:h,v=k==a?t:k==d?y:x;if(xO[u][v].ya==cL)kB;
+I64 aQ=bG==0?0:bf(p.cg[b]-p.cg[a],p.cg[d]-p.cg[b]);if(bG&&p.value.aw+aQ>aB)kB;
+kA q=ao+xO[l][y].c+xO[m][t].c+xO[h][x].c-xO[l][x].c-xO[m][y].c-xO[h][t].c-aQ*br;
+kA val=q+keepOpen*bD(u,v)-rent*(p.value.aw+aQ-cv.value.aw);xn(a,b,d,u,v,aQ,val);
+};if constexpr(bG<2){int a[50],b[50],A=0,B=0;bitset<Max>F,G;F.set(k);G.set(k);
+auto add=[&](int i,bool left){if(i<0||i>n)kB;if(left&&!F[i])a[A++]=i,F.set(i);if(!left&&!G[i])b[B++]=i,G.set(i);
+};int h=z?4:7;for(int s=-h;s<=h;s++)add(k+s,true),add(k+s,false);int l=A,r=B;
+if(k)for(int v:bP[p.seq[k-1]]){add(p.pos[v],true);if(A-l>=(z?10:15))break;
+}if(k<n)for(int v:inE[p.seq[k]]){add(1+p.pos[v],false);if(B-r>=(z?10:15))break;}struct Side{int i,l,r;float old,bi;ad off;
+};int bw=p.at(k-1),bm=p.at(k);float old=xO[bw][bm].c;auto xY=[&](int i,bool left){int l=p.at(i-1),r=p.at(i);
+kB Side{i,l,r,xO[l][r].c,left?xO[bw][r].c:xO[l][bm].c,p.cg[i]-p.cg[k]};
+};auto testPair=[&](const Side& L,const Side& R)__attribute__((always_inline)){
+int i=L.i,jj=R.i;int a,b,d;if(k<i&&i<jj)a=k,b=i,d=jj;else if(i<jj&&jj<k)a=i,b=jj,d=k;else if(jj<k&&k<i)a=jj,b=k,d=i;else kB;
+if constexpr(bG==0)if(a+d-b>Hi[p.seq[a]]||Lo[p.seq[b]]>a)kB;auto& e=xO[L.l][R.r];if(e.ya==cL)kB;
+I64 aQ=0;if constexpr(bG==1){aQ=bf(L.off,R.off);if(p.value.aw+aQ>aB)kB;}kA q;if(a==k)q=ao+L.bi+e.c+R.bi-old-L.old-R.old;
+else if(d==k)q=ao+e.c+R.bi+L.bi-L.old-R.old-old;else q=ao+R.bi+L.bi+e.c-R.old-old-L.old;
+q-=aQ*br;kA val=q+keepOpen*e.gap-rent*(p.value.aw+aQ-cv.value.aw);if(val+.3*zc>zS)xn(a,b,d,L.l,R.r,aQ,val);
+};Side left[50],right[50];for(int y=0;y<B;y++)right[y]=xY(b[y],false);
+for(int x=0;x<A;x++){left[x]=xY(a[x],true);for(int y=0;y<B;y++)testPair(left[x],right[y]);
+}for(int x=l;x<A;x++)for(int t=1;t<=h+1;t++){int v=a[x]+t;if(v<=n&&!G[v])testPair(left[x],xY(v,false));
+}for(int y=r;y<B;y++)for(int t=1;t<=h+1;t++){int u=b[y]-t;if(u>=0&&!F[u])testPair(xY(u,true),right[y]);}
+}else{int L=z?7:10;if(k){int cnt=zZ?(z?6:10):(z?10:14);for(int u:bP[p.seq[k-1]]){
+int i=p.pos[u];if(i>k)for(int w=1;w<=L;w++){push(k,i,i+w);if(w<4)push(k-w,k,i);}if(!--cnt)break;}
+}if(k<n){int cnt=zZ?(z?6:10):(z?10:14);for(int u:inE[p.seq[k]]){int i=p.pos[u]+1;
+if(i<k)for(int w=1;w<=L;w++){push(i-w,i,k);if(w<4)push(i,k,k+w);}if(!--cnt)break;}
+}int r=zZ?(z?6:12):(z?13:23);for(int i=1;i<=r;i++)for(int w=1;w<=3;w++){push(k,k+i,k+i+w);push(k-i-w,k-i,k);if(w<=2)push(k-i,k,k+w);}}
+};if(zZ&&db%9){int reach=z?(z<3?5:4):8;auto zE=[&](int a,int b,int c,int d){
+int l=p.at(a-1),x=p.seq[a],m=p.seq[b-1],f=p.seq[b],w=p.seq[c-1],y=p.seq[c],r=p.seq[d-1],t=p.at(d);
+int sh=(d-c)-(b-a);if(sh<0&&(Lo[f]>b+sh||Lo[w]>c-1+sh))kB;if(sh>0&&(Hi[f]<b+sh||Hi[w]<c-1+sh))kB;
+I64 aQ=bf(p.cg[b]-p.cg[a],p.cg[d]-p.cg[b])+bf(p.cg[c]-p.cg[b],p.cg[d]-p.cg[c]);if(p.value.aw+aQ>aB)kB;
+kA val=ao+xO[l][y].c+xO[w][x].c+xO[m][t].c+xO[r][f].c-xO[l][x].c-xO[m][f].c-xO[w][y].c-xO[r][t].c-aQ*br-rent*(p.value.aw+aQ-cv.value.aw);
+int next=a,u=l,v=y;kA g=bD(l,y);auto update=[&](int i,int j,int index){kA h=bD(i,j);if(h>g)u=i,v=j,next=index,g=h;
+};update(w,x,c+sh);update(m,t,d);update(r,f,b+sh);val+=keepOpen*g;if(val+zc*.27<=zS||xO[u][v].ya==cL)kB;
+val+=zc*.27*cu();if(val<=zS)kB;int pos=num;for(int q=0;q<num;q++)if(top[q].u==u&&top[q].vv==v){pos=q;break;}
+if(pos<num&&top[pos].cA>=val)kB;ae mv{a,b,c,d};if(sh>0){for(int i=b;i<c;i++)if(i+sh>Hi[p.seq[i]])kB;
+}else if(sh<0){for(int i=b;i<c;i++)if(i+sh<Lo[p.seq[i]])kB;}
+Sol exact{p.value.aw+aQ,p.value.aj+arc[l][y]+arc[w][x]+arc[m][t]+arc[r][f]-arc[l][x]-arc[m][f]-arc[w][y]-arc[r][t]};
+if(exact.df()>zC+1e-13)val=1e10;kA tax=bI.zM+zJ[l][y]+zJ[w][x]+zJ[m][t]+zJ[r][f]-zJ[l][x]-zJ[m][f]-zJ[w][y]-zJ[r][t];
+if(pos==num)num=min(num+1,zB);while(pos&&top[pos-1].cA<val){top[pos]=top[pos-1];pos--;}
+top[pos]={mv,exact,next,j,u,v,val,tax};if(num==zB)zS=top[num-1].cA;};bitset<Max>cE;struct CutMemo{int right[8],left[8],until[8];
+};CutMemo mem[2];for(int rev=0;rev<2;rev++){auto& e=mem[rev];int o=rev?n-k:k,H=min(reach,n-o);int bH=0,slack=n,far=n;unsigned nearMask=0;
+for(int i=0;i<H;i++){int u=p.seq[rev?n-1-o-i:o+i];int low=rev?n-1-Hi[u]:Lo[u],hi=rev?n-1-Lo[u]:Hi[u];bH=max(bH,low-i);
+for(int v:rev?cd[u]:pre[u]){int h=rev?n-1-p.pos[v]:p.pos[v];if(h<o)bH=max(bH,h+1);
+}e.right[i]=bH;slack=min(slack,hi-o-i);e.left[i]=i+1+slack;for(int v:rev?pre[u]:cd[u]){
+int h=rev?n-1-p.pos[v]:p.pos[v];if(h<=o+i)continue;if(h<o+H)nearMask|=1u<<(h-o);else far=min(far,h);
+}nearMask&=~(1u<<i);e.until[i]=nearMask?o+countr_zero(nearMask):far;}
+}auto extend=[&](int x,int y,bool reverse){if(reverse){int tmp=x;x=n-y;y=n-tmp;}
+int D=y-x,yd=min(reach,n-y),yc=min(reach,D-1);if(!yd||!yc)kB;auto at=[&](int i){kB p.seq[reverse?n-1-i:i];};
+auto index=[&](int u){kB reverse?n-1-p.pos[u]:p.pos[u];};auto late=[&](int u){kB reverse?n-1-Lo[u]:Hi[u];};
+auto early=[&](int u){kB reverse?n-1-Hi[u]:Lo[u];};if(early(at(y))>x||late(at(x))<y+1-yc)kB;int count=0;auto& e=mem[reverse];
+if(y==(reverse?n-k:k)){while(count<yd&&x>=e.right[count])++count;
+}else for(int t=y;t<y+yd;t++){int u=at(t);if(early(u)>t-D)break;bool good=true;
+for(int v:reverse?cd[u]:pre[u])if(unsigned(index(v)-x)<unsigned(D)){good=false;break;}if(!good)break;count++;
+}if(!count)kB;int must=x,slack=n;for(int len=1;len<=yc;len++){int zH;
+if(x==(reverse?n-k:k)){if(y>e.until[len-1])continue;zH=min(count,e.left[len-1]-D);}else{int u=at(x+len-1);slack=min(slack,late(u)-(x+len-1));
+for(int v:reverse?pre[u]:cd[u])if(index(v)<y)must=max(must,index(v)+1);if(must>x+len)continue;zH=min(count,len+slack-D);
+}if(zH<1)continue;unsigned bits=(1u<<zH)-1;if(z)bits&=1u|(7u<<max(0,len-2));while(bits){
+int r=1+countr_zero(bits);bits&=bits-1;if(reverse)zE(n-y-r,n-y,n-x-len,n-x);else zE(x,x+len,y,y+r);}}
+};auto cb=[&](int i){if(abs(i-k)<2||cE[i])kB;cE[i]=true;int x=min(i,k),y=max(i,k);extend(x,y,false);extend(x,y,true);
+};if(k){int m=z?7:14;for(int v:bP[p.seq[k-1]]){cb(p.pos[v]);if(!--m)break;}}
+if(k<n){int m=z?7:14;for(int v:inE[p.seq[k]]){cb(1+p.pos[v]);if(!--m)break;}}for(int t=2;t<=(z?3:7);t++){if(k>=t)cb(k-t);if(k+t<=n)cb(k+t);}
+}if(be)xD(integral_constant<int,0>{});else if(bh)xD(integral_constant<int,1>{});else xD(integral_constant<int,2>{});
+}if(!num)break;zA=num;for(int j=0;j<num;j++){auto& p=top[j];auto& item=queue[j];item.zW=p.next;item.zM=p.tax;
+auto& row=item.r;row.xP(z?bx[p.who].r:cv,p.m,p.v);kA cA=p.v.df()-p.tax-rent*(p.v.aw-cv.value.aw);
+if(cA>max(bC,prev-.16/n)){bC=cA;az=row.seq;yh=p.tax;}}if(au.df()>as+1e-12)break;swap(bx,queue);}
+}else{r=cv;r.cap=aB+aB/800;r.zM=3;for(int t=0;t<aS&&sec()<cO;t++){ae aq{};Sol da;
+kA bo=-1e9,aM=-(t?.62:.48)/n;int next=-1;kA ci=-1e9,bO=-1e9,cV=-1e9;
+Sol ins;int send=0;ae xu{};kA av=.019/n;auto bK=[&](ae m){auto[a,b,c,d]=m;
+int l=r.at(a-1),x=r.at(a),y=r.at(b-1),u=r.at(c),z=r.at(d-1),q=r.at(d);if(xO[l][u].ya==cL||xO[y][q].ya==cL)kB;
+kA aU=xO[l][u].c+xO[y][q].c-xO[l][x].c-xO[z][q].c;if(b==c)aU+=xO[z][x].c-xO[y][u].c;
+else aU+=xO[z][r.seq[b]].c+xO[r.seq[c-1]][x].c-xO[y][r.seq[b]].c-xO[r.seq[c-1]][u].c;
+ad X=r.cg[b]-r.cg[a],Y=r.cg[c]-r.cg[b],Z=r.cg[d]-r.cg[c];I64 dc=bf(X,Y+Z)+bf(Y,Z);I64 aw=r.value.aw+dc;if(aw>r.cap)kB;
+kA bj=aU-br*(dc+3*(max(0LL,aw-aB)-max(0LL,r.value.aw-aB)));if(bj<=aM)kB;kA yL=-1e8;int xr=-1;
+auto check=[&](int i,int j,int k){kA val=bD(i,j);if(val>yL){yL=val;xr=k;}};
+check(l,u,a);check(y,q,d);if(b==c){if(xO[z][x].ya==cL)kB;check(z,x,a+d-c);
+}else{if(xO[z][r.seq[b]].ya==cL||xO[r.seq[c-1]][x].ya==cL)kB;check(z,r.seq[b],a+d-c);check(r.seq[c-1],x,a+d-b);
+}kA zQ=bj+min(floorGap,yL)*credit+zc*cu();Sol v;if(zQ+av<bo||zQ<=cV||r.test(m,-1e50,v)<=-1e50)kB;if(zQ>ci){
+cV=bO;bO=ci;ci=zQ;xu=m;ins=v;send=xr;}else if(zQ>bO){cV=bO;bO=zQ;}else cV=zQ;
+};const int H=aH?2:rnd(3)?4:9;auto scan=[&](int i){if(i==cut||cE[i]==yJ)kB;
+cE[i]=yJ;ci=bO=cV=-1e9;int a=min(cut,i),b=max(cut,i);const int bm=r.at(a-1),cS=r.at(b);
+int x=r.seq[a],y=r.seq[b-1];if(b<n&&a>=Lo[cS]){int hi=min({n-b,H,Hi[x]-a});
+for(int k=1;k<=hi;k++){if(Lo[r.seq[b+k-1]]>a+k-1)break;bK({a,b,b,b+k});}}if(a&&b-1<=Hi[bm]){int hi=min({a,H,a-Lo[x]});for(int k=1;k<=hi;k++){
+if(Hi[r.seq[a-k]]<b-k)break;bK({a-k,a,a,b});}}if(b-a>1){int hi=min(b-a-1,H);for(int k=1;k<=hi;k++){if(b-k>Hi[x]||Lo[r.seq[a+k]]>a)continue;
+bK({a,a+k,a+k,b});}hi=min(hi,b-a-1-hi);for(int k=1;k<=hi;k++){if(a+k-1<Lo[y]||Hi[r.seq[b-k-1]]<b-1)continue;bK({a,b-k,b-k,b});}
+}if(b<n&&Lo[cS]<=a&&Hi[x]>=b){bK({a,a+1,b,b+1});if(b-a>2&&b+1<n){bK({a,a+2,b,b+2});
+if(!aH){bK({a,a+1,b,b+2});bK({a,a+2,b,b+1});}if(xH&&b+3<=n&&b-a>3){for(int i=3;i<=min(5,n-b);i++){bK({a,a+1,b,b+i});bK({a,a+2,b,b+i});
+if(b-a>i){bK({a,a+i,b,b+1});bK({a,a+i,b,b+i});}}}}}if(ci>-1e8){kA bF=ci+min(av,.23*(ci-bO+(aH?0:ci-cV)));if(bF>bo){
+bo=bF;aq=xu;da=ins;next=send;aM=max(aM,bo-av-floorGap*credit-zc);}}};++yJ;int rad=yf?17:aH?7:rnd(4)?21:65;
+for(int i=max(0,cut-rad);i<=min(n,cut+rad);i++)scan(i);if(cut){int cnt=aH?9:23;for(int v:bP[r.seq[cut-1]]){scan(r.pos[v]);if(!--cnt)break;}}
+if(cut<n){int cnt=aH?9:23;for(int v:inE[r.seq[cut]]){scan(r.pos[v]+1);if(!--cnt)break;}}if(!aq.end)break;
+for(int k:{aq.yF,aq.xW,aq.yv,aq.end})xO[r.at(k-1)][r.at(k)].ya=cL;auto[a,b,c,d]=aq;auto zM=[&](int k){kB zJ[r.at(k-1)][r.at(k)];};
+bS-=zM(a)+zM(b)+zM(d)+(b==c?0:zM(c));r.apply(aq,da);bS+=zM(a)+zM(a+d-c)+zM(d)+(b==c?0:zM(a+d-b));if(au.df()>as+1e-12){break;}
+if(t>=1&&r.value.aw<=aB&&r.value.df()-bS>bC&&r.value.df()-bS>prev-.175/n){bC=r.value.df()-bS;yh=bS;az=r.seq;
+}if(r.value.df()<as-1./n)break;cut=next;}}if(!bh&&db%87==0)aI(ans,beam?cv.seq:r.seq,rnd(2),cO);bool win=au.df()>as+1e-12;
+if(win){cK=0;ai=max(6,ai-2);}else if(++cK%84==0)ai=min(19,ai+3);wgt[op]=.98*wgt[op]+.02*(win?12:bC>prev?2:.28);if(win||cK>=340){
+if(cK>=340||touched.size()>30)reset();cK=0;zR=ans;cv=ag(ans);bR=cZ(ans);prev=au.df()-bR;}else if(bC+yh>as-.86/n&&bC>prev+xC*log(cu())){
+zR=move(az);prev=bC;bR=yh;cv=ag(zR);}if(cK&&cK%21==0){for(int z=0;z<1+ai/7;z++){int k=1;kA aq=-1e9;for(int x=0;x<25;x++){
+int j=1+rnd(n-1),u=zR[j-1],v=zR[j];kA s=(.04/n+bD(u,v))/(1+30*n*zJ[u][v]);if(s>aq){aq=s;k=j;}}bump(k);}bR=cZ(zR);prev=cv.value.df()-bR;}
+}reset();}void xG(kA xF){static float mat[Max][Max],gap[Max][Max],tax[Max][Max];float den=float(n)/max(1,Q+au.aj.bj);
+for(int i=0;i<=n;i++)for(int j=0;j<=n;j++){mat[i][j]=arc[i][j].bj*den-arc[i][j].ct*rho*n;gap[i][j]=n*(zI[0][i]+zI[1][j])-mat[i][j];}
+kA t=sec();if(t>=xF)kB;ag p(ans);int k=rnd(n+1),id=0;float yw=n*br;constexpr float T=.023,D=.98,yi=.074,yG=.017;
+constexpr int cycles=3,h=3,N=14;int last=0;kA recent=au.df();static int ya[Max][Max];vector<pair<int,int>>mem;
+for(int it=0;sec()<xF;++it){float f=(sec()-t)/(xF-t);float yI=T*(.4+.6*(1-f*cycles+int(f*cycles)));float xT=yi*yI/T;int yj=int(f*cycles);
+if(au.df()>recent+1e-10){last=it;recent=au.df();}if(yj!=id||(it-last>=4100)){last=it;if(yj==id){for(auto[u,v]:mem)tax[u][v]*=.07f;}else{
+id=yj;p=ag(ans);for(auto[u,v]:mem)tax[u][v]=0;mem.clear();}}if(it%12==0){for(int q=0;q<3;q++){int u=0,v=0;float worst=-1e20;
+for(int j=0;j<24;j++){int i=rnd(n+1),a=p.at(i-1),b=p.at(i);float s=gap[a][b]-tax[a][b]*2;if(s>worst)worst=s,u=a,v=b;}
+if(!tax[u][v])mem.emplace_back(u,v);tax[u][v]+=yG;}}auto yM=[&](int a,int b){kB mat[a][b]-tax[a][b];};
+auto yL=[&](int a,int b){kB gap[a][b]+tax[a][b];};k=rnd(n+1);for(int j=0;j<5;j++){int i=rnd(n+1);
+if(yL(p.at(i-1),p.at(i))>yL(p.at(k-1),p.at(k)))k=i;}ag q=p;float cur=0,top=-1e20;int keep=-1;int xA=6+rnd(22);
+static ae xs[64];static Sol yC[64];for(int z=0;z<xA;z++){int a[80],b[80],A=0,B=0;bitset<Max>used[2];int l=q.at(k-1),r=q.at(k);ya[l][r]=it+1;
+auto left=[&](int i){if(i!=k&&!used[0][i]){if(!bh&&((i>k&&Lo[q.at(i)]>k)||(i<k&&Hi[q.at(i)]<k-1)))kB;a[A++]=i;used[0].set(i);}};
+auto right=[&](int i){if(i!=k&&!used[1][i]){if(!bh&&((i<k&&Hi[q.at(i-1)]<k-1)||(i>k&&Lo[q.at(i-1)]>k)))kB;b[B++]=i;used[1].set(i);}};
+for(int j=max(0,k-h);j<=min(n,k+h);j++){left(j);right(j);}if(k){int c=0;for(int v:bP[l]){left(q.pos[v]);if(++c>=N)break;}}
+if(k<n){int c=0;for(int u:inE[r]){right(1+q.pos[u]);if(++c>=N)break;}}float old=yM(l,r),mx=-1e20,xz=0;int next=-1;
+struct Side{int i,u,m;float f;ad d;};auto read=[&](int i,bool a){int u=q.at(i-1),m=q.at(i);
+kB Side{i,u,m,(a?yM(l,m):yM(u,r))-yM(u,m),q.cg[i]-q.cg[k]};};auto test=[&](Side X,Side Y)__attribute__((always_inline)){int i=X.i,j=Y.i;
+int x,y,d;if(k<i&&i<j)x=k,y=i,d=j;else if(i<j&&j<k)x=i,y=j,d=k;else if(j<k&&k<i)x=j,y=k,d=i;else kB;int u=X.u,v=Y.m,m=X.m,o=Y.u;
+if(!bh&&(x+d-y>Hi[q.seq[x]]||Lo[q.seq[y]]>x))kB;if(ya[u][v]==it+1)kB;I64 dc=be?0:bf(X.d,Y.d);if(q.value.aw+dc>aB)kB;
+float xJ=X.f+Y.f+yM(u,v)-old-dc*yw;float yx=xJ+D*yL(u,v);if(yx+xT<=mx)kB;yx+=xT*cu();if(yx<=mx)kB;ae mv{x,y,y,d};if(!q.xX(mv))kB;
+Sol s{q.value.aw+dc,q.value.aj+arc[l][m]+arc[o][r]+arc[u][v]-arc[l][r]-arc[u][m]-arc[o][v]};if(s.beats(au))yx=1e10;
+mx=yx;xz=xJ;xs[z]=mv;yC[z]=s;next=k==x?d:k==d?x:x+d-y;};Side rightSide[64];for(int t=0;t<B;t++)rightSide[t]=read(b[t],false);
+for(int t=0;t<A;t++){int i=a[t];auto X=read(i,true);for(int j=0;j<B;j++)test(X,rightSide[j]);
+for(int j=i+1;j<=min(i+h,n);j++)if(!used[1][j])test(X,read(j,false));}
+for(int t=0;t<B;t++)for(int i=max(0,b[t]-h);i<b[t];i++)if(!used[0][i])test(read(i,true),rightSide[t]);if(next<0)break;
+k=next;cur+=xz;q.apply(xs[z],yC[z]);if(mx>1e9){keep=z;top=1e9;break;}if(cur>top)top=cur,keep=z;if(cur<-.96)break;}
+if(keep>=0&&top>yI*log(cu())){for(int z=0;z<=keep;z++)p.apply(xs[z],yC[z]);}if(p.value.df()<au.df()-2.5/n)p=ag(ans);}}
+void yy(){if(zF()){xB=true;kB;}const kA hard=bA-.015;kA aY=min(hard,max(sec()+.75,bA*.35));if(!bh)xE(min(hard*.2,sec()+.11));
+if(yz())kB;int yl=0;for(int u=0;u<n;u++)yl+=Hi[u]-Lo[u];if(yl<=n*75&&!bh)aY=hard-.02;if(yl>=n*95&&(bh||be))aY=min(aY,sec()+.61);
+if(au.aw>aB)rescue(hard);if(au.aw>aB||sec()>=aY)kB;ym();if(bh){bs(yb(max(1.,Q+91000.*(n-1)),0.,0.,aY*.28));if(be){
+for(int t=0;t<3&&!xB&&sec()<aY*.30;++t){int denom=max(1,Q+au.aj.bj);bs(yb(denom,0.,0.,min(aY*.30,sec()+.29)));if(Q+au.aj.bj==denom)break;}}
+}if(xB)kB;ag xK(ans);xK.aT(min(aY,sec()+.14),16);if(be&&bh)yu(min(aY,sec()+.65));int cH=0;for(int u=0;u<n;++u)cH+=Hi[u]-Lo[u];
+bool bC=!bh&&cH<75*n;Seq otherParent=al;if(!bh&&aE.aw<aB-aB/200){
+for(int cN=0;cN<4&&sec()<aY*.13;++cN){Seq bW=xq(cN<2?al:ans,.02+cN*.019,cN%2);if(aZ(bW).aw>aB)continue;
+ag cD(bW);bs(bW);cD.aT(min(aY,sec()+.023),5);aI(ans,cD.seq,cN%2,min(aY,sec()+.012));}
+}kA recent=au.df();int cK=0;for(int ca=0;sec()<aY&&(!(pr&&(bh||be))||!ca);++ca){if(au.df()>recent+1e-8){recent=au.df();cK=0;}else++cK;
+if(cK>=5&&sec()>.94&&(n<=68||cH<=9*n))break;bool cX=!be&&aE.aw>=aB-aB/200;if(bC&&!cX&&sec()<aY){int w=13+ca%3*5;int zB=1700;
+Seq cD=xI(ans,w,zB,ca%2,1.,1.04,
+min(aY,sec()+.73),false);if(aZ(cD).aw<=aB){ag tune(cD);tune.aT(min(aY,sec()+.03),5);}
+}if(!bh&&sec()<aY&&(!bC||!ca||cX)){int w=cX?5:(ca%3==0?4:ca%3==1?7:9);xo(ans,w,min(aY,sec()+(cX?.25:.12)));
+}if(cX&&!bh&&sec()<aY){int ck=ca%3==0?14:ca%3==1?21:10;int dj=min(520,106000/n);xI(ca%3==0?al:ans,ck,dj,ca%2,
+max(1.,xZ*(ca%2?.90:1.04)),ca%3==0?.0:.35,
+min(aY,sec()+.49),true);}if(ca&&!bh){kA aX=min(aY,sec()+.035);for(int k=0;k<3&&sec()<aX;++k)yt(ans,aX,cX?10:2);
+}if(be&&bh&&ca)yu(min(aY,sec()+.15));Seq old=ans;Seq bW=ans;if(ca%4==2&&(cX||bh||ca>4)){Seq bO=(!cX&&!bh)?
+xq(al,.1,rnd(2)):cz(al,rnd(2),.6+cu()*2.);Sol v=aZ(bO);if(v.aw<=aB){bs(bO);bW=move(bO);}else if(cX)bW=al;
+}if(ca&&bh&&ca%3==1){Seq bO=yb(max(1,Q+au.aj.bj),be?0.:5.,.02*cu(),min(aY,sec()+.12));if(aZ(bO).aw<=aB){bs(bO);bW=move(bO);}
+}ag work(move(bW));kA slice=clamp(.05+n*.0018,.15,1.0);if(!be&&!cX)slice*=.62;if(cX)slice*=.83;if(cX&&!bh)slice*=.45;
+if(bC&&!cX)slice*=.12;kA reserve=bh?0.:.10;xl(work,min(aY-reserve,sec()+slice),ca);if(!bh&&sec()<aY){kA aX=min(aY,sec()+.050);
+aI(ans,work.seq,ca&1,aX);aI(ans,otherParent,!(ca&1),aX);aI(ans,old,ca&1,aX);otherParent=work.seq;
+}if(sec()>=aY-reserve-.001&&reserve>0){xo(ans,4,aY);break;}ag polish(ans);polish.aT(min(aY,sec()+.06),8);}}
+}int main(){using namespace routing;if(!yp())kB 0;yy();
+if(!xB&&!yz()&&au.aw<=aB){if(pr&&yo<=1&&(be||bh||count_if(pre,pre+n,[](auto&v){kB v.empty();})*3>=n)){chase(.92,.089);xG(4.24);chase(4.28,.089);}else chase(bA-.016,.089);}
+if(ans.empty())ans=cY;for(int i=0;i<n;i++)printf("%d%c",ans[i]+1,i+1==n?'\n':' ');}
