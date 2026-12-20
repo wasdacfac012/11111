@@ -1,0 +1,161 @@
+==== D1-01 1000000
+n 453 base 1222522 bottleneck 1369139 target 2369139 witness 8332498845 edges 493341 dense 0 sec 0.472189
+round 0 infeasible 0 cost 0 repeat 684 cover 0 precedence 0 cardinality 11 edges 492646 lb 1369139 sec 0.672045
+round 1 infeasible 0 cost 139 repeat 3 cover 0 precedence 0 cardinality 0 edges 492504 lb 1369139 sec 0.847076
+round 2 infeasible 0 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 492504 lb 1369139 sec 1.00294
+singleton 0 task 115 support 141 edges_before 492504 edges_after 490830 lb 1369139 sec 1.01089
+singleton 1 task 124 support 141 edges_before 490830 edges_after 490828 lb 1369139 sec 1.01738
+singleton 2 task 253 support 141 edges_before 490828 edges_after 490736 lb 1369139 sec 1.02361
+singleton 3 task 354 support 141 edges_before 490736 edges_after 490367 lb 1369139 sec 1.02965
+singleton 4 task 445 support 141 edges_before 490367 edges_after 490367 lb 1369139 sec 1.03552
+singleton 5 task 13 support 142 edges_before 490367 edges_after 490346 lb 1369139 sec 1.04208
+singleton 6 task 265 support 173 edges_before 490346 edges_after 490345 lb 1369139 sec 1.04834
+singleton 7 task 160 support 177 edges_before 490345 edges_after 487826 lb 1369139 sec 1.05425
+final 1369139 sec 1.05427
+status=0
+==== D1-03 1000000
+n 486 base 16761862 bottleneck 18131233 target 19131233 witness 6812429810 edges 547237 dense 0 sec 0.379389
+round 0 infeasible 0 cost 0 repeat 1378 cover 0 precedence 32486 cardinality 144 edges 513229 lb 18131233 sec 0.638953
+round 1 infeasible 1 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 513229 lb 19131234 sec 0.640173
+final 19131234 sec 0.64019
+status=0
+==== D1-05 1000000
+n 320 base 83834 bottleneck 309266 target 1309266 witness 4081407220 edges 57476 dense 0 sec 0.0545493
+round 0 infeasible 0 cost 0 repeat 618 cover 0 precedence 287 cardinality 0 edges 56571 lb 309266 sec 0.108832
+round 1 infeasible 0 cost 483 repeat 133 cover 0 precedence 29 cardinality 27 edges 55899 lb 309266 sec 0.1623
+round 2 infeasible 0 cost 1337 repeat 116 cover 0 precedence 6 cardinality 0 edges 54440 lb 309266 sec 0.216155
+round 3 infeasible 0 cost 267 repeat 30 cover 0 precedence 5 cardinality 0 edges 54138 lb 309266 sec 0.26991
+singleton 0 task 162 support 21 edges_before 54138 edges_after 51742 lb 309266 sec 0.271501
+singleton 1 task 196 support 21 edges_before 51742 edges_after 51742 lb 309266 sec 0.272404
+singleton 2 task 197 support 24 edges_before 51742 edges_after 51742 lb 309266 sec 0.273193
+singleton 3 task 296 support 26 edges_before 51742 edges_after 51742 lb 309266 sec 0.274088
+singleton 4 task 76 support 27 edges_before 51742 edges_after 51728 lb 309266 sec 0.274942
+singleton 5 task 223 support 27 edges_before 51728 edges_after 51720 lb 309266 sec 0.275857
+singleton 6 task 133 support 31 edges_before 51720 edges_after 51720 lb 309266 sec 0.276496
+singleton 7 task 220 support 32 edges_before 51720 edges_after 51720 lb 309266 sec 0.277294
+final 309266 sec 0.277305
+status=0
+==== D1-12 1000000
+n 298 base 86962 bottleneck 432460 target 1432460 witness 4234291823 edges 46359 dense 0 sec 0.0456298
+round 0 infeasible 0 cost 0 repeat 495 cover 0 precedence 373 cardinality 15 edges 45476 lb 432460 sec 0.0874869
+round 1 infeasible 0 cost 924 repeat 38 cover 0 precedence 19 cardinality 0 edges 44495 lb 432460 sec 0.132111
+round 2 infeasible 0 cost 59 repeat 3 cover 0 precedence 9 cardinality 0 edges 44424 lb 432460 sec 0.173532
+round 3 infeasible 0 cost 9 repeat 0 cover 0 precedence 0 cardinality 0 edges 44415 lb 432460 sec 0.218555
+singleton 0 task 295 support 25 edges_before 44415 edges_after 44411 lb 432460 sec 0.220214
+singleton 1 task 291 support 26 edges_before 44411 edges_after 44400 lb 432460 sec 0.221189
+singleton 2 task 120 support 27 edges_before 44400 edges_after 44400 lb 432460 sec 0.222123
+singleton 3 task 84 support 30 edges_before 44400 edges_after 44216 lb 432460 sec 0.222864
+singleton 4 task 284 support 30 edges_before 44216 edges_after 43897 lb 432460 sec 0.223667
+singleton 5 task 33 support 31 edges_before 43897 edges_after 43332 lb 432460 sec 0.224407
+singleton 6 task 289 support 25 edges_before 43332 edges_after 43332 lb 432460 sec 0.225182
+singleton 7 task 59 support 31 edges_before 43332 edges_after 43312 lb 432460 sec 0.225894
+final 432460 sec 0.225908
+status=0
+==== DS-04 1000000
+n 450 base 17906586 bottleneck 18704087 target 19704087 witness 8092593377 edges 158796 dense 0 sec 0.17931
+round 0 infeasible 0 cost 0 repeat 644 cover 0 precedence 8589 cardinality 1428 edges 148135 lb 18704087 sec 0.327873
+round 1 infeasible 1 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 148135 lb 19704088 sec 0.32853
+final 19704088 sec 0.328546
+status=0
+==== DS-06 1000000
+n 480 base 77815731 bottleneck 79924103 target 80924103 witness 7066058369 edges 327938 dense 0 sec 0.298255
+round 0 infeasible 0 cost 0 repeat 1837 cover 0 precedence 35445 cardinality 113 edges 290543 lb 79924103 sec 0.489049
+round 1 infeasible 1 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 290543 lb 80924104 sec 0.489831
+final 80924104 sec 0.489846
+status=0
+==== DS-08 1000000
+n 300 base 11818095 bottleneck 12510204 target 13510204 witness 2502616512 edges 104197 dense 0 sec 0.0659823
+round 0 infeasible 0 cost 0 repeat 203 cover 0 precedence 2842 cardinality 2 edges 101150 lb 12510204 sec 0.121111
+round 1 infeasible 0 cost 13724 repeat 111 cover 0 precedence 355 cardinality 2 edges 86958 lb 12510204 sec 0.169836
+round 2 infeasible 0 cost 944 repeat 6 cover 0 precedence 27 cardinality 0 edges 85981 lb 12510204 sec 0.312116
+round 3 infeasible 0 cost 7092 repeat 54 cover 5 precedence 116 cardinality 0 edges 78714 lb 12510204 sec 0.356
+singleton 0 task 42 support 10 edges_before 78714 edges_after 27613 lb 12704840 sec 0.35812
+singleton 1 task 105 support 1 edges_before 27613 edges_after 20387 lb 12783296 sec 0.358611
+singleton 2 task 268 support 2 edges_before 20387 edges_after 14466 lb 12901690 sec 0.359086
+singleton 3 task 284 support 1 edges_before 14466 edges_after 774 lb 13456063 sec 0.35939
+singleton 4 task 0 support 0 edges_before 774 edges_after 774 lb 13510205 sec 0.359498
+final 13510205 sec 0.359509
+status=0
+==== DS-11 1000000
+n 12 base 0 bottleneck 0 target 0 witness 0 edges 13 dense 0 sec 5.4312e-05
+round 0 infeasible 0 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 13 lb 0 sec 0.000115874
+final 0 sec 0.000120141
+status=0
+==== D1-01 10000000
+n 453 base 1222522 bottleneck 1369139 target 11369139 witness 8332498845 edges 4015394 dense 1 sec 0.376719
+status=0
+==== D1-03 10000000
+n 486 base 16761862 bottleneck 18131233 target 28131233 witness 6812429810 edges 4001297 dense 1 sec 0.424944
+status=0
+==== D1-05 10000000
+n 320 base 83834 bottleneck 309266 target 10309266 witness 4081407220 edges 429559 dense 0 sec 0.060597
+round 0 infeasible 0 cost 0 repeat 43 cover 0 precedence 237 cardinality 0 edges 429279 lb 309266 sec 0.14184
+round 1 infeasible 0 cost 225 repeat 1 cover 0 precedence 13 cardinality 0 edges 429040 lb 309266 sec 0.224195
+round 2 infeasible 0 cost 6 repeat 0 cover 0 precedence 0 cardinality 0 edges 429034 lb 309266 sec 0.305635
+round 3 infeasible 0 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 429034 lb 309266 sec 0.386506
+singleton 0 task 197 support 25 edges_before 429034 edges_after 429034 lb 309266 sec 0.393412
+singleton 1 task 296 support 28 edges_before 429034 edges_after 429009 lb 309266 sec 0.398503
+singleton 2 task 162 support 31 edges_before 429009 edges_after 426320 lb 309266 sec 0.403425
+singleton 3 task 133 support 33 edges_before 426320 edges_after 426320 lb 309266 sec 0.408684
+singleton 4 task 76 support 38 edges_before 426320 edges_after 426272 lb 309266 sec 0.414121
+singleton 5 task 229 support 38 edges_before 426272 edges_after 426271 lb 309266 sec 0.4192
+singleton 6 task 94 support 39 edges_before 426271 edges_after 426269 lb 309266 sec 0.42448
+singleton 7 task 49 support 43 edges_before 426269 edges_after 426266 lb 309266 sec 0.429538
+final 309266 sec 0.42957
+status=0
+==== D1-12 10000000
+n 298 base 86962 bottleneck 432460 target 10432460 witness 4234291823 edges 316006 dense 0 sec 0.0594268
+round 0 infeasible 0 cost 0 repeat 21 cover 0 precedence 241 cardinality 0 edges 315744 lb 432460 sec 0.129486
+round 1 infeasible 0 cost 253 repeat 2 cover 0 precedence 5 cardinality 0 edges 315484 lb 432460 sec 0.194047
+round 2 infeasible 0 cost 4 repeat 0 cover 0 precedence 0 cardinality 0 edges 315480 lb 432460 sec 0.257014
+round 3 infeasible 0 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 315480 lb 432460 sec 0.317848
+singleton 0 task 120 support 30 edges_before 315480 edges_after 315476 lb 432460 sec 0.323145
+singleton 1 task 295 support 31 edges_before 315476 edges_after 315476 lb 432460 sec 0.327204
+singleton 2 task 129 support 35 edges_before 315476 edges_after 314533 lb 432460 sec 0.330914
+singleton 3 task 199 support 35 edges_before 314533 edges_after 314527 lb 432460 sec 0.335126
+singleton 4 task 6 support 36 edges_before 314527 edges_after 314525 lb 432460 sec 0.339674
+singleton 5 task 155 support 39 edges_before 314525 edges_after 314512 lb 432460 sec 0.344063
+singleton 6 task 229 support 40 edges_before 314512 edges_after 314491 lb 432460 sec 0.348581
+singleton 7 task 284 support 40 edges_before 314491 edges_after 313773 lb 432460 sec 0.353227
+final 432460 sec 0.353263
+status=0
+==== DS-04 10000000
+n 450 base 17906586 bottleneck 18704087 target 28704087 witness 8092593377 edges 1077334 dense 0 sec 0.207804
+round 0 infeasible 0 cost 0 repeat 0 cover 0 precedence 749 cardinality 71 edges 1076514 lb 18704087 sec 0.50136
+round 1 infeasible 0 cost 76155 repeat 2 cover 0 precedence 347 cardinality 17 edges 999993 lb 18704087 sec 0.716118
+round 2 infeasible 0 cost 428 repeat 0 cover 0 precedence 97 cardinality 0 edges 999468 lb 18704087 sec 0.922541
+round 3 infeasible 0 cost 57620 repeat 3 cover 0 precedence 62 cardinality 21 edges 941762 lb 18926799 sec 1.1108
+singleton 0 task 88 support 60 edges_before 941762 edges_after 934974 lb 18978170 sec 1.12401
+singleton 1 task 73 support 63 edges_before 934974 edges_after 915170 lb 19128767 sec 1.1363
+singleton 2 task 312 support 63 edges_before 915170 edges_after 915112 lb 19128767 sec 1.14821
+singleton 3 task 64 support 67 edges_before 915112 edges_after 915077 lb 19128767 sec 1.16001
+singleton 4 task 344 support 71 edges_before 915077 edges_after 915069 lb 19128767 sec 1.17317
+singleton 5 task 325 support 72 edges_before 915069 edges_after 914921 lb 19128767 sec 1.18555
+singleton 6 task 260 support 75 edges_before 914921 edges_after 914903 lb 19128767 sec 1.19706
+singleton 7 task 337 support 75 edges_before 914903 edges_after 914901 lb 19128767 sec 1.21041
+final 19128767 sec 1.21044
+status=0
+==== DS-06 10000000
+n 480 base 77815731 bottleneck 79924103 target 89924103 witness 7066058369 edges 4007559 dense 1 sec 0.415299
+status=0
+==== DS-08 10000000
+n 300 base 11818095 bottleneck 12510204 target 22510204 witness 2502616512 edges 1614427 dense 0 sec 0.0873208
+round 0 infeasible 0 cost 0 repeat 0 cover 0 precedence 562 cardinality 0 edges 1613865 lb 12510204 sec 0.234243
+round 1 infeasible 0 cost 538 repeat 0 cover 0 precedence 86 cardinality 0 edges 1613241 lb 12510204 sec 0.369799
+round 2 infeasible 0 cost 88 repeat 0 cover 0 precedence 0 cardinality 0 edges 1613153 lb 12510204 sec 0.508627
+round 3 infeasible 0 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 1613153 lb 12510204 sec 0.670519
+singleton 0 task 96 support 39 edges_before 1613153 edges_after 1517282 lb 12510204 sec 0.689712
+singleton 1 task 138 support 42 edges_before 1517282 edges_after 1517265 lb 12510204 sec 0.707369
+singleton 2 task 297 support 43 edges_before 1517265 edges_after 1517215 lb 12510204 sec 0.725085
+singleton 3 task 60 support 51 edges_before 1517215 edges_after 1517120 lb 12510204 sec 0.808146
+singleton 4 task 61 support 51 edges_before 1517120 edges_after 1517120 lb 12510204 sec 0.835481
+singleton 5 task 257 support 53 edges_before 1517120 edges_after 1517118 lb 12510204 sec 0.85766
+singleton 6 task 113 support 54 edges_before 1517118 edges_after 1517111 lb 12510204 sec 0.875254
+singleton 7 task 224 support 56 edges_before 1517111 edges_after 1517092 lb 12510204 sec 0.891881
+final 12510204 sec 0.891946
+status=0
+==== DS-11 10000000
+n 12 base 0 bottleneck 0 target 0 witness 0 edges 13 dense 0 sec 5.8658e-05
+round 0 infeasible 0 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 13 lb 0 sec 0.000147131
+final 0 sec 0.000155894
+status=0

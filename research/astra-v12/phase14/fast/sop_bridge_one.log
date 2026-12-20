@@ -1,0 +1,14 @@
+case D1-01
+round 0 original 45.14418844198 best 45.155861162732 swaps 15390826 positive 1 complete 1 domain singleton-center sec 0.157652804
+case D1-03
+round 0 original 34.077295666072 best 34.077295666072 swaps 8444 positive 0 complete 1 domain singleton-center sec 0.002895572
+case D1-05
+round 0 original 27.73300087602 best 27.73300087602 swaps 80238 positive 0 complete 1 domain singleton-center sec 0.001156059
+case D1-12
+round 0 original 28.163248348489 best 28.163248348489 swaps 58800 positive 0 complete 1 domain singleton-center sec 0.001236901
+case DS-04
+round 0 original 41.990968975667 best 41.990968975667 swaps 9896 positive 0 complete 1 domain singleton-center sec 0.002159951
+case DS-06
+round 0 original 29.957069287081 best 29.957069287081 swaps 4714 positive 0 complete 1 domain singleton-center sec 0.002184198
+case DS-08
+round 0 original 29.880055035871 best 29.880055035871 swaps 4213 positive 0 complete 1 domain singleton-center sec 0.00100268

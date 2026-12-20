@@ -1,0 +1,14 @@
+case D1-01
+round 0 original 45.14418844198 best 45.155861162732 swaps 135923040 positive 2 complete 0 sec 1.341847677
+case D1-03
+round 0 original 34.077295666072 best 34.077295666072 swaps 20570 positive 0 complete 1 sec 0.050589524
+case D1-05
+round 0 original 27.73300087602 best 27.73300087602 swaps 567668 positive 0 complete 1 sec 0.015089889
+case D1-12
+round 0 original 28.163248348489 best 28.163248348489 swaps 361867 positive 0 complete 1 sec 0.01077721
+case DS-04
+round 0 original 41.990968975667 best 41.990968975667 swaps 27618 positive 0 complete 1 sec 0.047516742
+case DS-06
+round 0 original 29.957069287081 best 29.957069287081 swaps 10725 positive 0 complete 1 sec 0.045429005
+case DS-08
+round 0 original 29.880055035871 best 29.880055035871 swaps 19450 positive 0 complete 1 sec 0.011954033

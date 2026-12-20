@@ -1,0 +1,15 @@
+V14 C14-01 75 OK 2 wall 0.013 old 31.5718290016 best 31.5718292268 tighter NO reduction 0
+V14 C14-02 500 OK 2 wall 0.342 old 17.6766650547 best 17.7066878131 tighter NO reduction 0
+V14 C14-03 330 OK 2 wall 0.065 old 21.6796616618 best 23.1248289243 tighter NO reduction 0
+V14 C14-04 500 OK 2 wall 0.122 old 17.2118274167 best 17.5748626697 tighter NO reduction 0
+V14 C14-05 180 OK 3 wall 0.051 old 27.8255895783 best 29.2361171889 tighter NO reduction 0
+V14 C14-06 500 OK 3 wall 0.793 old 29.4329098349 best 32.3176011666 tighter NO reduction 0
+V14 C14-07 500 OK 3 wall 0.491 old 21.1731494296 best 22.6609383251 tighter NO reduction 0
+Traceback (most recent call last):
+  File "/workspace/scratch/ccb9fc102510/phase14/fast/pair_bench.py", line 86, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase14/fast/pair_bench.py", line 54, in main
+    assert abs(max(D(0),old-bestmean)-oldgap)<D('1e-55'),(c,old,bestmean,oldgap)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('C14-08', Decimal('14.90264821882178661265954562097207611442868326349093803896487283079746751641163979429778406674319005'), Decimal('14.90251215502622105334996319917861231572141980617518815907105'), Decimal('0.000192434971251705047985425787707579617688539836283538432772830797467516411640'))

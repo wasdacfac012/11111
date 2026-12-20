@@ -1,0 +1,56 @@
+Distinct inputs 87 recorded executions 537
+chain_v12 affine 1 OK count 12
+chain_v12 affine 2 OK count 12
+chain_v12 envelope 1 OK count 12
+chain_v12 envelope 2 OK count 12
+chain_v12 pareto 1 OK count 12
+chain_v12 pareto 2 OK count 12
+chain_v13 full 1 OK count 18
+chain_v13 full 2 OK count 18
+chain_v13 resource 1 OK count 6
+chain_v13 resource 2 OK count 6
+chain_v13 seed 1 OK count 6
+chain_v13 seed 2 OK count 6
+chain_v13 single 1 OK count 6
+chain_v13 single 2 OK count 6
+chain_v13 v12 1 OK count 18
+chain_v13 v12 2 OK count 18
+dev_mixed_160 baseline 1 OK count 35
+dev_mixed_200 baseline 1 OK count 35
+dev_mixed_412 baseline 1 OK count 35
+dev_v47_vs_mixed baseline 1 OK count 35
+dev_v47_vs_mixed baseline 2 OK count 35
+dev_v47_vs_mixed candidate 1 OK count 35
+dev_v47_vs_mixed candidate 2 OK count 35
+historical baseline 1 OK count 28
+historical baseline 2 OK count 28
+historical candidate 1 OK count 28
+historical candidate 2 OK count 28
+chain_v12 affine 1 sum 309.3237157643598604489247655
+chain_v12 affine 2 sum 309.3237157643598604489247655
+chain_v12 envelope 1 sum 309.3237157643598604489247655
+chain_v12 envelope 2 sum 309.3237157643598604489247655
+chain_v12 pareto 1 sum 309.3194317587299293121086730
+chain_v12 pareto 2 sum 309.3194317587299293121086730
+chain_v13 full 1 sum 416.5222236259657089413946202
+chain_v13 full 2 sum 416.5222236259657089413946202
+chain_v13 resource 1 sum 138.7288318270904361371689414
+chain_v13 resource 2 sum 138.7288318270904361371689414
+chain_v13 seed 1 sum 141.3072153786288411609694663
+chain_v13 seed 2 sum 141.3072153786288411609694663
+chain_v13 single 1 sum 138.7288318270904361371689414
+chain_v13 single 2 sum 138.7288318270904361371689414
+chain_v13 v12 1 sum 399.9184296472798696785984373
+chain_v13 v12 2 sum 399.9184296472798696785984373
+dev_mixed_160 baseline 1 sum 1213.707119761821243513979686
+dev_mixed_200 baseline 1 sum 1214.931393913716886137799895
+dev_mixed_412 baseline 1 sum 1217.041695136446062396130292
+dev_v47_vs_mixed baseline 1 sum 1216.799623026095198144254069
+dev_v47_vs_mixed baseline 2 sum 1216.660939071117874050164214
+dev_v47_vs_mixed candidate 1 sum 1216.861418950577489979493582
+dev_v47_vs_mixed candidate 2 sum 1216.643768115026613836447197
+historical baseline 1 sum 932.9196617499140862156265173
+historical baseline 2 sum 933.1027026036919324192026152
+historical candidate 1 sum 876.9515414701557857680222939
+historical candidate 2 sum 877.4757005170543892771486772
+All stored input/output hashes, statuses and OK-witness 100-digit scores checked; no timing reruns.

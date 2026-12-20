@@ -1,0 +1,2 @@
+fixture_zero_bottleneck_deleted 10 witness_cost 5
+cases 900 distinct_legal 9903 survivor_checks 40100 infeasible 238 beyond_bottleneck 146 deleted 57427 cost 0 repeat 14291 cover 14061 precedence 24356 cardinality 4719 singleton_cert 872 singleton_deleted 29780 errors 0

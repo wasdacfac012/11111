@@ -1,0 +1,37 @@
+SMALL 112 failed 0 paths 232129 seconds 0.4839503610110114
+D1-01 open {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.09064265599954524}
+D1-02 flat {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.06819548200110148}
+D1-03 chain {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.10339788700002828}
+D1-04 band {'forced_cuts': 0, 'central_min_cut_upper': 12926460, 'routes': 3, 'nontrivial': 274, 'budget_legal': 274, 'win_all': 0, 'wall': 0.08646645999942848}
+D1-05 tight {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 2, 'nontrivial': 90, 'budget_legal': 45, 'win_all': 0, 'wall': 0.041158531999826664}
+D1-07 flat {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.09269238299930294}
+D1-11 open {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.015945897001074627}
+D1-12 tight {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 100, 'budget_legal': 51, 'win_all': 0, 'wall': 0.03083705400058534}
+D1-13 chain {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.08754372600014904}
+D1-15 flat {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.09108251700126857}
+D1-20 tiny {'forced_cuts': 0, 'central_min_cut_upper': 22, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.0033613640007388312}
+D1-24 open {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.005571681000219542}
+D2-01 broad {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.0394560469994758}
+D2-03 focus {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.06999258999894664}
+D2-04 partial {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.05008112099858408}
+D2-05 local {'forced_cuts': 1, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 246, 'budget_legal': 246, 'win_all': 0, 'wall': 0.06956509799965716}
+D2-08 local {'forced_cuts': 0, 'central_min_cut_upper': 1563082, 'routes': 2, 'nontrivial': 246, 'budget_legal': 246, 'win_all': 122, 'wall': 0.02734645600139629}
+D2-10 broad {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.07550810599968827}
+D2-12 local {'forced_cuts': 1, 'central_min_cut_upper': 2510, 'routes': 3, 'nontrivial': 510, 'budget_legal': 510, 'win_all': 0, 'wall': 0.05853466599910462}
+D2-13 broad {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.08010423300038383}
+D2-20 focus {'forced_cuts': 2, 'central_min_cut_upper': 28, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.005772402000729926}
+D2-23 broad {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.07066938400021172}
+D2-25 local {'forced_cuts': 1, 'central_min_cut_upper': 3412004, 'routes': 3, 'nontrivial': 618, 'budget_legal': 618, 'win_all': 138, 'wall': 0.11236334999921382}
+DS-01 full500 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.11899799599996186}
+DS-02 flat500 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.122870276998583}
+DS-03 medium500 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.12505591100125457}
+DS-04 dense450 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 1044, 'budget_legal': 1044, 'win_all': 0, 'wall': 0.15405840200037346}
+DS-05 tight500 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 404, 'budget_legal': 404, 'win_all': 0, 'wall': 0.1353335989988409}
+DS-06 chain480 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 4, 'budget_legal': 4, 'win_all': 0, 'wall': 0.1186301639991143}
+DS-07 narrow500 {'forced_cuts': 0, 'central_min_cut_upper': 6, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.05075878800016653}
+DS-08 correlated300 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 3, 'nontrivial': 20, 'budget_legal': 20, 'win_all': 10, 'wall': 0.04762074900099833}
+DS-09 tiny2 {'forced_cuts': 0, 'central_min_cut_upper': 2, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.0038992810004856437}
+DS-10 tiny9 {'forced_cuts': 0, 'central_min_cut_upper': 2, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.0034587600002851104}
+DS-11 zero_gain12 {'forced_cuts': 0, 'central_min_cut_upper': 2, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.002213711999502266}
+DS-12 free70 {'forced_cuts': 0, 'central_min_cut_upper': 1000000000, 'routes': 1, 'nontrivial': 0, 'budget_legal': 0, 'win_all': 0, 'wall': 0.005645711000397569}
+DEV 35 failed 0 seconds 2.2648324420006247

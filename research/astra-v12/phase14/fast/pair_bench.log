@@ -1,0 +1,213 @@
+V14 C14-01 75 OK 2 wall 0.012 old 31.5718290016 best 31.5718292268 tighter NO reduction 0
+V14 C14-02 500 OK 2 wall 0.362 old 17.6766650547 best 17.7066878131 tighter NO reduction 0
+V14 C14-03 330 OK 2 wall 0.064 old 21.6796616618 best 23.1248289243 tighter NO reduction 0
+V14 C14-04 500 OK 2 wall 0.131 old 17.2118274167 best 17.5748626697 tighter NO reduction 0
+V14 C14-05 180 OK 3 wall 0.055 old 27.8255895783 best 29.2361171889 tighter NO reduction 0
+V14 C14-06 500 OK 3 wall 0.749 old 29.4329098349 best 32.3176011666 tighter NO reduction 0
+V14 C14-07 500 OK 3 wall 0.487 old 21.1731494296 best 22.6609383251 tighter NO reduction 0
+V14 C14-08 500 OK 3 wall 0.200 old 14.9026482188 best 14.9068632135 tighter NO reduction 2.05702215933256
+V14 C14-09 90 OK 4 wall 0.018 old 32.3904059368 best 34.4949146970 tighter NO reduction 0
+V14 C14-10 240 OK 4 wall 0.104 old 25.1001783225 best 25.5131704988 tighter NO reduction 0
+V14 C14-11 500 OK 4 wall 0.311 old 30.9806843594 best 34.0708020757 tighter NO reduction 0
+V14 C14-12 500 OK 4 wall 0.237 old 19.3134037505 best 21.3368994248 tighter NO reduction 0
+V14 O14-V1-01 436 UNSUPPORTED - wall 0.018 old 49.1485944133 best - tighter NO reduction 0
+V14 O14-V1-02 428 UNSUPPORTED - wall 0.024 old 46.3022539716 best - tighter NO reduction 0
+V14 O14-V1-03 444 OK 12 wall 0.502 old 39.9052915177 best 38.0510922898 tighter YES reduction 1.85419922790000
+V14 O14-V1-05 327 UNSUPPORTED - wall 0.018 old 28.2024937575 best - tighter NO reduction 0
+V14 O14-V1-20 16 OK 5 wall 0.005 old 30.7819518495 best 30.9291323400 tighter NO reduction 0
+V14 O14-V2-03 431 UNSUPPORTED - wall 0.022 old 35.5774997183 best - tighter NO reduction 0
+V14 O14-V2-12 398 OK 13 wall 0.209 old 29.5631529669 best 29.5286544232 tighter YES reduction 0.03449854370000
+V14 O14-V2-13 470 UNSUPPORTED - wall 0.021 old 26.2662366237 best - tighter NO reduction 0
+V14 O14-V2-22 374 UNSUPPORTED - wall 0.018 old 29.6900090659 best - tighter NO reduction 0
+V14 O14-V3-04 398 UNSUPPORTED - wall 0.037 old 34.3740145521 best - tighter NO reduction 0
+V14 O14-V3-15 474 UNSUPPORTED - wall 0.028 old 29.3552639535 best - tighter NO reduction 0
+V14 O14-V3-23 458 UNSUPPORTED - wall 0.021 old 29.9545393156 best - tighter NO reduction 0
+Tide CT-01 75 OK 2 wall 0.012 old 30.9818563451 best 30.9818565652 tighter NO reduction 0
+Tide CT-02 500 OK 2 wall 0.300 old 18.9666614948 best 18.9885835772 tighter NO reduction 0
+Tide CT-03 450 OK 2 wall 0.141 old 15.7973695905 best 15.9715620200 tighter NO reduction 0
+Tide CT-04 500 OK 2 wall 0.130 old 18.0225009768 best 18.3825487967 tighter NO reduction 0
+Tide CT-05 300 OK 3 wall 0.074 old 19.6169489478 best 19.8527784633 tighter NO reduction 0
+Tide CT-06 500 OK 3 wall 0.777 old 29.3325141778 best 32.2417740734 tighter NO reduction 0
+Tide CT-07 500 OK 3 wall 0.498 old 23.1068230351 best 24.7879622365 tighter NO reduction 0
+Tide CT-08 500 OK 3 wall 0.213 old 14.9006655185 best 14.9051964007 tighter NO reduction 0
+Tide CT-09 250 OK 4 wall 0.056 old 20.8234426769 best 21.5321210370 tighter NO reduction 0
+Tide CT-10 240 OK 4 wall 0.114 old 25.2317235500 best 25.6869304160 tighter NO reduction 0
+Tide CT-11 500 OK 4 wall 0.340 old 30.5093839299 best 33.8775569734 tighter NO reduction 0
+Tide CT-12 500 OK 4 wall 0.266 old 18.0994957225 best 20.1732487194 tighter NO reduction 0
+Tide OT-V1-01 461 UNSUPPORTED - wall 0.021 old 43.0196521620 best - tighter NO reduction 0
+Tide OT-V1-02 421 UNSUPPORTED - wall 0.022 old 42.5992310164 best - tighter NO reduction 0
+Tide OT-V1-03 495 OK 13 wall 0.657 old 43.4568709814 best 41.4717484913 tighter YES reduction 1.98512249010000
+Tide OT-V1-05 357 UNSUPPORTED - wall 0.022 old 28.9100470190 best - tighter NO reduction 0
+Tide OT-V1-20 16 OK 6 wall 0.006 old 30.8663659562 best 31.9668003739 tighter NO reduction 0
+Tide OT-V2-03 396 UNSUPPORTED - wall 0.018 old 36.1638125222 best - tighter NO reduction 0
+Tide OT-V2-12 379 OK 14 wall 0.210 old 30.2678950534 best 30.2172314138 tighter YES reduction 0.05066363960000
+Tide OT-V2-13 491 UNSUPPORTED - wall 0.025 old 25.1760918115 best - tighter NO reduction 0
+Tide OT-V2-22 394 UNSUPPORTED - wall 0.018 old 30.1304454790 best - tighter NO reduction 0
+Tide OT-V3-04 399 UNSUPPORTED - wall 0.034 old 34.0753904185 best - tighter NO reduction 0
+Tide OT-V3-15 476 UNSUPPORTED - wall 0.030 old 30.1354588775 best - tighter NO reduction 0
+Tide OT-V3-23 451 UNSUPPORTED - wall 0.018 old 28.7768684457 best - tighter NO reduction 0
+Fused CF-01 75 OK 2 wall 0.011 old 30.6440224302 best 30.6440226651 tighter NO reduction 0
+Fused CF-02 500 OK 2 wall 0.390 old 18.8267816374 best 18.8346333164 tighter NO reduction 0
+Fused CF-03 450 OK 2 wall 0.116 old 15.7393904525 best 15.7462535540 tighter NO reduction 0
+Fused CF-04 500 OK 2 wall 0.133 old 15.8349804708 best 16.3009090796 tighter NO reduction 0
+Fused CF-05 300 OK 3 wall 0.071 old 19.5931403595 best 19.8266593018 tighter NO reduction 0
+Fused CF-06 500 OK 3 wall 0.750 old 29.4674745344 best 32.5184362067 tighter NO reduction 0
+Fused CF-07 500 OK 3 wall 0.500 old 22.6830119149 best 24.4389515914 tighter NO reduction 0
+Fused CF-08 500 OK 3 wall 0.216 old 15.0734092702 best 15.0775391623 tighter NO reduction 0
+Fused CF-09 250 OK 4 wall 0.052 old 20.9316307851 best 21.5155017499 tighter NO reduction 0
+Fused CF-10 240 OK 4 wall 0.123 old 25.0423544513 best 25.4802449418 tighter NO reduction 0
+Fused CF-11 500 OK 4 wall 0.355 old 31.3939629009 best 34.9584327308 tighter NO reduction 0
+Fused CF-12 500 OK 4 wall 0.273 old 17.8516726034 best 19.8759945471 tighter NO reduction 0
+Fused OF-V1-01 423 UNSUPPORTED - wall 0.018 old 48.9858468514 best - tighter NO reduction 0
+Fused OF-V1-02 474 UNSUPPORTED - wall 0.028 old 45.6611848951 best - tighter NO reduction 0
+Fused OF-V1-03 439 OK 13 wall 0.481 old 41.7465334687 best 40.4496749999 tighter YES reduction 1.29685846880000
+Fused OF-V1-05 324 UNSUPPORTED - wall 0.023 old 30.0454869980 best - tighter NO reduction 0
+Fused OF-V1-16 224 OK 24 wall 0.081 old 38.9984349983 best 39.7975644970 tighter NO reduction 0
+Fused OF-V1-19 216 UNSUPPORTED - wall 0.009 old 40.1950976188 best - tighter NO reduction 0
+Fused OF-V1-20 13 OK 4 wall 0.005 old 31.4219151584 best 32.8086537467 tighter NO reduction 0
+Fused OF-V1-22 394 UNSUPPORTED - wall 0.025 old 27.8671382419 best - tighter NO reduction 0
+Fused OF-V2-03 415 UNSUPPORTED - wall 0.024 old 36.1556395151 best - tighter NO reduction 0
+Fused OF-V2-04 328 UNSUPPORTED - wall 0.015 old 33.3219842648 best - tighter NO reduction 0
+Fused OF-V2-06 419 UNSUPPORTED - wall 0.018 old 37.7283860853 best - tighter NO reduction 0
+Fused OF-V2-08 283 UNSUPPORTED - wall 0.015 old 39.5081056268 best - tighter NO reduction 0
+Fused OF-V2-12 379 OK 13 wall 0.191 old 29.5669645414 best 29.5178859403 tighter YES reduction 0.04907860110000
+Fused OF-V2-13 483 UNSUPPORTED - wall 0.024 old 25.2680723378 best - tighter NO reduction 0
+Fused OF-V2-17 373 UNSUPPORTED - wall 0.015 old 33.3838328266 best - tighter NO reduction 0
+Fused OF-V2-22 352 UNSUPPORTED - wall 0.019 old 30.2324196787 best - tighter NO reduction 0
+Fused OF-V3-03 421 OK 12 wall 0.469 old 36.9436472827 best 35.8737832998 tighter YES reduction 1.06986398290000
+Fused OF-V3-04 400 UNSUPPORTED - wall 0.034 old 32.0382850764 best - tighter NO reduction 0
+Fused OF-V3-09 288 OK 26 wall 0.151 old 35.0795811542 best 35.7070076950 tighter NO reduction 0
+Fused OF-V3-12 344 OK 12 wall 0.167 old 30.0159202960 best 29.9816883312 tighter YES reduction 0.03423196480000
+Fused OF-V3-15 431 UNSUPPORTED - wall 0.028 old 28.6667524874 best - tighter NO reduction 0
+Fused OF-V3-18 319 UNSUPPORTED - wall 0.015 old 32.1250813005 best - tighter NO reduction 0
+Fused OF-V3-22 379 UNSUPPORTED - wall 0.025 old 30.1550468697 best - tighter NO reduction 0
+Fused OF-V3-23 467 UNSUPPORTED - wall 0.022 old 31.6596110217 best - tighter NO reduction 0
+{
+  "all": {
+    "n": 84,
+    "status": {
+      "OK": 49,
+      "UNSUPPORTED": 35
+    },
+    "tighter": [
+      "O14-V1-03",
+      "O14-V2-12",
+      "OT-V1-03",
+      "OT-V2-12",
+      "OF-V1-03",
+      "OF-V2-12",
+      "OF-V3-03",
+      "OF-V3-12"
+    ],
+    "gap_old": "75.58445564659402494264898201",
+    "gap_combined": "69.20993872769402494264898200",
+    "reduction": "6.374516918900000000000000000",
+    "max_wall_s": 0.7765097120009159,
+    "max_rss_kib": 77316
+  },
+  "V14": {
+    "n": 24,
+    "status": {
+      "OK": 15,
+      "UNSUPPORTED": 9
+    },
+    "tighter": [
+      "O14-V1-03",
+      "O14-V2-12"
+    ],
+    "gap_old": "19.36526746754219794341749889",
+    "gap_combined": "17.47656969594219794341749888",
+    "reduction": "1.888697771600000000000000000",
+    "max_wall_s": 0.7489123579998704,
+    "max_rss_kib": 61364
+  },
+  "Tide": {
+    "n": 24,
+    "status": {
+      "OK": 15,
+      "UNSUPPORTED": 9
+    },
+    "tighter": [
+      "OT-V1-03",
+      "OT-V2-12"
+    ],
+    "gap_old": "19.54447434433465235015797139",
+    "gap_combined": "17.50868821463465235015797139",
+    "reduction": "2.035786129700000000000000000",
+    "max_wall_s": 0.7765097120009159,
+    "max_rss_kib": 73284
+  },
+  "Fused": {
+    "n": 36,
+    "status": {
+      "OK": 19,
+      "UNSUPPORTED": 17
+    },
+    "tighter": [
+      "OF-V1-03",
+      "OF-V2-12",
+      "OF-V3-03",
+      "OF-V3-12"
+    ],
+    "gap_old": "36.67471383471717464907351173",
+    "gap_combined": "34.22468081711717464907351173",
+    "reduction": "2.450033017600000000000000000",
+    "max_wall_s": 0.7503419300010137,
+    "max_rss_kib": 77316
+  },
+  "chain": {
+    "n": 36,
+    "status": {
+      "OK": 36
+    },
+    "tighter": [],
+    "gap_old": "0.0001924349712517050479854257877",
+    "gap_combined": "0.0001924349712517050479854257877",
+    "reduction": "2.0570221593325680995E-79",
+    "max_wall_s": 0.7765097120009159,
+    "max_rss_kib": 77316
+  },
+  "ordinary": {
+    "n": 48,
+    "status": {
+      "UNSUPPORTED": 35,
+      "OK": 13
+    },
+    "tighter": [
+      "O14-V1-03",
+      "O14-V2-12",
+      "OT-V1-03",
+      "OT-V2-12",
+      "OF-V1-03",
+      "OF-V2-12",
+      "OF-V3-03",
+      "OF-V3-12"
+    ],
+    "gap_old": "75.58426321162277323760099658",
+    "gap_combined": "69.20974629272277323760099658",
+    "reduction": "6.374516918900000000000000000",
+    "max_wall_s": 0.6573119789991324,
+    "max_rss_kib": 72048
+  },
+  "supported": {
+    "n": 49,
+    "status": {
+      "OK": 49
+    },
+    "tighter": [
+      "O14-V1-03",
+      "O14-V2-12",
+      "OT-V1-03",
+      "OT-V2-12",
+      "OF-V1-03",
+      "OF-V2-12",
+      "OF-V3-03",
+      "OF-V3-12"
+    ],
+    "gap_old": "32.96893180149836448978636928",
+    "gap_combined": "26.59441488259836448978636928",
+    "reduction": "6.374516918900000000000000000",
+    "max_wall_s": 0.7765097120009159,
+    "max_rss_kib": 77316
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "classification": "POSTBLIND_REVEALED_OFFLINE_UPPER_BOUND_ONLY",
+  "cpu": 6,
+  "internal_s": 2.65,
+  "passes": 400,
+  "external_s": 4.3,
+  "address_space_bytes": 268435456,
+  "executable": "phase14/bin/pair",
+  "executable_sha256": "85debd04bc70506db403208dbb5e65200514dee53214588da000cdf1e6ca45d8",
+  "source_sha256": "5778a8641987800d4706ae0a4f75cdefcab48f6d05a676c474d1a779a1f28705",
+  "paired_gaps_sha256": "6af3ddf0b35c35a8d63dd93405d5c0215c5a387f72b297868793a410a8dd4cd0",
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "anchor_rule": "max 100-digit baseline score, tie earlier round",
+  "command": "phase14/bin/pair <baseline-witness> 400 2.65 < input",
+  "source_dependencies": {
+    "phase14/fast/pair.cpp": "5778a8641987800d4706ae0a4f75cdefcab48f6d05a676c474d1a779a1f28705",
+    "old/AstraJoint.cpp": "f56a8015f755140e15ae07604c812e0d02ca1b97cf3f910044ab5a95a8b72e56",
+    "phase12/chain_pair_budget.hpp": "2efcf745bfc47cf8dfb37a7b80cf2cf0fc8b0de0fcf0a8bb940ae3e406db33b6",
+    "phase14/fast/bench_roots.py": "caf60e5bf2e1cc8ae759793dc1cd941ec9b5130445281fbd37a9deba19d6e575",
+    "phase14/fast/pair_bench.py": "9322dcafeb47c025d0a51395d6af51d7ad370355d1341568053c1b885f64e3cd",
+    "phase13/benchmark.py": "bae4619f5d5acb7f3669c526094d8b10185ea10b359c72eb61f2e290a936898e"
+  }
+}

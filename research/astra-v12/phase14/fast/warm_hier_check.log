@@ -1,0 +1,3 @@
+micro {'cases': 144, 'legal_children': 1226, 'window_rejected': 2707, 'budget_rejected': 67, 'maximum_family': 256, 'improved_over_both': 59, 'nonparent': 59}
+baseline_r1_vs_r2 {'total': 35, 'ok': 35, 'complete': 34, 'improved': 1, 'gain': 0.012659370803902448, 'maxdelta': 0.012659370803902448, 'avg_choices': 4.9714285714285715, 'avg_shifted': 3.657142857142857, 'peak': 513, 'max_time': 0.019218871999328258}
+baseline_vs_v47_r1 {'total': 35, 'ok': 35, 'complete': 33, 'improved': 1, 'gain': 0.012145387295099397, 'maxdelta': 0.012145387295099397, 'avg_choices': 6.257142857142857, 'avg_shifted': 4.457142857142857, 'peak': 513, 'max_time': 0.012863605999882566}

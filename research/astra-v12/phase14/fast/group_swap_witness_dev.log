@@ -1,0 +1,20 @@
+==== D1-01
+n 453 target 2369139 edges 493341 dense 0
+round 0 eligible 492667 contexts 492667 dominated 0 cost_incomp 251623 removed 0 edges 493341
+OPTIMAL_ONLY do not infer all-path bound
+status=0
+==== D1-05
+n 320 target 1309266 edges 57476 dense 0
+round 0 eligible 57468 contexts 57468 dominated 0 cost_incomp 25993 removed 0 edges 57476
+OPTIMAL_ONLY do not infer all-path bound
+status=0
+==== DS-06
+n 480 target 80924103 edges 327938 dense 0
+round 0 eligible 310507 contexts 310509 dominated 2 cost_incomp 1034482 removed 0 edges 327938
+OPTIMAL_ONLY do not infer all-path bound
+status=0
+==== DS-08
+n 300 target 13510204 edges 104197 dense 0
+round 0 eligible 87074 contexts 87086 dominated 12 cost_incomp 433593 removed 0 edges 104197
+OPTIMAL_ONLY do not infer all-path bound
+status=0

@@ -1,0 +1,13 @@
+{
+  "total": 158,
+  "success": 157,
+  "skip": 1,
+  "error": 0,
+  "feasible_routes": 126468,
+  "checked_price_steps": 62800,
+  "exact_projection_checks": 785,
+  "mean_pair_gap": 1.6818501320325578,
+  "mean_ap_gap": 2.958842425196889,
+  "best_pair_stronger": 93,
+  "source_sha": "5778a8641987800d4706ae0a4f75cdefcab48f6d05a676c474d1a779a1f28705"
+}

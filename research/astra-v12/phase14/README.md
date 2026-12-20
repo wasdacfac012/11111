@@ -44,3 +44,7 @@
 - price_math.md、support/audit.md 是核心定理及 500 任务非支持最优反例。support/instrument.py 只在 bin 下编译插桩研究核，support/*.log 为已存三次真实诊断。price_extra 另有两道跨符号证明。
 - rolling_theory.md、rolling_price.md、group_review_last.md、price_review.md 和 tide_review.md 解释几何、限制和独立审查。warm_literature.md、benchmark/literature.md 记录算法组合与评测论文。
 - consensus_math.md、group_index.md、bound_pdb_theory.md、dssr_research.md、wide_next.md 覆盖其余方向。所有开发和揭示后案例不得参与正式盲测的分数汇总。
+
+## 七路扩展与最终汇总
+
+优先使用 [三批逐题表](fast/all_cases.csv) 和 [最终复核](fast/final_audit.md)。[两链投影上界](fast/pair_check_report.md)、[从投影直接构造](fast/pair_primal.md)、[失败归因](fast/search_attribution.md) 和 [弧共识加强](fast/pair_review.md) 是最新研究。fast 下实验均未回写冻结分数。GitHub 侧保留研究代码、散列、正式逐轮记录及主要证据。包含大文件和开发试验中间输出的完整归档请使用离线包。

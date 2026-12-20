@@ -1,0 +1,9 @@
+{
+  "cases": 144,
+  "legal_children": 1226,
+  "window_rejected": 2707,
+  "budget_rejected": 67,
+  "maximum_family": 256,
+  "improved_over_both": 59,
+  "nonparent": 59
+}

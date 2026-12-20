@@ -1,0 +1,30 @@
+==== D1-05
+n 320 base 83834 bottleneck 309266 target 1309266 witness 4081407220 edges 57476 dense 0 sec 0.0562925
+round 0 infeasible 0 cost 0 repeat 618 cover 0 precedence 287 cardinality 0 edges 56571 lb 309266 sec 0.10832
+round 1 infeasible 0 cost 483 repeat 133 cover 0 precedence 29 cardinality 27 edges 55899 lb 309266 sec 0.159469
+round 2 infeasible 0 cost 1337 repeat 116 cover 0 precedence 6 cardinality 0 edges 54440 lb 309266 sec 0.212474
+round 3 infeasible 0 cost 267 repeat 30 cover 0 precedence 5 cardinality 0 edges 54138 lb 309266 sec 0.26306
+final 309266 sec 0.263091
+status=0
+==== D1-12
+n 298 base 86962 bottleneck 432460 target 1432460 witness 4234291823 edges 46359 dense 0 sec 0.0522683
+round 0 infeasible 0 cost 0 repeat 495 cover 0 precedence 373 cardinality 15 edges 45476 lb 432460 sec 0.102695
+round 1 infeasible 0 cost 924 repeat 38 cover 0 precedence 19 cardinality 0 edges 44495 lb 432460 sec 0.145643
+round 2 infeasible 0 cost 59 repeat 3 cover 0 precedence 9 cardinality 0 edges 44424 lb 432460 sec 0.191065
+round 3 infeasible 0 cost 9 repeat 0 cover 0 precedence 0 cardinality 0 edges 44415 lb 432460 sec 0.233694
+final 432460 sec 0.233721
+status=0
+==== DS-06
+n 480 base 77815731 bottleneck 79924103 target 80924103 witness 7066058369 edges 327938 dense 0 sec 0.285562
+round 0 infeasible 0 cost 0 repeat 1837 cover 0 precedence 35445 cardinality 113 edges 290543 lb 79924103 sec 0.464879
+round 1 infeasible 1 cost 0 repeat 0 cover 0 precedence 0 cardinality 0 edges 290543 lb 80924104 sec 0.465604
+final 80924104 sec 0.465622
+status=0
+==== DS-08
+n 300 base 11818095 bottleneck 12510204 target 13510204 witness 2502616512 edges 104197 dense 0 sec 0.058928
+round 0 infeasible 0 cost 0 repeat 203 cover 0 precedence 2842 cardinality 2 edges 101150 lb 12510204 sec 0.108767
+round 1 infeasible 0 cost 13724 repeat 111 cover 0 precedence 355 cardinality 2 edges 86958 lb 12510204 sec 0.155196
+round 2 infeasible 0 cost 944 repeat 6 cover 0 precedence 27 cardinality 0 edges 85981 lb 12510204 sec 0.199978
+round 3 infeasible 0 cost 7092 repeat 54 cover 5 precedence 116 cardinality 0 edges 78714 lb 12510204 sec 0.248571
+final 12510204 sec 0.248606
+status=0

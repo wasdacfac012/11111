@@ -1,0 +1,14 @@
+case D1-01
+round 0 original 45.14418844198 single 45.14418844198 best 45.14418844198 kind 0 swaps 15493204 filtered 0 nodes 0 queries 0 cap 0 sec 0.192323277
+case D1-03
+round 0 original 34.077295666072 single 34.077295666072 best 34.077295666072 kind 0 swaps 19769 filtered 0 nodes 0 queries 0 cap 0 sec 0.005410619
+case D1-05
+round 0 original 27.73300087602 single 27.73300087602 best 27.73300087602 kind 0 swaps 97421 filtered 255 nodes 725 queries 141 cap 0 sec 0.004498967
+case D1-12
+round 0 original 28.163248348489 single 28.163248348489 best 28.163248348489 kind 0 swaps 74135 filtered 72 nodes 204 queries 7 cap 0 sec 0.003396689
+case DS-04
+round 0 original 41.990968975667 single 41.990968975667 best 41.990968975667 kind 0 swaps 25105 filtered 0 nodes 0 queries 0 cap 0 sec 0.003748608
+case DS-06
+round 0 original 29.957069287081 single 29.957069287081 best 29.957069287081 kind 0 swaps 13810 filtered 0 nodes 0 queries 0 cap 0 sec 0.003735108
+case DS-08
+round 0 original 29.880055035871 single 29.880055035871 best 29.880055035871 kind 0 swaps 8385 filtered 0 nodes 0 queries 0 cap 0 sec 0.003625414

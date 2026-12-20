@@ -1,0 +1,28 @@
+==== D1-01
+n 453 target 2369139 edges 493341 dense 0
+round 0 eligible 492667 contexts 491631 dominated 0 cost_incomp 254250 geom_incomp 13105 removed 1036 edges 492305
+round 1 eligible 491631 contexts 491559 dominated 0 cost_incomp 250928 geom_incomp 11087 removed 72 edges 492233
+round 2 eligible 491559 contexts 491559 dominated 0 cost_incomp 250700 geom_incomp 11086 removed 0 edges 492233
+OPTIMAL_ONLY do not infer all-path bound
+status=0
+==== D1-05
+n 320 target 1309266 edges 57476 dense 0
+round 0 eligible 57468 contexts 56730 dominated 0 cost_incomp 28251 geom_incomp 7803 removed 738 edges 56738
+round 1 eligible 56730 contexts 56704 dominated 0 cost_incomp 27040 geom_incomp 5596 removed 26 edges 56712
+round 2 eligible 56704 contexts 56704 dominated 0 cost_incomp 26940 geom_incomp 5594 removed 0 edges 56712
+OPTIMAL_ONLY do not infer all-path bound
+status=0
+==== DS-06
+n 480 target 80924103 edges 327938 dense 0
+round 0 eligible 312015 contexts 294147 dominated 3 cost_incomp 1173066 geom_incomp 95718 removed 17871 edges 310067
+round 1 eligible 307618 contexts 124943 dominated 0 cost_incomp 1673950 geom_incomp 31929 removed 182675 edges 127392
+round 2 eligible 127385 contexts 0 dominated 0 cost_incomp 5 geom_incomp 0 removed 127385 edges 7
+OPTIMAL_ONLY do not infer all-path bound
+status=0
+==== DS-08
+n 300 target 13510204 edges 104197 dense 0
+round 0 eligible 87401 contexts 86229 dominated 15 cost_incomp 456589 geom_incomp 9932 removed 1187 edges 103010
+round 1 eligible 86588 contexts 86517 dominated 12 cost_incomp 430953 geom_incomp 7845 removed 83 edges 102927
+round 2 eligible 86516 contexts 86528 dominated 12 cost_incomp 429583 geom_incomp 7841 removed 0 edges 102927
+OPTIMAL_ONLY do not infer all-path bound
+status=0
