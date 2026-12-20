@@ -1,0 +1,1 @@
+cases=1200 permutations=7034678 structural=1081842 budget_legal=1058911 positive_slot_bound=619 rational_checks=8471288 mismatches=0

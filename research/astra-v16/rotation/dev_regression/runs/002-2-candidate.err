@@ -1,0 +1,8 @@
+edf 2119952691291 2121089135734
+phase 0 cheapest 2119921740851 states 292941 seconds 0.562543
+rate 97.7094 passes 8 seconds 1.27537
+phase 1 cheapest 2119959200972 states 300227 seconds 1.86179
+rate 78.394 passes 7 seconds 2.48362
+phase 2 cheapest 2119996467908 states 295826 seconds 2.88987
+rate 90.0305 passes 8 seconds 3.58134
+chart 2 seconds 3.97672

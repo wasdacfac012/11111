@@ -57,3 +57,11 @@
 [Bar-Joseph、Gifford 与 Jaakkola，Fast Optimal Leaf Ordering for Hierarchical Clustering](https://people.csail.mit.edu/tommi/papers/ZivGifJaa-ismb01.pdf)，图 2、Algorithm complexity，[DOI](https://doi.org/10.1093/bioinformatics/17.suppl_1.s22)。对固定二叉层次树的 2^(n−1) 种一致叶序，以左右端点为条件递推合并，论文算法 O(n⁴) 时间、O(n²) 空间。这里把固定树改成可选分裂点的区间族，同步维护端点、可平移起始秩、真实账单与两个弧属性。父次序给出跨块前驱的单向检查。此推广的标签数无多项式保证，截断版只作可行解构造。具体实现见 rotation/chart.hpp。
 
 [Pacheco 等，Exponential-Size Neighborhoods for the Pickup-and-Delivery Traveling Salesman Problem](https://arxiv.org/pdf/2107.05189)，第 3 节的 2k-Opt 与 Balas-Simonetti 两节。前者用正反子序列递推一次选择多层嵌套的 2-opt，在文中模型上用 O(n²) 时间和空间。后者以当前位置、末点、提前及延迟集合做 DAG 最短路，文中用 O(k²·2^(k−2)·n) 时间、O(k·2^(k−2)·n) 空间。取送约束可用已访集合判定。Astra 还要验证每个任务全部前驱、位置和累计账单。反转时每条内部弧都可能变化，不能套用仅依赖边界的对称代价差分。适合改用任意有向子段合并，或按加权逆序机会成本生成可换序关系。统一序距限 k 会不公平地限制低费用任务。
+
+## 7　从旅行商转到有序调度，2026-12-20 17:39 UTC
+
+第三次按[如何最快解决受限货郎担问题](https://duckduckgo.com/html/?q=如何最快解决受限货郎担问题)查询，再以带顺序费用的受约束旅行商、单机有前驱的加权完工时间、Smith 与 Sidney 分解逐层收窄。检索到的经典结果支持用串并联顺序恢复纯账单最优。这里把任务产出当作处理时间、输入单价当作权重，原账单相对加权完工时间只差一个与排序无关的常数。
+
+[Lawler、Queyranne、Schulz、Shmoys，《Elements of Scheduling》第 4 章原文](https://www.elementsofscheduling.nl/PDF/Ch04.pdf)，第 4.1、4.3、4.7 节，定理 4.11。满足序列偏好条件且已知串并联分解树时，并联节点归并子串集合，串联节点将相互冲突的最右与最左串合并，以支持合并的优先队列达到 O(n log n) 次比较及同阶附加工作。对纯账单可以直接使用序列的总产出比总单价。加入位置窗或非线性相邻收益后，优先级不再只依赖这两个总和。Astra 的迁移是保留原 DAG 中一个不相交链覆盖，收缩被强制的连续段，得到可解的串并联账单松弛。对每条边从头调用会多出 log n，预存链前后缀的块表后可将全部边压到 O(n³)。见 rotation/profile.md。
+
+[Sidney，Decomposition Algorithms for Single-Machine Sequencing with Precedence Relations and Deferral Costs](https://doi.org/10.1287/opre.23.2.283)，1975，Crossref 原摘要及上述教材第 4.7 节。一般优先图可按具有最大单位耗时权重的初始集分解，存在遵照分解的最优顺序。并不保证每层块都足够小，单一不可分块仍可能是整个 NP 困难实例。已知阈值时可用最大闭包到最小割的变换来决定是否存在超过阈值的初始集，一次需一个 O(n) 点、O(n+m) 弧的最小割，另计分数搜索和块内求解。Astra 的零产出需要处理零分母，整数账单比较更适合产出除以严格正单价的反比写法。不能把纯账单分解固定为真实最优整条路线，适合生成账单下界或起始方案。

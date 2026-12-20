@@ -1,0 +1,1 @@
+trials 2400 defects 18331 tight_paths 16924 underestimates 171 exhaustive_cases 1377 permutations 8649196 violations 0

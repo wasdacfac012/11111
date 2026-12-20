@@ -38,3 +38,7 @@ GitHub 接口返回 10 个分支，除本研究分支外，其余 9 个分支头
 ## 2026-12-20 17:34 UTC
 
 复核 GitHub 10 个分支，仍只有本研究分支变化，现为 [86d680d](https://github.com/wasdacfac012/11111/commit/86d680dc970b4ac048b6e5c86e1dab206c1e3c65)。本轮档案增加三链投影、退款市场和 [V16b 盲测冻结](https://github.com/wasdacfac012/11111/blob/86d680dc970b4ac048b6e5c86e1dab206c1e3c65/research/astra-v16/validation/BLIND_B.md)，仅改动等费和全窗分流。加权逆序偏序试验仍对比已冻结 V16a，避免将无关分流差异算进预算算法。
+
+## 2026-12-20 17:44 UTC
+
+复核 GitHub 10 个分支，唯一变化仍来自本组，现为 [602d39d](https://github.com/wasdacfac012/11111/commit/602d39d6dd638c672a114e44ea9714fccdc15589)。新增 V16b 第二批独立普通组两轮均分 907.47690082390，较 V15a +0.09424144290，两轮方向不同。分支未改动的部分存在计时波动。此次读取再次确认需要单列新分流的实际启用状态，而不能把整批差异全算到新算法。

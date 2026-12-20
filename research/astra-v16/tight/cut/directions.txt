@@ -1,0 +1,2 @@
+oriented_routes 17896 dynamic_prefixes 139132
+orders 4623200 legal 474227 nonzero_flow 288 exact_bill_bound 369 above_forced_pair 145 projected_arcs 14929 strengthened 1575 eliminated 0 violations 0

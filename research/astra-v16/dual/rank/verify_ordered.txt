@@ -1,0 +1,1 @@
+PASS cases 180 n=3..9 count outcomes 41484 derivative cells 8626 feasible position sequences 4644 worst derivative gap 2.97982e-08 worst probability gap 6.3347e-16

@@ -1,0 +1,1 @@
+{"case": "nonsmith/case05", "round": 1, "seed": 15076213, "version": "baseline", "order": 1, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.453935, "rss": 69932, "output": "727020e4d9a817a560b92050b4568afb9ffd1899b303d4fad19fcd9fd0327263", "points": "17.7678776453", "cost": 3470222163997, "gain": 16368192, "risk": 156517, "decimal": "17.76787764532727897609429964"}

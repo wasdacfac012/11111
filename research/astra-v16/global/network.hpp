@@ -40,6 +40,19 @@ struct Solver{
  int ticket=0,seenAt[Max]{},settledAt[Max]{},prior[Max],settled[Max];
  double dist[Max];
  long long repairs=0,relax=0;
+#ifdef CHECK_NETWORK
+ long long dualChecks=0;
+ void verifyAP() {
+    for(int a=0;a<=n;a++)if(to[a]<0){
+       int b=mateCol[a];
+       assert(from[b]<0&&mateRow[b]==a&&edge[a][b]);
+       assert(abs(cost[a][b]-leftPrice[a]-rightPrice[b])<1.e-5);
+       for(int z:out[a])if(from[z]<0){
+          ++dualChecks;assert(cost[a][z]-leftPrice[a]-rightPrice[z]>=-1.e-5);
+       }
+    }
+ }
+#endif
  bool dynamic=false,charged=false;
  double reserve[Max][Max];
  double unit(int i,I64 s)const{
@@ -258,6 +271,9 @@ struct Solver{
     x.q+=y.q+x.o*y.p;x.o+=y.o;x.p+=y.p;
     x.prepaid+=y.prepaid+reserve[i][j];x.debt+=y.debt;double d=debt(x,a,b);margin-=rate*(d-x.debt);x.debt=d;
     first[b]=a;last[a]=b;to[i]=j;from[j]=i;
+#ifdef CHECK_NETWORK
+    if(dynamic)verifyAP();
+#endif
     bool ok=noPrune||margin>=threshold-1e-5;
     for(int u:out[i])if(from[u]<0){
        auto&z=cols[u];z.del(i);
@@ -348,7 +364,11 @@ struct Solver{
        if(rows[i].count==1)pending[count++]={i,rows[i].other};
        if(cols[i].count==1)pending[count++]={cols[i].other,i};
     }
-    ++solves;explore(upper);restore(0);
+    ++solves;
+#ifdef CHECK_NETWORK
+    verifyAP();
+#endif
+    explore(upper);restore(0);
  }
 };
 }

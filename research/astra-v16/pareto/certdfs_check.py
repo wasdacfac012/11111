@@ -2,7 +2,8 @@
 import decimal,subprocess,itertools,json,hashlib,random,resource,time,sys
 from pathlib import Path
 decimal.getcontext().prec=60
-D=decimal.Decimal;exe=Path(sys.argv[1]).resolve()
+D=decimal.Decimal
+if __name__=="__main__":exe=Path(sys.argv[1]).resolve()
 def generate(t,n,kind):
  z=random.Random(46207151+t*124817)
  ids=list(range(n));ref=z.sample(ids,n);rank={x:i for i,x in enumerate(ref)}
@@ -59,23 +60,26 @@ def run(blob,merit,mode,budget):
  value=merit(seq)
  assert value is not None
  return dict(**r,score=str(value),wall=wall,order=p.stdout.decode().strip())
-if len(sys.argv)==2:
- perms=feasible=cases=improve=cuts=extra=crossed=0
- for t in range(140):
-    n=2+t%7;blob,merit=generate(t,n,'small')
-    best=D(-1)
-    for seq in itertools.permutations(range(n)):
-       value=merit(seq);perms+=1
-       if value is not None:feasible+=1;best=max(best,value)
-    r=run(blob,merit,1,3.92)
-    assert r['status']=='complete' and D(r['score'])==best,(t,r,best)
-    cases+=1;improve+=int(r['records'])>1;cuts+=int(r['cut']);extra+=int(r['extra']);crossed+=int(r['crossed'])
- print(json.dumps(dict(cases=cases,permutations=perms,feasible=feasible,improved=improve,pruned=cuts,extra=extra,crossed=crossed)))
-else:
- for idx,n in enumerate((12,16,20,24,30,36,48)):
-    for a,kind in enumerate(('full','flat','chain','wide')):
-       t=18000+100*idx+a
-       blob,merit=generate(t,n,kind)
-       rows=[run(blob,merit,mode,float(sys.argv[2])) for mode in (0,1)]
-       if all(q['status']=='complete' for q in rows):assert rows[0]['score']==rows[1]['score']
-       print(json.dumps(dict(case=kind+str(n),seed=46207151+t*124817,sha256=hashlib.sha256(blob).hexdigest(),prices=rows[0],blocks=rows[1])),flush=True)
+if __name__=="__main__":
+ if len(sys.argv)==2:
+  perms=feasible=cases=improve=cuts=extra=crossed=0
+  for t in range(140):
+     n=2+t%7;blob,merit=generate(t,n,'small')
+     best=D(-1)
+     for seq in itertools.permutations(range(n)):
+        value=merit(seq);perms+=1
+        if value is not None:feasible+=1;best=max(best,value)
+     r=run(blob,merit,1,3.92)
+     assert r['status']=='complete' and D(r['score'])==best,(t,r,best)
+     cases+=1;improve+=int(r['records'])>1;cuts+=int(r['cut']);extra+=int(r['extra']);crossed+=int(r['crossed'])
+  print(json.dumps(dict(cases=cases,permutations=perms,feasible=feasible,improved=improve,pruned=cuts,extra=extra,crossed=crossed)))
+ else:
+  for idx,n in enumerate((12,16,20,24,30,36,48)):
+     for a,kind in enumerate(('full','flat','chain','wide')):
+        t=18000+100*idx+a
+        blob,merit=generate(t,n,kind)
+        order=[1,0] if "reverse" in sys.argv[3:] else [0,1]
+        rows=[None,None]
+        for mode in order:rows[mode]=run(blob,merit,mode,float(sys.argv[2]))
+        if all(q['status']=='complete' for q in rows):assert rows[0]['score']==rows[1]['score']
+        print(json.dumps(dict(case=kind+str(n),seed=46207151+t*124817,sha256=hashlib.sha256(blob).hexdigest(),prices=rows[0],blocks=rows[1])),flush=True)

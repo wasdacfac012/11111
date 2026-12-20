@@ -45,6 +45,7 @@ struct Population:network::Solver{
     return p;
  }
 };
+#ifndef NETWORK_CORE
 int main(int argc,char**argv){
  AstraTextReader in;if(argc<3||!in.load()||!in.finish()||n<2)return 2;
  ifstream f(argv[1]);Seq p(n);
@@ -68,3 +69,5 @@ int main(int argc,char**argv){
  cerr<<setprecision(13)<<argv[1]<<" "<<g->solves<<" "<<g->calls<<" "<<g->steps<<" "<<g->leaves<<" "<<g->wins<<" "<<start<<" "<<g->points(eval(q))-start<<" "<<sec()<<"\n";
  for(int x:q)cout<<x+1<<" ";
 }
+
+#endif

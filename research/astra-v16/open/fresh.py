@@ -2,8 +2,8 @@
 from pathlib import Path
 import sys,os,csv,subprocess as sp,resource,time,hashlib
 here=Path(__file__).resolve().parent
-root=(here/'../../scratch').resolve()
-src=root/'Astra_research'/'reproduce'
+root=Path(os.getenv('ASTRA_WORK',str(here/'../../scratch'))).resolve();root.mkdir(parents=True,exist_ok=True)
+src=Path(os.getenv('ASTRA_GENERATOR',str(root/'Astra_research'/'reproduce'))).resolve()
 scorer=src/'local_scorer'
 def compile_variant(v):
  text=(here/f'chain{v}.cpp').read_text().replace('o.passes=1;o.freeEnd','o.passes=2;o.freeEnd')

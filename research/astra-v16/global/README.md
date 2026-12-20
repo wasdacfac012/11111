@@ -66,3 +66,11 @@ g++ -O3 -std=c++17 -march=native dev.cpp -o dev
 ```
 
 `audit.py` 读取开发工作区下的 I/inputs、warm、global 和 Astra_research/reproduce/local_scorer。输入路径参数为以上四者的共同父目录。归档输出的 SHA-256 在 `outputs.sha256` 中。墙钟变化可能使复测哈希变化。
+
+## 后续文件索引
+
+* [多轴欠额](多轴欠额.md) 记录由共同先后关系分组后释放跨轴约束的受限精确解码。
+* [两侧子序列与共同超序列](两侧子序列与共同超序列.md) 记录二元费用、同意价格、全部取舍条件最大值以及活动任务展开。
+* [双指派全局重接](双指派全局重接.md) 为最后一条直接构造主线，包括独立只读题面 [Astra_DualSupport.cpp](Astra_DualSupport.cpp)、[五道新生成开发题](fresh_inputs.zip)、[逐题分数](joined.csv)、[全域整数界](bounds.csv) 和独立小例验证。
+
+* [逐前缀失分归因](逐前缀失分归因.md) 比较三条路线的真实增益、风险、收费、强制后继损失和单移反事实。

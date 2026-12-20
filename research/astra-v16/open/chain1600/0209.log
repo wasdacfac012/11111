@@ -1,0 +1,4 @@
+coherence rows=2900 sweeps=28 shift=3.00553 worst_gap=0
+slope x=60645.63 d=60645.63
+phase 0 end=1.92815 setup=1.07896 depth=469 work=738800 attempt=2324327 admit=1754075 cuts=95896 nodes=98442 points=32.3951493341
+32.39514933412 1.930482875

@@ -1,8 +1,9 @@
 """Two reversed-order dev rounds. Pin this whole script externally, e.g. taskset -c 0."""
 from pathlib import Path
 import csv,sys,time,os,signal,subprocess as sp,resource,hashlib
-root=Path('../../scratch').resolve()
-scorer=root/'Astra_research'/'reproduce'/'local_scorer'
+root=Path(os.getenv('ASTRA_WORK','../../scratch')).resolve();root.mkdir(parents=True,exist_ok=True)
+inputs=Path(os.getenv('ASTRA_INPUTS',str(root/'I'/'inputs'))).resolve()
+scorer=Path(os.getenv('ASTRA_SCORER',str(root/'Astra_research'/'reproduce'/'local_scorer'))).resolve()
 out=Path(sys.argv[1] if len(sys.argv)>1 else 'timed');out.mkdir(exist_ok=True)
 flat='flat' in str(out)
 chain='chain' in str(out)
@@ -20,7 +21,7 @@ for variant in V:
  sp.run(['g++','-O3','-std=c++17','-march=native',f'{variant}.cpp','-o',root/f'dev{variant}'],check=True)
 def pre():resource.setrlimit(resource.RLIMIT_AS,(256<<20,256<<20))
 def run(case,idx,variant):
- p=root/'I'/'inputs'/('V'+case+'.in')
+ p=inputs/('V'+case+'.in')
  tag=out/(case+'_'+str(idx+1)+'_'+variant)
  seed=[15076213,74195027][idx]
  with open(p,'rb') as f,open(tag.with_suffix('.out'),'wb') as a,open(tag.with_suffix('.log'),'wb') as b:

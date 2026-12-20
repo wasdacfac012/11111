@@ -1,0 +1,32 @@
+{
+  "names": {
+    "nonsmith/case01": "65bb9ab417c3bd3bff9e857538eb7b62948ba072c3fabcb54ddc5cb960fef7d0",
+    "nonsmith/case02": "8d52716576f757af371ae9f41311cef4b27264d0c9922b988ec1cb30eb3371ce",
+    "nonsmith/case03": "23bef74b31980296dffb979d3b956c6a8f54d0bfcb0335995d2a57669adce724",
+    "nonsmith/case04": "d4b67ec306d40649e655d32a58ff2f4f0b5a43658b67a4bf270d3c54d2b9e46c",
+    "nonsmith/case05": "7dd9147a30e11d7df82a2445e4825881fa6131b2d140d6b5efff3f56863df7bf",
+    "nonsmith/case06": "48988a68fef3e84aa7d6bc33ea9775206594e155eb24fb0a91106fbdb852c8fd",
+    "nonsmith/case07": "95f3c6e8f3454d78bff168c657581fe5e4f16eaa80427657d2f17ea5b3ba610c",
+    "nonsmith/case08": "acffa3cfbd2df76649cebba27b9a950803a99a801de330626f17028a9efb3d83",
+    "nonsmith/case09": "9a7fcb341e45d7a524a4b096ce0ed813ef24f306d36bc68d788df26a8a791e48",
+    "nonsmith/case10": "feee796f88b79b996261d661571dda91e5728bd969734354d7ddb76d95aa6f52"
+  },
+  "exes": {
+    "baseline": "43b9195b2086a64a48555deab5e4774a115bb0fa5a2b343321df9c106e76ccf3",
+    "candidate": "d2f11d4e63abcd4e5ff6f3ef28fdefea8cf035b6ba6da0ee25be232fce20eebd"
+  },
+  "cpus": [
+    3
+  ],
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "scorer": "ef7cec631992b9cce0db3d6e5709fc95ff019f39e1bfec03f2f556ff55f419c8",
+  "runner": "b13496795bb4005bff0c3ffdf06980a675eb560a9b883cbc76242e0cfc359ed1",
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "limit": 4.3,
+  "memory": 262144,
+  "argv_time": 4.12
+}
