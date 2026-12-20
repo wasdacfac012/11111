@@ -1,0 +1,11 @@
+unsupported example 24.3121402625 25.4430070459 24.14610311615
+seed 2026122005 cases 240 valid-window orders 14519480 budget-feasible 8790581 EDF states 41309 bill-prefix checks 650729 exp intervals 4000
+dynamic checks 40680 tighter 133 extra budget rejects 4 undo checks 164473
+star tighter 312 extra budget rejects 0 row-column extra tighter 420 additional budget rejects 2
+mode 0 added 842417 expanded 533075 cheap reject 963796 pair reject 0 union reject 0 peak labels 35 budget reject 68644
+mode 1 added 319183 expanded 178406 cheap reject 242978 pair reject 188027 union reject 0 peak labels 14 budget reject 49797
+mode 2 added 319053 expanded 178285 cheap reject 242721 pair reject 187821 union reject 170 peak labels 14 budget reject 49797
+
+real	0m2.428s
+user	0m2.420s
+sys	0m0.008s

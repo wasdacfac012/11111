@@ -1,0 +1,28 @@
+0 free 9 brute 1 986410 B&B [('arc', '960', '1'), ('prefix', '404', '1'), ('arc_nodp', '964', '1'), ('arc_pair', '470', '1')]
+1 tight 9 brute 1 581625 B&B [('arc', '1503', '1'), ('prefix', '728', '1'), ('arc_nodp', '1503', '1'), ('arc_pair', '1276', '1')]
+2 window 10 brute 1 2851 B&B [('arc', '390', '1'), ('prefix', '374', '1'), ('arc_nodp', '390', '1'), ('arc_pair', '276', '1')]
+3 dense 10 brute 1 115 B&B [('arc', '17', '1'), ('prefix', '17', '1'), ('arc_nodp', '17', '1'), ('arc_pair', '13', '1')]
+4 flat 10 brute 1 7685 B&B [('arc', '18', '1'), ('prefix', '20', '1'), ('arc_nodp', '18', '1'), ('arc_pair', '11', '1')]
+5 corr 10 brute 1 900 B&B [('arc', '28', '1'), ('prefix', '36', '1'), ('arc_nodp', '28', '1'), ('arc_pair', '23', '1')]
+6 free 10 brute 1 9864101 B&B [('arc', '67', '1'), ('prefix', '70', '1'), ('arc_nodp', '69', '1'), ('arc_pair', '41', '1')]
+7 tight 10 brute 1 8623477 B&B [('arc', '1959', '1'), ('prefix', '901', '1'), ('arc_nodp', '1979', '1'), ('arc_pair', '628', '1')]
+8 window 11 brute 1 10673 B&B [('arc', '525', '1'), ('prefix', '519', '1'), ('arc_nodp', '527', '1'), ('arc_pair', '402', '1')]
+9 dense 11 brute 1 1191 B&B [('arc', '204', '1'), ('prefix', '205', '1'), ('arc_nodp', '204', '1'), ('arc_pair', '166', '1')]
+10 flat 11 brute 1 50091 B&B [('arc', '474', '1'), ('prefix', '158', '1'), ('arc_nodp', '474', '1'), ('arc_pair', '197', '1')]
+11 corr 11 brute 1 47395 B&B [('arc', '484', '1'), ('prefix', '347', '1'), ('arc_nodp', '488', '1'), ('arc_pair', '274', '1')]
+12 free 10 brute 1 9864101 B&B [('arc', '145', '1'), ('prefix', '250', '1'), ('arc_nodp', '145', '1'), ('arc_pair', '99', '1')]
+13 tight 10 brute 1 6812301 B&B [('arc', '30', '1'), ('prefix', '34', '1'), ('arc_nodp', '30', '1'), ('arc_pair', '15', '1')]
+14 window 12 brute 1 97836 B&B [('arc', '1035', '1'), ('prefix', '1612', '1'), ('arc_nodp', '1044', '1'), ('arc_pair', '531', '1')]
+15 dense 12 brute 1 7959 B&B [('arc', '197', '1'), ('prefix', '238', '1'), ('arc_nodp', '197', '1'), ('arc_pair', '164', '1')]
+16 flat 12 brute 1 179153 B&B [('arc', '140', '1'), ('prefix', '134', '1'), ('arc_nodp', '140', '1'), ('arc_pair', '166', '1')]
+17 corr 12 brute 1 18133 B&B [('arc', '321', '1'), ('prefix', '142', '1'), ('arc_nodp', '321', '1'), ('arc_pair', '263', '1')]
+18 free 9 brute 1 986410 B&B [('arc', '217', '1'), ('prefix', '147', '1'), ('arc_nodp', '217', '1'), ('arc_pair', '189', '1')]
+19 tight 9 brute 1 679550 B&B [('arc', '231', '1'), ('prefix', '175', '1'), ('arc_nodp', '231', '1'), ('arc_pair', '152', '1')]
+20 window 13 brute 1 334540 B&B [('arc', '2053', '1'), ('prefix', '1232', '1'), ('arc_nodp', '2061', '1'), ('arc_pair', '1148', '1')]
+21 dense 13 brute 1 8906 B&B [('arc', '191', '1'), ('prefix', '112', '1'), ('arc_nodp', '191', '1'), ('arc_pair', '80', '1')]
+22 flat 13 brute 1 229273 B&B [('arc', '149', '1'), ('prefix', '152', '1'), ('arc_nodp', '149', '1'), ('arc_pair', '87', '1')]
+23 corr 13 brute 1 83750 B&B [('arc', '436', '1'), ('prefix', '405', '1'), ('arc_nodp', '436', '1'), ('arc_pair', '612', '1')]
+arc completed 24 / 24 nodes 11774 max 2053 slot_tightened 3184 time 0.180243664
+prefix completed 24 / 24 nodes 8412 max 1612 slot_tightened 0 time 0.100090741
+arc_nodp completed 24 / 24 nodes 11823 max 2061 slot_tightened 0 time 0.172912534
+arc_pair completed 24 / 24 nodes 7283 max 1276 slot_tightened 1800 time 0.213132394

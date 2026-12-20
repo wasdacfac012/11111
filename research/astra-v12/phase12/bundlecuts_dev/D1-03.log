@@ -1,0 +1,2 @@
+smooth 0.005 24 loss=539.395 elapsed=0.352972
+mode=1 unit=30.980653499 root_primal=30.980653499 best_primal=30.980653499 cycles_start=8 cycles_min=8 conflicts_pair_start=616 conflicts_pair_min=521 conflicts_path_start=460 conflicts_path_min=456 root_bound=39.5991660246 best_bound=39.5776526938 bundles=7 accepted=7 oracles=49 zero_slope=1 avg_loose=458.326530612 pair_cuts=4604 dag_cuts=379 hall_cuts=0 path_cuts=101 cycle_cuts=91 root_time=0.5213861 sec=1.470903743 valid=30/30

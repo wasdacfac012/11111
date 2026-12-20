@@ -1,0 +1,3 @@
+smooth 0.024 34 loss=9.31931e-09 elapsed=0.000794582
+smooth 0.005 0 loss=7.22755e-14 elapsed=0.000803895
+smooth 0.001 0 loss=7.22755e-14 elapsed=0.000812709

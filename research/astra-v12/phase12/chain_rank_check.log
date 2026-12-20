@@ -1,0 +1,9 @@
+PASS 40 elapsed 0.8731353282928467
+PASS 80 elapsed 1.7390847206115723
+PASS 120 elapsed 2.558748722076416
+PASS 160 elapsed 3.3876545429229736
+PASS 200 elapsed 3.9081244468688965
+PASS 240 elapsed 4.7753190994262695
+PASS 280 elapsed 5.665618181228638
+PASS 320 elapsed 6.530323505401611
+PASS 322 {'perm': Decimal('2126672'), 'valid': Decimal('696562'), 'budget_feasible': Decimal('338909'), 'slot_checks': Decimal('5465337'), 'arc_checks': Decimal('6161899'), 'slot_strict': Decimal('2270613'), 'arc_strict': Decimal('2641977'), 'exact_prefix': Decimal('11627236'), 'earlier_prefix': Decimal('9537550'), 'sumE': Decimal('484609403740320'), 'sumRankInterval': Decimal('484923837161161'), 'sumRankExact': Decimal('1400731015017453'), 'sumTrue': Decimal('1904482062928602')} elapsed 6.539612054824829

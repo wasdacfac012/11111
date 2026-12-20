@@ -1,0 +1,2 @@
+root n=298 smith=1267086451074 cap=1269998215739 locked_bound=1830684570357 evidence=1 evidence_bound=1551529582803 support_blocks=1 support_arcs=90 locks=286
+structural n=298 smith=1267086451074 cap=1269998215739 locked_bound=1301333866791 evidence=1 evidence_bound=1270016626422 support_blocks=2 support_arcs=6 locks=221

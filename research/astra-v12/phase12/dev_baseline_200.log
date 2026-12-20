@@ -1,0 +1,69 @@
+round 1 D1-01 [('baseline', 'free', 'OK', 45.0659154952)]
+round 1 D1-02 [('baseline', 'flat', 'OK', 45.285926685)]
+round 1 D1-03 [('baseline', 'lattice', 'OK', 34.0337116975)]
+round 1 D1-04 [('baseline', 'v10repo', 'OK', 31.1270095934)]
+round 1 D1-05 [('baseline', 'tight', 'OK', 27.7327902281)]
+round 1 D1-07 [('baseline', 'flat', 'OK', 35.928977661)]
+round 1 D1-11 [('baseline', 'free', 'OK', 46.3998239)]
+round 1 D1-12 [('baseline', 'tight', 'OK', 28.1585995229)]
+round 1 D1-13 [('baseline', 'lattice', 'OK', 26.1006650275)]
+round 1 D1-15 [('baseline', 'flat', 'OK', 45.2662917575)]
+round 1 D1-20 [('baseline', 'v10repo', 'OK', 32.0370553009)]
+round 1 D1-24 [('baseline', 'free', 'OK', 46.4454652262)]
+round 1 D2-01 [('baseline', 'v10repo', 'OK', 45.0066441542)]
+round 1 D2-03 [('baseline', 'v10repo', 'OK', 33.5391458396)]
+round 1 D2-04 [('baseline', 'v10repo', 'OK', 33.172009994)]
+round 1 D2-05 [('baseline', 'v10repo', 'OK', 30.4108624803)]
+round 1 D2-08 [('baseline', 'v10repo', 'OK', 37.9415817434)]
+round 1 D2-10 [('baseline', 'v10repo', 'OK', 31.3821944151)]
+round 1 D2-12 [('baseline', 'v10repo', 'OK', 27.8322737439)]
+round 1 D2-13 [('baseline', 'v10repo', 'OK', 26.6018972406)]
+round 1 D2-20 [('baseline', 'v10repo', 'OK', 28.3981230903)]
+round 1 D2-23 [('baseline', 'v10repo', 'OK', 28.812218688)]
+round 1 D2-25 [('baseline', 'v10repo', 'OK', 28.1804721678)]
+round 1 DS-01 [('baseline', 'free', 'OK', 65.6773153515)]
+round 1 DS-02 [('baseline', 'flat', 'OK', 31.5617466396)]
+round 1 DS-03 [('baseline', 'v10repo', 'OK', 36.6286638433)]
+round 1 DS-04 [('baseline', 'v10repo', 'OK', 41.9755693724)]
+round 1 DS-05 [('baseline', 'tight', 'OK', 28.4416134748)]
+round 1 DS-06 [('baseline', 'lattice', 'OK', 29.8916078167)]
+round 1 DS-07 [('baseline', 'v10repo', 'OK', 31.1005106202)]
+round 1 DS-08 [('baseline', 'v10repo', 'OK', 29.8625303122)]
+round 1 DS-09 [('baseline', 'v10repo', 'OK', 28.8508997233)]
+round 1 DS-10 [('baseline', 'v10repo', 'OK', 36.8547054182)]
+round 1 DS-11 [('baseline', 'v10repo', 'OK', 0.0)]
+round 1 DS-12 [('baseline', 'free', 'OK', 59.2265756891)]
+{
+  "development": {
+    "cases": 35,
+    "runs": 35,
+    "by_solver": {
+      "baseline": {
+        "total": 1214.9313939137,
+        "folded25": 867.8081385097857,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 1.9923587160001262,
+        "avg_cpu": 1.606151457142857,
+        "max_rss": 104632
+      }
+    }
+  },
+  "ALL": {
+    "cases": 35,
+    "runs": 35,
+    "by_solver": {
+      "baseline": {
+        "total": 1214.9313939137,
+        "folded25": 867.8081385097857,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 1.9923587160001262,
+        "avg_cpu": 1.606151457142857,
+        "max_rss": 104632
+      }
+    }
+  }
+}

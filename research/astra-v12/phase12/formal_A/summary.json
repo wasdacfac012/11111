@@ -1,0 +1,92 @@
+{
+  "blind-ordinary": {
+    "cases": 25,
+    "runs": 100,
+    "by_solver": {
+      "baseline": {
+        "total": 911.308743506,
+        "folded25": 911.308743506,
+        "status": {
+          "OK": 50
+        },
+        "max_wall": 4.113499739999952,
+        "avg_cpu": 3.6920533,
+        "max_rss": 129648
+      },
+      "candidate": {
+        "total": 849.81029443995,
+        "folded25": 849.81029443995,
+        "status": {
+          "OK": 50
+        },
+        "max_wall": 4.016827665000164,
+        "avg_cpu": 3.83078892,
+        "max_rss": 58884
+      }
+    },
+    "delta": -61.49844906604999,
+    "wins": 0,
+    "ties": 1,
+    "losses": 24
+  },
+  "blind-stress": {
+    "cases": 12,
+    "runs": 48,
+    "by_solver": {
+      "baseline": {
+        "total": 419.3896707905,
+        "folded25": 873.7284808135418,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.1161531649995595,
+        "avg_cpu": 2.410451875,
+        "max_rss": 118956
+      },
+      "candidate": {
+        "total": 396.05383824575,
+        "folded25": 825.1121630119792,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.0157878099998925,
+        "avg_cpu": 3.047798333333333,
+        "max_rss": 77484
+      }
+    },
+    "delta": -23.335832544749998,
+    "wins": 0,
+    "ties": 3,
+    "losses": 9
+  },
+  "ALL": {
+    "cases": 37,
+    "runs": 148,
+    "by_solver": {
+      "baseline": {
+        "total": 1330.6984142965,
+        "folded25": 899.1205502003378,
+        "status": {
+          "OK": 74
+        },
+        "max_wall": 4.1161531649995595,
+        "avg_cpu": 3.2763987837837836,
+        "max_rss": 129648
+      },
+      "candidate": {
+        "total": 1245.8641326857,
+        "folded25": 841.8000896525,
+        "status": {
+          "OK": 74
+        },
+        "max_wall": 4.016827665000164,
+        "avg_cpu": 3.5768460270270266,
+        "max_rss": 77484
+      }
+    },
+    "delta": -84.83428161079999,
+    "wins": 0,
+    "ties": 4,
+    "losses": 33
+  }
+}

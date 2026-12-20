@@ -1,0 +1,1 @@
+mode=0 iterations=38 unit=41.7866762952 root_primal=42.188934211 best_primal=42.4419039335 cycles_start=7 cycles_min=7 cycles_end=7 bad_start=0 bad_min=0 bad_end=0 connected=0 clean=0 longest_start=231 longest_max=231 added_cycles=0 added_paths=0 avg_loose=0 root_bound=46.8600731676 best_bound=46.8600731676 root_time=0.554681557 sec=0.929179217 valid=918/918

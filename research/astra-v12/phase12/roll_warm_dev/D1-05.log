@@ -1,0 +1,4 @@
+smooth 0.024 60 loss=489.722 elapsed=0.173477
+smooth 0.005 60 loss=450.718 elapsed=0.255349
+smooth 0.001 60 loss=443.78 elapsed=0.337643
+rollout start=27.73279022809 final=27.73279022809 rootUB=28.4765858596 tested=1250 accept=0 prefixes=320 rebuilds=0 sec=0.967803072

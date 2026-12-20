@@ -1,0 +1,97 @@
+round 1 D1-01 [('candidate', 'candidate', 'OK', 45.144188442), ('baseline', 'free', 'OK', 45.144188442)]
+round 1 D1-02 [('candidate', 'candidate', 'OK', 45.2896442854), ('baseline', 'flat', 'OK', 45.2896442854)]
+round 1 D1-03 [('baseline', 'lattice', 'OK', 34.0689306136), ('candidate', 'candidate', 'OK', 34.0485539529)]
+round 1 D1-04 [('candidate', 'candidate', 'OK', 31.1375050737), ('baseline', 'v10repo', 'OK', 31.1626494759)]
+round 1 D1-05 [('baseline', 'tight', 'OK', 27.733000876), ('candidate', 'candidate', 'OK', 27.733000876)]
+round 1 D1-07 [('candidate', 'candidate', 'OK', 35.932993664), ('baseline', 'flat', 'OK', 35.9339909246)]
+round 1 D1-11 [('baseline', 'free', 'OK', 46.3998239), ('candidate', 'candidate', 'OK', 46.3998239)]
+round 1 D1-12 [('baseline', 'tight', 'OK', 28.1632483485), ('candidate', 'candidate', 'OK', 28.1530288748)]
+round 1 D1-13 [('candidate', 'candidate', 'OK', 26.1264497549), ('baseline', 'lattice', 'OK', 26.1195930317)]
+round 1 D1-15 [('baseline', 'flat', 'OK', 45.2773980129), ('candidate', 'candidate', 'OK', 45.2773980129)]
+round 1 D1-20 [('candidate', 'candidate', 'OK', 32.0370553009), ('baseline', 'v10repo', 'OK', 32.0370553009)]
+round 1 D1-24 [('baseline', 'free', 'OK', 46.4454652262), ('candidate', 'candidate', 'OK', 46.4454652262)]
+round 1 D2-01 [('candidate', 'candidate', 'OK', 45.0534511678), ('baseline', 'v10repo', 'OK', 45.0400631119)]
+round 1 D2-03 [('baseline', 'v10repo', 'OK', 33.5335905176), ('candidate', 'candidate', 'OK', 33.5406220736)]
+round 1 D2-04 [('baseline', 'v10repo', 'OK', 33.2291049917), ('candidate', 'candidate', 'OK', 33.2055818599)]
+round 1 D2-05 [('baseline', 'v10repo', 'OK', 30.4365411818), ('candidate', 'candidate', 'OK', 30.4230308385)]
+round 1 D2-08 [('candidate', 'candidate', 'OK', 37.9550331528), ('baseline', 'v10repo', 'OK', 37.9415817434)]
+round 1 D2-10 [('candidate', 'candidate', 'OK', 31.44297302), ('baseline', 'v10repo', 'OK', 31.3410241872)]
+round 1 D2-12 [('candidate', 'candidate', 'OK', 27.8318410823), ('baseline', 'v10repo', 'OK', 27.8341235057)]
+round 1 D2-13 [('candidate', 'candidate', 'OK', 26.6071292447), ('baseline', 'v10repo', 'OK', 26.607925372)]
+round 1 D2-20 [('baseline', 'v10repo', 'OK', 28.3981230903), ('candidate', 'candidate', 'OK', 28.3981230903)]
+round 1 D2-23 [('baseline', 'v10repo', 'OK', 28.767594151), ('candidate', 'candidate', 'OK', 28.8260791679)]
+round 1 D2-25 [('baseline', 'v10repo', 'OK', 28.1530858051), ('candidate', 'candidate', 'OK', 28.1741913899)]
+round 1 DS-01 [('candidate', 'candidate', 'OK', 65.7798046923), ('baseline', 'free', 'OK', 65.7492041761)]
+round 1 DS-02 [('baseline', 'flat', 'OK', 31.6740943562), ('candidate', 'candidate', 'OK', 31.6766189032)]
+round 1 DS-03 [('candidate', 'candidate', 'OK', 36.7419425531), ('baseline', 'v10repo', 'OK', 36.6808145403)]
+round 1 DS-04 [('candidate', 'candidate', 'OK', 41.9956006078), ('baseline', 'v10repo', 'OK', 42.0433552858)]
+round 1 DS-05 [('candidate', 'candidate', 'OK', 29.9366053348), ('baseline', 'tight', 'OK', 29.7256213679)]
+round 1 DS-06 [('candidate', 'candidate', 'OK', 29.8939488488), ('baseline', 'lattice', 'OK', 29.935460465)]
+round 1 DS-07 [('baseline', 'v10repo', 'OK', 31.1005106202), ('candidate', 'candidate', 'OK', 31.1005106202)]
+round 1 DS-08 [('baseline', 'v10repo', 'OK', 29.8722565087), ('candidate', 'candidate', 'OK', 29.8725629242)]
+round 1 DS-09 [('baseline', 'v10repo', 'OK', 28.8508997233), ('candidate', 'candidate', 'OK', 28.8508997233)]
+round 1 DS-10 [('baseline', 'v10repo', 'OK', 36.8547054182), ('candidate', 'candidate', 'OK', 36.8547054182)]
+round 1 DS-11 [('candidate', 'candidate', 'OK', 0.0), ('baseline', 'v10repo', 'OK', 0.0)]
+round 1 DS-12 [('candidate', 'candidate', 'OK', 59.2265756891), ('baseline', 'free', 'OK', 59.2265756891)]
+{
+  "development": {
+    "cases": 35,
+    "runs": 70,
+    "by_solver": {
+      "baseline": {
+        "total": 1216.7712442462,
+        "folded25": 869.1223173187143,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 4.113027452000097,
+        "avg_cpu": 3.289741314285714,
+        "max_rss": 124808
+      },
+      "candidate": {
+        "total": 1217.1129387664,
+        "folded25": 869.3663848331429,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 4.032340441000088,
+        "avg_cpu": 3.8544298,
+        "max_rss": 108128
+      }
+    },
+    "delta": 0.3416945202000221,
+    "wins": 12,
+    "ties": 13,
+    "losses": 10
+  },
+  "ALL": {
+    "cases": 35,
+    "runs": 70,
+    "by_solver": {
+      "baseline": {
+        "total": 1216.7712442462,
+        "folded25": 869.1223173187143,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 4.113027452000097,
+        "avg_cpu": 3.289741314285714,
+        "max_rss": 124808
+      },
+      "candidate": {
+        "total": 1217.1129387664,
+        "folded25": 869.3663848331429,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 4.032340441000088,
+        "avg_cpu": 3.8544298,
+        "max_rss": 108128
+      }
+    },
+    "delta": 0.3416945202000221,
+    "wins": 12,
+    "ties": 13,
+    "losses": 10
+  }
+}

@@ -1,0 +1,11 @@
+D1-01,0,points: 45.0771557903,initial=17.2891451346 final=17.2891451346 scanned=308493 geometry=308493 changed=291168 multi=0 pairs=3 sec=0.129647809
+D1-02,0,points: 45.2259125066,initial=17.2008819506 final=17.2008819506 scanned=0 geometry=0 changed=0 multi=0 pairs=0 sec=0.049557453
+D1-03,0,points: 34.0199781584,initial=17.0605782208 final=17.0605782208 scanned=355023 geometry=355023 changed=351134 multi=0 pairs=3 sec=0.140087089
+D1-04,0,points: 31.0959598491,initial=16.8412127238 final=16.8412127238 scanned=271575 geometry=133047 changed=128530 multi=0 pairs=3 sec=0.123989861
+D1-05,0,points: 27.7327902281,initial=16.4477475569 final=16.4477475569 scanned=0 geometry=0 changed=0 multi=0 pairs=0 sec=0.03522227
+D1-07,0,points: 35.9228212716,initial=17.1233480235 final=17.1233480235 scanned=347763 geometry=115787 changed=85159 multi=0 pairs=3 sec=0.127368584
+D1-12,0,points: 28.1516117380,initial=16.3790785296 final=16.3790785296 scanned=133653 geometry=133653 changed=93396 multi=0 pairs=3 sec=0.070696088
+D1-13,0,points: 26.1211926284,initial=16.7203220972 final=16.7203220972 scanned=296370 geometry=296370 changed=289931 multi=0 pairs=3 sec=0.136319737
+D2-01,0,points: 45.0172100229,initial=16.8049633927 final=16.8049633927 scanned=133653 geometry=50941 changed=47474 multi=0 pairs=3 sec=0.041396768
+D2-03,0,points: 33.5097840082,initial=16.8148574718 final=16.8148574718 scanned=234630 geometry=30095 changed=26832 multi=0 pairs=3 sec=0.070569058
+D2-05,0,points: 30.4559300141,initial=16.7117861019 final=16.7117861019 scanned=232263 geometry=184970 changed=180575 multi=0 pairs=3 sec=0.071262482

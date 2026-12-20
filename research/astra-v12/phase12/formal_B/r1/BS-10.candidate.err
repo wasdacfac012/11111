@@ -1,0 +1,4 @@
+stage_wrapper branch=pareto_anytime seedscore=33.262629773543 final=33.262629773543 wall=0.007038047000
+classifier ret=0 killed=0 wall=0.003317923000 cpu=0.001553000000 rss=1792
+first ret=0 killed=0 wall=0.001756187000 cpu=0.001418000000 rss=2048
+second ret=0 killed=0 wall=0.001621375000 cpu=0.001488000000 rss=2112 lastlog=[{"proof":"GLOBAL_OPTIMUM","complete":true,"global_exact":true,"incumbent":true,"score_lo":33.262629773543132,"global_upper":33.262629773543194,"raw_lo":"29999165945129316240464","raw_upper":"29999165945129372131872","raw_scale":72057594037927936,"normalizer":1251621,"score_approx":33.262629773543161,"time":0.000234231,"peak_kib":1984,"budget_states":22,"oracle_interrupted":false,"expanded_states":25,"expanded_labels":18,"added_labels":18,"peak_labels":6,"peak_states":9,"pair_deletes":2,"affine_deletes":1,"union_deletes":0,"upper_deletes":10,"budget_deletes":4,"complete_paths":1,"guided_nodes":0,"guided_completions":0}]

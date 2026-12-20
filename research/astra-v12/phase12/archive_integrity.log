@@ -1,0 +1,14 @@
+freeze A: 12 sources, 8 binaries, script hashes, local include closure OK
+freeze B: 12 sources, 10 binaries, script hashes, local include closure OK
+dev: 35 unique cases, input and witness hashes OK
+historical: 28 unique cases, input and witness hashes OK
+blind: 37 unique cases, input and witness hashes OK
+formal_A: 148 run records, stdout+stderr present, stdout hashes, order, seeds, per-case means & failure rule OK; {'OK': 148}
+formal_B: 148 run records, stdout+stderr present, stdout hashes, order, seeds, per-case means & failure rule OK; {'OK': 148}
+historical_A: 112 run records, stdout+stderr present, stdout hashes, order, seeds, per-case means & failure rule OK; {'OK': 112}
+formal_bounds: 37 recorded certificates, upper>=recorded feasible scores (static numeric check only)
+baseline_jizhun_M04.cpp: original git blob hash OK
+baseline_Astra_V10.cpp: original git blob hash OK
+baseline_Astra_V47_reference.cpp: original git blob hash OK
+original ZIP: 9 old files byte-identical
+PASS: static handoff integrity. This is not rerunning solvers or mathematical certificate proofs.

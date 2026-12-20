@@ -1,0 +1,33 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "mixed",
+      "command": []
+    }
+  },
+  "workers": 2,
+  "cpus": [
+    0,
+    1
+  ],
+  "rounds": 1,
+  "internal": 0.6,
+  "external": 1.0,
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "data": "/workspace/scratch/ccb9fc102510/phase12/dev",
+  "manifest_sha": "eceeee15c5bb36950623b22027cf043f33589b11c995acf643780245083b26e9",
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase12/bin/classify": "9bc0f903d229eaa0af47261fbe8902a874e8c19c5ede88afbd1406730b5e8b38",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/flat": "5dff9fe44bebd2e87efb7ba03b028cf1bc84c9ddf48b93b01758745c4c7403d3",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/free": "c686b71404886853764dae4f677cce41c12c1fc842e631b4a5278bd00ff58f70",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/lattice": "ab5cee3cd98f35b0b5d64c1d1ab50fa849ff3f7bafad8a37504b723bbbd35b5b",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/m04": "a2ac3d9481c6265ec00e16cc5837c3f61f6701e5841617c8bf23b53fbba62103",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/tight": "48a62428d18a4f77d33572ba76e5eb91f676bfbe22c8cda694007161b1bb46da"
+  },
+  "selection": "D1-02,D1-11,D1-20,DS-12",
+  "freeze": null
+}

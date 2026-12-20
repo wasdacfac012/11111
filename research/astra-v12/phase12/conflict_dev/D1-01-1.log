@@ -1,0 +1,1 @@
+mode=1 unit=41.7866762952 root=42.188934211 first_repair=42.188934211 best=42.188934211 repeats=656 pair_conflicts=2 pair_del=1312 cycle_del=3280 path_del=0 dag_del=0 hall_del=0 merge_del=0 bill_del=0 retained_min=445 retained_max=445 good_pack=656 valid=5302/5302 root_time=0.475883555 sec=1.220564965

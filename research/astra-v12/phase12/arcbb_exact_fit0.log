@@ -1,0 +1,12 @@
+pass 14 elapsed 0.12405967712402344
+pass 28 elapsed 0.24319887161254883
+pass 42 elapsed 0.3474404811859131
+pass 56 elapsed 0.45740842819213867
+pass 70 elapsed 0.5614795684814453
+pass 84 elapsed 0.6964387893676758
+pass 98 elapsed 0.8034365177154541
+pass 112 elapsed 0.9224095344543457
+arc cases 112 total_nodes 1549 max_nodes 170 median_nodes 8.5 slot_tightened 40 budget_pruned 33 max_cert_width 2 PASS
+prefix cases 112 total_nodes 1887 max_nodes 217 median_nodes 8.0 slot_tightened 0 budget_pruned 47 max_cert_width 2 PASS
+arc_nodp cases 112 total_nodes 1549 max_nodes 170 median_nodes 8.5 slot_tightened 0 budget_pruned 33 max_cert_width 2 PASS
+csv /workspace/scratch/ccb9fc102510/phase12/arcbb_exact_fit0.csv elapsed 0.9252662658691406

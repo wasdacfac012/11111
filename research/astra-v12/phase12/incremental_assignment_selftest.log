@@ -1,0 +1,2 @@
+small_instances=1500 feasible=1335 infeasible=165 medium_instances=350 conditional_cases=85216 row_reopt_cases=10586 status=PASS
+benchmark_n=500 root_seconds=0.017260 incremental_path_seconds=0.058967

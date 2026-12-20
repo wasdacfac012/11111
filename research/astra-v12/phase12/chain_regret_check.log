@@ -1,0 +1,1 @@
+PASS cases=560 permutations=3698560 valid=221664 feasible=119260 dp_cells=10017 transitions=9968 task_steps=1717094 real_edges=1938758 rounding_checks=1329984 root_matches=3360 range_rejects=0

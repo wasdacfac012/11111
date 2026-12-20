@@ -1,0 +1,1 @@
+nonlinear envelope seed=202612200501 cases=2000 feasible abstract points=22809 checked=22809 interval improvement=359 average points=0.119977 multi-cut improvement=596 average additional points=0.0681461

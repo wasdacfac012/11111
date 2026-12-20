@@ -1,0 +1,2 @@
+smooth 0.005 24 loss=262.694 elapsed=0.0820343
+mode=1 unit=28.1613658161 root=28.1746803876 first_repair=28.1746803876 best=28.2776176375 repeats=8 pair_conflicts=93 pair_del=570 cycle_del=39 path_del=317 dag_del=86 hall_del=365 merge_del=566 bill_del=0 retained_min=106 retained_max=238 good_pack=2 valid=41/41 root_time=0.135437801 sec=1.22137278

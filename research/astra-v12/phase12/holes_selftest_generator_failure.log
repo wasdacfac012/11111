@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ccb9fc102510/phase12/holes_selftest.py", line 73, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase12/holes_selftest.py", line 61, in main
+    legal,best=oracle(p,w,h);assert legal>0
+                                    ^^^^^^^
+AssertionError

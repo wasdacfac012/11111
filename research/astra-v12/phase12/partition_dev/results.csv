@@ -1,0 +1,12 @@
+D1-02,0,points: 38.7664778122,initial=17.0467676418 final=17.0467676418 trees=4 cuts=1160 exact=36 repairs=1124 splits=252 sec=0.27374841
+D1-01,0,points: 41.9227607835,initial=17.2165984361 final=17.2165984361 trees=4 cuts=816 exact=0 repairs=816 splits=272 sec=1.244637116
+D1-04,0,points: 26.8681974653,initial=16.6950781583 final=16.6950781583 trees=4 cuts=1241 exact=107 repairs=1134 splits=252 sec=0.737053395
+D1-05,0,points: 25.8580637722,initial=16.0048805035 final=16.3777545781 trees=4 cuts=932 exact=3 repairs=929 splits=252 sec=0.984892313
+D1-03,0,points: 29.6537593681,initial=16.9232191848 final=16.9232191848 trees=4 cuts=1303 exact=4 repairs=1299 splits=404 sec=2.825302132
+D1-07,0,points: 30.3153124197,initial=16.9536281852 final=16.9536281852 trees=4 cuts=1604 exact=52 repairs=1552 splits=384 sec=0.305377504
+D1-12,0,points: 26.1511608594,initial=16.1081086373 final=16.3053675032 trees=4 cuts=930 exact=3 repairs=927 splits=252 sec=0.711304189
+D2-01,0,points: 40.5769744287,initial=16.7011193045 final=16.7011193045 trees=4 cuts=1026 exact=9 repairs=1017 splits=252 sec=1.005559761
+D2-03,0,points: 28.0024009831,initial=16.5719589014 final=16.6353102716 trees=4 cuts=1327 exact=95 repairs=1232 splits=252 sec=0.74942376
+D1-13,0,points: 22.0281571758,initial=16.5498966409 final=16.5498966409 trees=4 cuts=808 exact=0 repairs=808 splits=252 sec=2.929464635
+DS-11,0,points: 0.0000000000,initial=-1e+90 final=-1e+90 trees=4 cuts=12 exact=0 repairs=12 splits=4 sec=0.001523402
+D2-05,0,points: 26.4003190265,initial=16.5427140778 final=16.5688814751 trees=4 cuts=1213 exact=31 repairs=1182 splits=252 sec=1.096931076

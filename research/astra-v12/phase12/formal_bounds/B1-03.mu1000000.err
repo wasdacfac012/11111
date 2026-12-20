@@ -1,0 +1,5 @@
+plain=157.646 time=0.216689 slot=0.0640146 arc=459.316
+smooth 0.024 60 loss=517.869 elapsed=0.386311
+smooth 0.005 60 loss=453.903 elapsed=0.531686
+smooth 0.001 60 loss=443.434 elapsed=0.659
+smooth 0.0002 60 loss=441.807 elapsed=0.859137

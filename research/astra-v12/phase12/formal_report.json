@@ -1,0 +1,176 @@
+{
+  "A": {
+    "blind-ordinary": {
+      "cases": 25,
+      "baseline_r1": 911.2071667566,
+      "baseline_r2": 911.4103202554,
+      "baseline_mean": 911.308743506,
+      "candidate_r1": 849.7558938527,
+      "candidate_r2": 849.8646950272,
+      "candidate_mean": 849.81029443995,
+      "delta": -61.49844906605006,
+      "delta_r1": -61.451272903900076,
+      "delta_r2": -61.54562522820004,
+      "win": 0,
+      "tie": 1,
+      "loss": 24
+    },
+    "blind-stress": {
+      "cases": 12,
+      "baseline_r1": 419.3393115076,
+      "baseline_r2": 419.4400300734,
+      "baseline_mean": 419.3896707905,
+      "candidate_r1": 396.1489458352,
+      "candidate_r2": 395.9587306563,
+      "candidate_mean": 396.05383824575,
+      "delta": -23.33583254475002,
+      "delta_r1": -23.19036567239999,
+      "delta_r2": -23.48129941709999,
+      "win": 0,
+      "tie": 3,
+      "loss": 9
+    },
+    "ALL": {
+      "cases": 37,
+      "baseline_r1": 1330.5464782642,
+      "baseline_r2": 1330.8503503288,
+      "baseline_mean": 1330.6984142965,
+      "candidate_r1": 1245.9048396879,
+      "candidate_r2": 1245.8234256835,
+      "candidate_mean": 1245.8641326857,
+      "delta": -84.83428161079996,
+      "delta_r1": -84.64163857630001,
+      "delta_r2": -85.02692464529991,
+      "win": 0,
+      "tie": 4,
+      "loss": 33
+    },
+    "branches": {
+      "flat": {
+        "cases": 6,
+        "total_delta": -17.81678785475,
+        "wins": 0,
+        "losses": 6
+      },
+      "free": {
+        "cases": 8,
+        "total_delta": -19.3863625767,
+        "wins": 0,
+        "losses": 8
+      },
+      "lattice": {
+        "cases": 6,
+        "total_delta": -19.428188403299988,
+        "wins": 0,
+        "losses": 6
+      },
+      "tight": {
+        "cases": 5,
+        "total_delta": -9.891266109499995,
+        "wins": 0,
+        "losses": 5
+      },
+      "v10repo": {
+        "cases": 12,
+        "total_delta": -18.311676666550007,
+        "wins": 0,
+        "losses": 8
+      }
+    }
+  },
+  "B": {
+    "blind-ordinary": {
+      "cases": 25,
+      "baseline_r1": 911.2020187938,
+      "baseline_r2": 911.2331763118,
+      "baseline_mean": 911.2175975528,
+      "candidate_r1": 911.1718956862,
+      "candidate_r2": 911.3182656532,
+      "candidate_mean": 911.2450806697,
+      "delta": 0.027483116899929882,
+      "delta_r1": -0.03012310760004766,
+      "delta_r2": 0.08508934140002111,
+      "win": 3,
+      "tie": 12,
+      "loss": 10
+    },
+    "blind-stress": {
+      "cases": 12,
+      "baseline_r1": 418.9113223621,
+      "baseline_r2": 419.1706867681,
+      "baseline_mean": 419.0410045651,
+      "candidate_r1": 418.5911754272,
+      "candidate_r2": 418.7242454325,
+      "candidate_mean": 418.65771042985,
+      "delta": -0.38329413525002565,
+      "delta_r1": -0.3201469348999808,
+      "delta_r2": -0.4464413355999568,
+      "win": 3,
+      "tie": 7,
+      "loss": 2
+    },
+    "ALL": {
+      "cases": 37,
+      "baseline_r1": 1330.1133411559001,
+      "baseline_r2": 1330.4038630799,
+      "baseline_mean": 1330.2586021179,
+      "candidate_r1": 1329.7630711134,
+      "candidate_r2": 1330.0425110857,
+      "candidate_mean": 1329.90279109955,
+      "delta": -0.3558110183498684,
+      "delta_r1": -0.35027004250014215,
+      "delta_r2": -0.3613519942000494,
+      "win": 6,
+      "tie": 19,
+      "loss": 12
+    },
+    "branches": {
+      "flat": {
+        "cases": 6,
+        "total_delta": -0.02176321719999663,
+        "wins": 0,
+        "losses": 2
+      },
+      "free": {
+        "cases": 8,
+        "total_delta": 0.01641680430000747,
+        "wins": 1,
+        "losses": 0
+      },
+      "lattice": {
+        "cases": 6,
+        "total_delta": -0.0032560866000110877,
+        "wins": 2,
+        "losses": 4
+      },
+      "tight": {
+        "cases": 5,
+        "total_delta": -0.4202720869999972,
+        "wins": 0,
+        "losses": 3
+      },
+      "v10repo": {
+        "cases": 12,
+        "total_delta": 0.0730635681499976,
+        "wins": 3,
+        "losses": 3
+      }
+    },
+    "small_proofs": {
+      "GLOBAL_OPTIMUM": 8
+    },
+    "child_status": {
+      "first": {
+        "ret0_killed0": 18
+      },
+      "second": {
+        "ret0_killed0": 18
+      }
+    }
+  },
+  "baseline_retest_noise": {
+    "blind-ordinary": -0.09114595319999808,
+    "blind-stress": -0.34866622539999526,
+    "ALL": -0.4398121786000502
+  }
+}

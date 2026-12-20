@@ -1,0 +1,62 @@
+{
+  "development": {
+    "cases": 5,
+    "runs": 10,
+    "by_solver": {
+      "baseline": {
+        "total": 142.8868488844,
+        "folded25": 714.4342444219999,
+        "status": {
+          "OK": 5
+        },
+        "max_wall": 4.0456188200000724,
+        "avg_cpu": 0.8018516,
+        "max_rss": 42368
+      },
+      "candidate": {
+        "total": 142.8868488844,
+        "folded25": 714.4342444219999,
+        "status": {
+          "OK": 5
+        },
+        "max_wall": 4.038512997999987,
+        "avg_cpu": 0.8054311999999999,
+        "max_rss": 42388
+      }
+    },
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 5,
+    "losses": 0
+  },
+  "ALL": {
+    "cases": 5,
+    "runs": 10,
+    "by_solver": {
+      "baseline": {
+        "total": 142.8868488844,
+        "folded25": 714.4342444219999,
+        "status": {
+          "OK": 5
+        },
+        "max_wall": 4.0456188200000724,
+        "avg_cpu": 0.8018516,
+        "max_rss": 42368
+      },
+      "candidate": {
+        "total": 142.8868488844,
+        "folded25": 714.4342444219999,
+        "status": {
+          "OK": 5
+        },
+        "max_wall": 4.038512997999987,
+        "avg_cpu": 0.8054311999999999,
+        "max_rss": 42388
+      }
+    },
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 5,
+    "losses": 0
+  }
+}

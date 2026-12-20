@@ -1,0 +1,1 @@
+hybrid policy=tight-blockdp branch=lattice direct=true class_wall=0.012573 overhead=0.0187223

@@ -1,0 +1,2 @@
+smooth 0.005 24 loss=262.694 elapsed=0.0858924
+mode=4 iterations=45 unit=28.1613658161 root_primal=28.1746803876 best_primal=28.1746803876 cycles_start=18 cycles_min=18 cycles_end=19 bad_start=391 bad_min=386 bad_end=386 connected=0 clean=0 longest_start=232 longest_max=237 added_cycles=45 added_paths=0 avg_loose=2 root_bound=33.0495514660 best_bound=33.0486946576 root_time=0.134508917 sec=0.440493451 valid=117/117

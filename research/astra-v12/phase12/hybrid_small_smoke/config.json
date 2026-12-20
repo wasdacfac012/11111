@@ -1,0 +1,47 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "mixed",
+      "command": []
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase12/bin/stage_wrapper_hybrid",
+        "auto",
+        "{limit}",
+        "{seed}",
+        "small-only",
+        "./phase12/bin/pareto_anytime",
+        "-",
+        "3.25"
+      ]
+    }
+  },
+  "workers": 2,
+  "cpus": [
+    0,
+    1
+  ],
+  "rounds": 1,
+  "internal": 4.12,
+  "external": 4.3,
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "data": "/workspace/scratch/ccb9fc102510/phase12/dev",
+  "manifest_sha": "eceeee15c5bb36950623b22027cf043f33589b11c995acf643780245083b26e9",
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase12/bin/classify": "5ced88586f12ca6425666f489dc2c54b45dc15baa876c7a938b84d96773f78be",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/flat": "5dff9fe44bebd2e87efb7ba03b028cf1bc84c9ddf48b93b01758745c4c7403d3",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/free": "c686b71404886853764dae4f677cce41c12c1fc842e631b4a5278bd00ff58f70",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/lattice": "ab5cee3cd98f35b0b5d64c1d1ab50fa849ff3f7bafad8a37504b723bbbd35b5b",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/stage_wrapper_hybrid": "227df68a8b266f9f6fb82d483cf2747adbd7e153dce86caa9874ede9f41402e1",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/tight": "48a62428d18a4f77d33572ba76e5eb91f676bfbe22c8cda694007161b1bb46da",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/v10repo": "223a9ac23546f8888395176df45c89ac4be11b97c163483af8d82101a89a4fdd"
+  },
+  "selection": "D1-20,DS-09,DS-10,DS-11,D1-01",
+  "freeze": null
+}

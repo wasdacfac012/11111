@@ -1,0 +1,4 @@
+smooth 0.024 60 loss=598.135 elapsed=0.825896
+smooth 0.005 60 loss=521.792 elapsed=1.04839
+smooth 0.001 60 loss=509.44 elapsed=1.26369
+TWOEND best=30.6110970153 root_upper=39.2934878349 bill=6731168471436 built=3 failed=9 nodes=3010 forks=1811 played=9 pruned=84 dropped=5564 elapsed=3.8505348430

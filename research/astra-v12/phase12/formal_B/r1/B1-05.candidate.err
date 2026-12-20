@@ -1,0 +1,4 @@
+stage_wrapper branch=tight seedscore=27.935196454996 final=27.935196454996 wall=4.002120257000
+classifier ret=0 killed=0 wall=0.011136863000 cpu=0.009378000000 rss=1920
+first ret=0 killed=0 wall=2.935119240000 cpu=2.882508000000 rss=100820 lastlog=[Pool 1533 nodes212869 arcs862900 keep2197 passes15 labels0 phase0.148 solve0.101 pre27.92938122 mid27.92938122 post27.93519645]
+second ret=0 killed=0 wall=1.047686860000 cpu=1.021386000000 rss=12812 lastlog=[BlockDP initial=27.935196455 final=27.935196455 improves=0 scalar=87 exact=15 exactComplete=15 labels=48054 states=100471 transitions=552224 insertionRuns=176 insertionImproved=0 insertionStates=694788 matchingEpochs=7 matchingCuts=56 iterations=222 sec=1.042734911]

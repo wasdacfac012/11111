@@ -1,0 +1,34 @@
+{
+  "development": {
+    "cases": 35,
+    "runs": 35,
+    "by_solver": {
+      "baseline": {
+        "total": 1214.9313939137,
+        "folded25": 867.8081385097857,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 1.9923587160001262,
+        "avg_cpu": 1.606151457142857,
+        "max_rss": 104632
+      }
+    }
+  },
+  "ALL": {
+    "cases": 35,
+    "runs": 35,
+    "by_solver": {
+      "baseline": {
+        "total": 1214.9313939137,
+        "folded25": 867.8081385097857,
+        "status": {
+          "OK": 35
+        },
+        "max_wall": 1.9923587160001262,
+        "avg_cpu": 1.606151457142857,
+        "max_rss": 104632
+      }
+    }
+  }
+}

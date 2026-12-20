@@ -1,0 +1,26 @@
+D1-03
+chainrank seed=30.7119461758 final=30.7119461758 plainUB=40.1709734214 rankUB=39.242814383 chains=14 modelTime=1.955637043 firstExact=29.952314695 nodes=6317 completions=15 rollouts=21 sec=4.011101204
+D1-13
+chainrank seed=23.7086340383 final=23.7086340383 plainUB=30.6807499911 rankUB=29.862339918 chains=14 modelTime=1.880547475 firstExact=22.999648491 nodes=7196 completions=19 rollouts=25 sec=4.013049381
+D2-05
+chainrank seed=26.8502367232 final=27.6647923125 plainUB=38.5723031923 rankUB=37.8448546028 chains=28 modelTime=0.405395057 firstExact=27.3889394066 nodes=20332 completions=71 rollouts=76 sec=4.014630051
+D2-08
+chainrank seed=34.9520458081 final=35.4419225534 plainUB=39.9847559875 rankUB=39.6613667814 chains=29 modelTime=0.201580421 firstExact=34.1230120597 nodes=55230 completions=276 rollouts=279 sec=4.011327606
+D2-12
+chainrank seed=24.5467365268 final=25.4570310869 plainUB=32.4491721914 rankUB=32.1788134192 chains=13 modelTime=0.197950498 firstExact=25.3051771975 nodes=36571 completions=145 rollouts=150 sec=4.010571717
+D2-25
+chainrank seed=24.7184124421 final=25.6381505661 plainUB=32.901952113 rankUB=32.4975594819 chains=18 modelTime=0.384935895 firstExact=25.6085171084 nodes=16654 completions=46 rollouts=51 sec=4.011267663
+DS-06
+chainrank seed=26.7232187501 final=26.9109779406 plainUB=37.2385962818 rankUB=36.4556988932 chains=12 modelTime=1.607326431 firstExact=26.4114225456 nodes=6749 completions=16 rollouts=22 sec=4.01141053
+DS-07
+chainrank seed=27.4363541741 final=28.0976736357 plainUB=33.8774371572 rankUB=33.6918944384 chains=8 modelTime=0.162525009 firstExact=27.9307198866 nodes=27942 completions=66 rollouts=71 sec=4.012036605
+D1-20
+chainrank seed=32.0370553009 final=32.0370553009 plainUB=33.5488717413 rankUB=32.347422527 chains=5 modelTime=0.003449854 firstExact=29.6889444715 nodes=30727 completions=8046 rollouts=8051 sec=0.294636964
+D2-20
+chainrank seed=28.3799094533 final=28.3799094533 plainUB=33.8492821204 rankUB=32.2233345886 chains=11 modelTime=0.009017185 firstExact=26.6806655199 nodes=78489 completions=19605 rollouts=19962 sec=0.393772072
+DS-09
+chainrank seed=28.8508997233 final=28.8508997233 plainUB=28.8508997242 rankUB=28.8508997242 chains=2 modelTime=0.001398998 firstExact=28.8508997233 nodes=2 completions=1 rollouts=6 sec=0.252840422
+DS-10
+chainrank seed=36.8547054182 final=36.8547054182 plainUB=37.6325344307 rankUB=37.0296956349 chains=3 modelTime=0.000883858 firstExact=36.8547054182 nodes=166 completions=60 rollouts=65 sec=0.251199467
+DS-11
+chainrank seed=0 final=0 plainUB=1.23033e-05 rankUB=1.23033e-05 chains=5 modelTime=0.001319144 firstExact=0 nodes=12 completions=1 rollouts=6 sec=0.251429122

@@ -1,0 +1,65 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "mixed",
+      "command": []
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase12/bin/primal_A_frozen",
+        "auto",
+        "{limit}",
+        "{seed}",
+        "4"
+      ]
+    }
+  },
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase12/bin/classify": "5ced88586f12ca6425666f489dc2c54b45dc15baa876c7a938b84d96773f78be",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/flat": "5dff9fe44bebd2e87efb7ba03b028cf1bc84c9ddf48b93b01758745c4c7403d3",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/free": "c686b71404886853764dae4f677cce41c12c1fc842e631b4a5278bd00ff58f70",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/lattice": "ab5cee3cd98f35b0b5d64c1d1ab50fa849ff3f7bafad8a37504b723bbbd35b5b",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/primal_A_frozen": "3ad96fd2b826f6be3de1f3b5c449a76ba6d4342d8f9ea99bf10861fd1cd4c0e2",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/tight": "48a62428d18a4f77d33572ba76e5eb91f676bfbe22c8cda694007161b1bb46da",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/v10repo": "223a9ac23546f8888395176df45c89ac4be11b97c163483af8d82101a89a4fdd",
+    "/workspace/scratch/ccb9fc102510/phase12/bin/scorer": "ef7cec631992b9cce0db3d6e5709fc95ff019f39e1bfec03f2f556ff55f419c8"
+  },
+  "sources": {
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/phase12/AstraPrimal.cpp": "c2c471a55df8eebaeea92bfa42eeb1bde26795a089b7ff6a1672c1129b2a4c44",
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/phase12/chain_pair_budget.hpp": "2efcf745bfc47cf8dfb37a7b80cf2cf0fc8b0de0fcf0a8bb940ae3e406db33b6",
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/phase12/conditional_model.hpp": "2e5a16b49f7f204f2a1dd0ad7f49a038d3400ac7255544eea983f8d0e366e883",
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/phase12/incremental_assignment.hpp": "bb4b3539abbc118fda7048863eea5ab5c2e65643496cb5b3edbd94c66669d130",
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/phase12/primal_model.hpp": "9365f28ba0aeb3b3c7b80bd3e7098b267adfa4f60fcf527a42c6bc659d60fd6c",
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/phase12/rank_primal_model.hpp": "1f51c243da667cef08a139e8ba946c0b8ebe6a19ac175a633173aad7e80a55d5",
+    "/workspace/scratch/ccb9fc102510/phase12/frozenA/old/AstraJoint.cpp": "f56a8015f755140e15ae07604c812e0d02ca1b97cf3f910044ab5a95a8b72e56",
+    "/workspace/scratch/ccb9fc102510/phase12/baseline_classify.cpp": "64b99d5b8c207152116143663075f1a47e70f002d2c58e2d171d1375a447b337",
+    "/workspace/scratch/ccb9fc102510/phase12/baseline_Astra_V10.cpp": "16cfca0f1973a9f3f737b603082fb6317140d235703c2abd018ebe268f8fa84c",
+    "/workspace/scratch/ccb9fc102510/phase12/baseline_V10_instrumented.cpp": "dc562bb9f990284b84ff5801f6b9b9c84b3829b34d65575f949473ce046bb502",
+    "/workspace/scratch/ccb9fc102510/old/Astra_V11.cpp": "29b3b71386c2402d3b0b0465164dfcdf32410ab86cf37af7e95b3019cfe7adfb",
+    "/workspace/scratch/ccb9fc102510/phase12/local_scorer.cpp": "b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e"
+  },
+  "case_generation_sha": "5c084f1f2cad936a9e6aa0e5cef744cfdf44af32114ef8c7759849a57314f587",
+  "original_generator_sha": "8ec3768911d6c268187df228271c16483f17e1c08f3370804f35959217690b1a",
+  "seed_commitment": "Seed commitment be508bdd370ad30a9bf54228356f705c2dc3841e27bcd59b9a75a46893c49028",
+  "harness_sha": "bae4619f5d5acb7f3669c526094d8b10185ea10b359c72eb61f2e290a936898e",
+  "fixed_seed_pair": [
+    15076213,
+    21845899
+  ],
+  "external_time": 4.3,
+  "internal_time": 4.12,
+  "workers": 4,
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cores": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

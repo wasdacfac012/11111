@@ -1,0 +1,6 @@
+C++17 regression with n=10, no predecessors full windows, lengths 1,22 and eight 10, fees=1.
+bin/twoend_rounding_check < rounding_regression.in
+m=1 root=1086956522 raw=1086959022 capped=1086956522 val_m=0 val_s=-1
+exit 0
+bin/twoend_monotone_check: all 112 instances PASS, see twoend_monotone_check.csv.
+Independent source, does not alter frozen A/B or original source.

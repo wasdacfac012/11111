@@ -1,0 +1,4 @@
+smooth 0.024 60 loss=424.617 elapsed=0.795041
+smooth 0.005 60 loss=354.31 elapsed=0.958529
+smooth 0.001 33 loss=343.294 elapsed=1.05253
+primal score=32.3939075072 rootUB=43.1266438161 minBill=11634835132267 B=23187712634414 firstExact=32.1734261713 exactNodes=9390 exactCompletions=8 rebuilds=0 logBoundReduction=0 rollouts=14 accepted=10 sec=4.00576203

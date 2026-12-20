@@ -1,0 +1,2 @@
+smooth 0.004 28 loss=542.675 elapsed=0.00183302
+unit=30.2140465 best=32.0370553 valid=775390/775390 packs=155213 propagated=155213 merges=1278932 winning_blocks=8 sec=1.340055802

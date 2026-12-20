@@ -1,0 +1,4 @@
+smooth 0.024 60 loss=518.652 elapsed=0.253389
+smooth 0.005 60 loss=513.633 elapsed=0.25613
+smooth 0.001 60 loss=512.541 elapsed=0.258959
+chainrank seed=28.3799094533 final=28.3799094533 plainUB=33.8492821204 rankUB=32.2233345886 chains=11 modelTime=0.009017185 firstExact=26.6806655199 nodes=78489 completions=19605 rollouts=19962 sec=0.393772072

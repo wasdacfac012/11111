@@ -1,0 +1,92 @@
+{
+  "blind-ordinary": {
+    "cases": 25,
+    "runs": 100,
+    "by_solver": {
+      "baseline": {
+        "total": 911.2175975528,
+        "folded25": 911.2175975528,
+        "status": {
+          "OK": 50
+        },
+        "max_wall": 4.111194204000185,
+        "avg_cpu": 3.70514676,
+        "max_rss": 130424
+      },
+      "candidate": {
+        "total": 911.2450806697,
+        "folded25": 911.2450806697,
+        "status": {
+          "OK": 50
+        },
+        "max_wall": 4.122940388000188,
+        "avg_cpu": 3.73082434,
+        "max_rss": 111188
+      }
+    },
+    "delta": 0.02748311689999383,
+    "wins": 3,
+    "ties": 12,
+    "losses": 10
+  },
+  "blind-stress": {
+    "cases": 12,
+    "runs": 48,
+    "by_solver": {
+      "baseline": {
+        "total": 419.0410045651,
+        "folded25": 873.0020928439584,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.115047345999756,
+        "avg_cpu": 2.403650208333333,
+        "max_rss": 112020
+      },
+      "candidate": {
+        "total": 418.65771042985,
+        "folded25": 872.2035633955207,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.104454019000059,
+        "avg_cpu": 2.4232034583333335,
+        "max_rss": 109548
+      }
+    },
+    "delta": -0.3832941352499937,
+    "wins": 3,
+    "ties": 7,
+    "losses": 2
+  },
+  "ALL": {
+    "cases": 37,
+    "runs": 148,
+    "by_solver": {
+      "baseline": {
+        "total": 1330.2586021179,
+        "folded25": 898.8233798093918,
+        "status": {
+          "OK": 74
+        },
+        "max_wall": 4.115047345999756,
+        "avg_cpu": 3.2830397702702703,
+        "max_rss": 130424
+      },
+      "candidate": {
+        "total": 1329.90279109955,
+        "folded25": 898.5829669591554,
+        "status": {
+          "OK": 74
+        },
+        "max_wall": 4.122940388000188,
+        "avg_cpu": 3.306731081081081,
+        "max_rss": 111188
+      }
+    },
+    "delta": -0.35581101834999984,
+    "wins": 6,
+    "ties": 19,
+    "losses": 12
+  }
+}
