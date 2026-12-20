@@ -1,0 +1,36 @@
+{
+  "total_runs": 120,
+  "statuses": {
+    "OK": 120
+  },
+  "max_wall": 4.17110457400031,
+  "max_rss": 122248,
+  "stages_executed": 98,
+  "stage_killed": 0,
+  "stage_nonzero": 0,
+  "stage_max_rss": 88352,
+  "top_level_certificates": 72,
+  "cert_upper_conflicts": 0,
+  "claimed_bound_conflicts": 0,
+  "final_claimed_global_both_rounds": {
+    "candidate": [
+      "C14-01",
+      "C14-02",
+      "C14-03",
+      "C14-04",
+      "C14-05",
+      "C14-12",
+      "O14-V1-20"
+    ],
+    "v13": [
+      "C14-01",
+      "C14-02",
+      "C14-03",
+      "C14-04",
+      "C14-05",
+      "C14-12"
+    ]
+  },
+  "all_hashes_and_reverse_and_cpu_grid_ok": true,
+  "memory_note": "RLIMIT_AS per process, portfolio child 240MiB and parent 256MiB; observed process max RSS, not aggregate allocation proof."
+}

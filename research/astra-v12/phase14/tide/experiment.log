@@ -1,0 +1,330 @@
+phase14/warm_portfolio.cpp: OK
+phase14/warm_chain_probe.cpp: OK
+phase14/warm_chain_core.hpp: OK
+phase14/warm_v10.cpp: OK
+phase14/warm_make_v10.py: OK
+phase14/warm_rolling_frozen.cpp: OK
+phase14/warm_build.sh: OK
+phase14/bin/warm_portfolio_frozen: OK
+phase14/bin/warm_chain_probe_frozen: OK
+phase14/bin/warm_v10_frozen: OK
+phase14/bin/warm_rolling_frozen: OK
+phase13/bin/classify: OK
+phase13/bin/flat: OK
+phase13/bin/free: OK
+phase13/bin/lattice: OK
+phase13/bin/tight: OK
+phase12/stage_wrapper.cpp: OK
+phase12/pareto_envelope.hpp: OK
+phase12/baseline_V10_instrumented.cpp: OK
+phase12/baseline_classify.cpp: OK
+old/AstraJoint.cpp: OK
+old/Astra_V11.cpp: OK
+phase13/baseline_V47_cxx17.cpp: OK
+phase13/AstraChainResource.cpp: OK
+New blind seed committed: c7f721489517d0f80d7a46101904b505c504efc29c4ca017ebd7318a032e679c
+Frozen phase14/tide/freeze.json 719439b90bdc0635fef7162cfa2c90a22aec1d82e1fa4172c078116780471076
+phase14/tide/blind 24 manifest_sha256 2b525b577e156c7fbd80cae3067c3c17755354627c58d7519dd52c82436ab195
+Generation finished: candidate freeze preserved 719439b90bdc0635fef7162cfa2c90a22aec1d82e1fa4172c078116780471076
+All 24 witnesses pass score/constraint audit.
+round 1 CT-01 [('candidate', 'OK', 30.9818563451), ('v13', 'OK', 30.9818563451), ('baseline', 'OK', 30.9818563451)]
+round 1 CT-02 [('baseline', 'OK', 18.9666614948), ('v13', 'OK', 18.9666614948), ('candidate', 'OK', 18.9666614948)]
+round 1 CT-03 [('candidate', 'OK', 15.7973695906), ('v13', 'OK', 15.7595131991), ('baseline', 'OK', 15.7847241158)]
+round 1 CT-04 [('candidate', 'OK', 18.0225009768), ('v13', 'OK', 18.0225009768), ('baseline', 'OK', 18.0225009768)]
+round 1 CT-05 [('candidate', 'OK', 19.6169489478), ('v13', 'OK', 19.6169489478), ('baseline', 'OK', 19.6169489478)]
+round 1 CT-06 [('baseline', 'OK', 29.3325141779), ('v13', 'OK', 24.997077883), ('candidate', 'OK', 29.3325141779)]
+round 1 CT-07 [('baseline', 'OK', 23.1068230352), ('v13', 'OK', 20.4488604557), ('candidate', 'OK', 23.1068230352)]
+round 1 CT-08 [('candidate', 'OK', 14.9006655185), ('v13', 'OK', 14.8965662365), ('baseline', 'OK', 14.9003510816)]
+round 1 CT-09 [('baseline', 'OK', 20.8234426769), ('v13', 'OK', 20.8234426769), ('candidate', 'OK', 20.8234426769)]
+round 1 CT-10 [('baseline', 'OK', 25.2317235501), ('v13', 'OK', 23.9798978865), ('candidate', 'OK', 25.2317235501)]
+round 1 CT-11 [('candidate', 'OK', 30.5093839299), ('v13', 'OK', 26.4642461965), ('baseline', 'OK', 30.0500093877)]
+round 1 CT-12 [('baseline', 'OK', 18.0994957226), ('v13', 'OK', 18.0367979075), ('candidate', 'OK', 18.0994957226)]
+round 1 OT-V1-01 [('baseline', 'OK', 42.3844212051), ('candidate', 'OK', 42.4023664744)]
+round 1 OT-V1-02 [('baseline', 'OK', 41.2041286278), ('candidate', 'OK', 41.0695614387)]
+round 1 OT-V1-03 [('baseline', 'OK', 37.3277094064), ('candidate', 'OK', 37.1301918532)]
+round 1 OT-V1-05 [('baseline', 'OK', 28.1143290562), ('candidate', 'OK', 28.1129990528)]
+round 1 OT-V1-20 [('baseline', 'OK', 30.8663659562), ('candidate', 'OK', 30.8663659562)]
+round 1 OT-V2-03 [('candidate', 'OK', 34.2650506593), ('baseline', 'OK', 34.2271820458)]
+round 1 OT-V2-12 [('candidate', 'OK', 28.0728877321), ('baseline', 'OK', 28.058826311)]
+round 1 OT-V2-13 [('candidate', 'OK', 24.9127856716), ('baseline', 'OK', 24.9159995026)]
+round 1 OT-V2-22 [('candidate', 'OK', 29.3727920959), ('baseline', 'OK', 29.3665579702)]
+round 1 OT-V3-04 [('candidate', 'OK', 32.4770339033), ('baseline', 'OK', 32.4797196677)]
+round 1 OT-V3-15 [('candidate', 'OK', 29.052494038), ('baseline', 'OK', 29.1105424687)]
+round 1 OT-V3-23 [('baseline', 'OK', 26.4187523191), ('candidate', 'OK', 26.3889184749)]
+round 2 CT-01 [('baseline', 'OK', 30.9818563451), ('v13', 'OK', 30.9818563451), ('candidate', 'OK', 30.9818563451)]
+round 2 CT-02 [('candidate', 'OK', 18.9666614948), ('v13', 'OK', 18.9666614948), ('baseline', 'OK', 18.9666614948)]
+round 2 CT-03 [('baseline', 'OK', 15.7847241158), ('v13', 'OK', 15.7595131991), ('candidate', 'OK', 15.7973695906)]
+round 2 CT-04 [('baseline', 'OK', 18.0225009768), ('v13', 'OK', 18.0225009768), ('candidate', 'OK', 18.0225009768)]
+round 2 CT-05 [('baseline', 'OK', 19.6169489478), ('v13', 'OK', 19.6169489478), ('candidate', 'OK', 19.6169489478)]
+round 2 CT-06 [('candidate', 'OK', 29.3325141779), ('v13', 'OK', 24.997077883), ('baseline', 'OK', 29.3325141779)]
+round 2 CT-07 [('candidate', 'OK', 23.1068230352), ('v13', 'OK', 20.4488604557), ('baseline', 'OK', 23.1068230352)]
+round 2 CT-08 [('baseline', 'OK', 14.9003093758), ('v13', 'OK', 14.8965662365), ('candidate', 'OK', 14.9006655185)]
+round 2 CT-09 [('candidate', 'OK', 20.8234426769), ('v13', 'OK', 20.8234426769), ('baseline', 'OK', 20.8234426769)]
+round 2 CT-10 [('candidate', 'OK', 25.2317235501), ('v13', 'OK', 23.9798978865), ('baseline', 'OK', 25.2317235501)]
+round 2 CT-11 [('baseline', 'OK', 30.0500093877), ('v13', 'OK', 26.4642461965), ('candidate', 'OK', 30.5093839299)]
+round 2 CT-12 [('candidate', 'OK', 18.0994957226), ('v13', 'OK', 18.0367979075), ('baseline', 'OK', 18.0994957226)]
+round 2 OT-V1-01 [('candidate', 'OK', 42.4362997819), ('baseline', 'OK', 42.3865671717)]
+round 2 OT-V1-02 [('candidate', 'OK', 40.9676604668), ('baseline', 'OK', 41.1946244251)]
+round 2 OT-V1-03 [('candidate', 'OK', 37.1301918532), ('baseline', 'OK', 37.2447277553)]
+round 2 OT-V1-05 [('candidate', 'OK', 28.1025992116), ('baseline', 'OK', 28.1143290562)]
+round 2 OT-V1-20 [('candidate', 'OK', 30.8663659562), ('baseline', 'OK', 30.8663659562)]
+round 2 OT-V2-03 [('baseline', 'OK', 34.2246061093), ('candidate', 'OK', 34.2025518949)]
+round 2 OT-V2-12 [('baseline', 'OK', 28.0409864479), ('candidate', 'OK', 28.0521612306)]
+round 2 OT-V2-13 [('baseline', 'OK', 24.9126179262), ('candidate', 'OK', 24.9126007267)]
+round 2 OT-V2-22 [('baseline', 'OK', 29.3701583775), ('candidate', 'OK', 29.3080414294)]
+round 2 OT-V3-04 [('baseline', 'OK', 32.5168824909), ('candidate', 'OK', 32.548950498)]
+round 2 OT-V3-15 [('baseline', 'OK', 29.0754614359), ('candidate', 'OK', 29.029860273)]
+round 2 OT-V3-23 [('candidate', 'OK', 26.3865801246), ('baseline', 'OK', 26.3130120634)]
+{
+  "blind-chains": {
+    "cases": 12,
+    "runs": 72,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 264.9170306594,
+        "folded25": 551.9104805404166,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.119516525999643,
+        "mean_cpu_s": 2.6992666666666665,
+        "max_rss_kib": 85592,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 265.3893859662,
+        "folded25": 552.89455409625,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 3.776205594000203,
+        "mean_cpu_s": 1.5986524583333332,
+        "max_rss_kib": 85292,
+        "global_both_rounds_claimed": [
+          "CT-01",
+          "CT-02",
+          "CT-03",
+          "CT-04",
+          "CT-05",
+          "CT-08",
+          "CT-09",
+          "CT-12"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 252.9943702062,
+        "folded25": 527.0716045962499,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.155799880999439,
+        "mean_cpu_s": 2.3626123333333333,
+        "max_rss_kib": 89516,
+        "global_both_rounds_claimed": [
+          "CT-01",
+          "CT-02",
+          "CT-04",
+          "CT-05",
+          "CT-09"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 265.3893859662,
+        "baseline": 264.9170306594,
+        "delta": 0.4723553068000008,
+        "folded25_delta": 0.984073555833335,
+        "wins": 3,
+        "ties": 9,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 265.3893859662,
+        "baseline": 252.9943702062,
+        "delta": 12.395015760000001,
+        "folded25_delta": 25.822949500000004,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 62.23179520693258
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 61.75943990013258
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 74.15445566013258
+      }
+    }
+  },
+  "blind-ordinary": {
+    "cases": 12,
+    "runs": 48,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 384.36743687620003,
+        "folded25": 800.7654934920832,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.132840983999813,
+        "mean_cpu_s": 3.6858937083333334,
+        "max_rss_kib": 100880,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 384.03365539865,
+        "folded25": 800.0701154138542,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 3.9574298890001955,
+        "mean_cpu_s": 3.5659049583333333,
+        "max_rss_kib": 85280,
+        "global_both_rounds_claimed": [
+          "OT-V1-20"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 384.03365539865,
+        "baseline": 384.36743687620003,
+        "delta": -0.3337814775500014,
+        "folded25_delta": -0.6953780782291696,
+        "wins": 5,
+        "ties": 1,
+        "losses": 6
+      }
+    },
+    "reported_upper_coverage": 0,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 0,
+        "gap": 0
+      },
+      "candidate": {
+        "coverage": 0,
+        "gap": 0
+      }
+    }
+  },
+  "ALL": {
+    "cases": 24,
+    "runs": 120,
+    "solvers": {
+      "baseline": {
+        "cases": 24,
+        "total": 649.2844675356,
+        "folded25": 676.3379870162499,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.132840983999813,
+        "mean_cpu_s": 3.1925801875,
+        "max_rss_kib": 100880,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 24,
+        "total": 649.42304136485,
+        "folded25": 676.4823347550521,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 3.9574298890001955,
+        "mean_cpu_s": 2.5822787083333334,
+        "max_rss_kib": 85292,
+        "global_both_rounds_claimed": [
+          "CT-01",
+          "CT-02",
+          "CT-03",
+          "CT-04",
+          "CT-05",
+          "CT-08",
+          "CT-09",
+          "CT-12",
+          "OT-V1-20"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 252.9943702062,
+        "folded25": 527.0716045962499,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.155799880999439,
+        "mean_cpu_s": 2.3626123333333333,
+        "max_rss_kib": 89516,
+        "global_both_rounds_claimed": [
+          "CT-01",
+          "CT-02",
+          "CT-04",
+          "CT-05",
+          "CT-09"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 24,
+        "candidate": 649.42304136485,
+        "baseline": 649.2844675356,
+        "delta": 0.1385738292499994,
+        "folded25_delta": 0.14434773880208268,
+        "wins": 8,
+        "ties": 10,
+        "losses": 6
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 265.3893859662,
+        "baseline": 252.9943702062,
+        "delta": 12.395015760000001,
+        "folded25_delta": 25.822949500000004,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 62.23179520693258
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 61.75943990013258
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 74.15445566013258
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 72,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": true
+}

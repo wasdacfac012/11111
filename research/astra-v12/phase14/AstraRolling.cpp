@@ -1,0 +1,319 @@
+// V14 exact rounded scalar optimization on implicit chain-ideal layers.
+// This is a feasible route generator / scalar relaxation, NOT a nonlinear exact solver.
+// g++ -O3 -std=c++17 -march=native phase14/AstraRolling.cpp -o phase14/bin/rolling
+// rolling [total_seconds=3.95] [witness|-] [trace_block_limit=48000000]
+// Optional live legal witness; output never worse than it.
+#define main astra_joint_old_main
+#include "../old/AstraJoint.cpp"
+#undef main
+#include <sys/resource.h>
+namespace astra_rolling {
+using namespace routing;
+using L=long long; using Z=__int128_t;
+constexpr L T=10000000000LL,M=1000000,NEG=-(1LL<<62);
+constexpr int K=4;
+double deadline=3.95;
+L bestBill=INF,bestX=0,bestR=0;
+long double bestVal=-1;
+Seq best;
+int k=0,len[K],stride[K],grid;
+vector<Seq> chains;
+int own[Max],rankof[Max];
+int need[K][Max][K]{},rev[K][K][Max]{};
+int low[Max][K]{},high[Max][K]{};
+int pl[Max],pu[Max];
+L pref[K][Max]{},gr[Max][Max];
+L totalReq=0;
+using A=array<L,K>;
+using P=array<int,K>;
+struct Row{uint32_t first,off;uint16_t count;};
+vector<Row> rows[Max];
+size_t offsets[Max+1]{};
+vector<A> dp;
+vector<uint16_t> stamp;
+vector<unsigned char> traces;
+struct Snapshot{int depth;vector<A> vals;};
+vector<Snapshot> snapshots;
+vector<int> boundaries;
+uint64_t visits=0,passes=0,recovers=0;
+size_t traceCap=48000000,checkpointBytes=0,peakBlock=0;
+L ub=T*100, lastAnchor=0,lastMu=0,lastScalar=NEG,lastScalarBill=INF, cheapBill=INF;
+bool geometry=false,timed=false,unsupported=false,clipped=false;
+L ceilZ(Z a,L b){Z x=a/b;if(a%b>0)++x;return (L)x;}
+L floorZ(Z a,L b){Z x=a/b;if(a%b<0)--x;return (L)x;}
+long double value(const Sol&s){return 100.L*(Q+L(s.arcs.gain))/(Q+100000LL*(n-1))*expl(-(long double)s.bill/capB-(long double)s.arcs.risk/500000);}
+bool offer(const Seq&p){
+ auto e=eval(p);if(e.bill>capB||e.bill>=INF)return false;
+ long double val=value(e);
+ if(best.empty()||val>bestVal){best=p;bestVal=val;bestBill=e.bill;bestX=Q+e.arcs.gain;bestR=e.arcs.risk;return true;}return false;
+}
+// Inherited mathematical Hall/EDF warm construction, no table/data lookup.
+void warm(){
+ for(int mode=0;mode<7&&sec()<deadline-.01;++mode){
+  Seq p;bitset<Max> rem;for(int j=0;j<n;++j)rem.set(j);
+  int cnt[Max]={},last=n;L o=0;for(int j=0;j<n;++j)++cnt[Hi[j]];
+  for(int t=0;t<n;++t){
+   int crit=n-1,sum=0;for(int h=t;h<n;++h){sum+=cnt[h];if(sum>=h-t+1){crit=h;break;}}
+   int pick=-1;double z=-1e100;
+   for(int j=0;j<n;++j)if(rem[j]&&Lo[j]<=t&&Hi[j]<=crit&&!(preds[j]&rem).any()){
+    double ratio=double(job[j].tok)/job[j].fee;
+    double reward=double(arc[last][j].gain)/max(1LL,Q+85000LL*(n-1))-arc[last][j].risk/500000.;
+    double w=mode==0?-ratio:mode==1?-Hi[j]:mode==2?reward:mode==3?reward-o*job[j].fee*invB:mode==4?reward-4*o*job[j].fee*invB:mode==5?reward-.005*ratio/n:reward-.02*ratio/n;
+    if(w>z){z=w;pick=j;}
+   }
+   if(pick<0)break;
+   p.push_back(pick);rem.reset(pick);--cnt[Hi[pick]];o+=job[pick].tok;last=pick;
+  }
+  offer(p);
+ }
+}
+void cover(){
+ int mt[Max];fill_n(mt,n,-1);
+ for(int i=0;i<n;++i){
+  bitset<Max> seen;
+  auto aug=[&](auto&&self,int u)->bool{
+   for(size_t j=succs[u]._Find_first();j<(size_t)n;j=succs[u]._Find_next(j))if(!seen[j]){
+    seen.set(j);if(mt[j]<0||self(self,mt[j])){mt[j]=u;return true;}
+   }return false;
+  };aug(aug,i);
+ }
+ int nx[Max];fill_n(nx,n,-1);for(int j=0;j<n;++j)if(mt[j]>=0)nx[mt[j]]=j;
+ for(int j=0;j<n;++j)if(mt[j]<0){Seq c;for(int u=j;u>=0;u=nx[u])c.push_back(u);chains.push_back(move(c));}
+ stable_sort(chains.begin(),chains.end(),[](const Seq&a,const Seq&b){return a.size()<b.size();});k=chains.size();
+ if(k<2||k>K)return;
+ grid=1;
+ for(int a=k-2;a>=0;--a){stride[a]=grid;grid*=(chains[a].size()+1);}
+ for(int a=0;a<k;++a){
+  len[a]=chains[a].size();
+  for(int x=0;x<len[a];++x){int u=chains[a][x];own[u]=a;rankof[u]=x;pref[a][x+1]=pref[a][x]+job[u].tok;}
+ }
+ for(int a=0;a<k;++a)for(int x=1;x<=len[a];++x){
+  copy_n(need[a][x-1],k,need[a][x]);int u=chains[a][x-1];
+  for(size_t v=preds[u]._Find_first();v<(size_t)n;v=preds[u]._Find_next(v))need[a][x][own[v]]=max(need[a][x][own[v]],rankof[v]+1);
+ }
+ // rev[a][b][y] is largest progress of chain a possible if b has y tasks.
+ for(int a=0;a<k;++a)for(int b=0;b<k;++b){int x=0;for(int y=0;y<=len[b];++y){while(x<len[a]&&need[a][x+1][b]<=y)++x;rev[a][b][y]=x;}}
+ for(int t=0;t<=n;++t)for(int a=0;a<k;++a){
+  while(low[t][a]<len[a]&&Hi[chains[a][low[t][a]]]<t)++low[t][a];
+  while(high[t][a]<len[a]&&Lo[chains[a][high[t][a]]]<t)++high[t][a];
+ }
+ int a=k-2,b=k-1;
+ for(int s=0;s<=len[a]+len[b];++s){pl[s]=n+1;pu[s]=-1;for(int x=max(0,s-len[b]);x<=min(len[a],s);++x){
+  int y=s-x;if(x>=need[b][y][a]&&y>=need[a][x][b]){pl[s]=min(pl[s],x);pu[s]=max(pu[s],x);}
+ }}
+}
+bool makeGeometry(){
+ if(k<2||k>K||grid>2300000)return false;
+ P q{};
+ for(int t=0;t<=n;++t){
+  int sl[K+1]{},sh[K+1]{};for(int a=k-1;a>=0;--a){sl[a]=sl[a+1]+low[t][a];sh[a]=sh[a+1]+high[t][a];}
+  uint32_t local=0;
+  auto gen=[&](auto&&self,int a,int rem,int idx)->void{
+   if(a<0||a>2)return;
+   if(a==k-2){
+    int b=k-1;if(rem<0||rem>len[a]+len[b])return;
+    int l=max({low[t][a],rem-high[t][b],pl[rem]});
+    int u=min({high[t][a],rem-low[t][b],pu[rem]});
+    for(int c=0;c<a;++c){
+     l=max({l,need[c][q[c]][a],rem-rev[b][c][q[c]]});
+     u=min({u,rev[a][c][q[c]],rem-need[c][q[c]][b]});
+    }
+    if(l<=u){rows[t].push_back({uint32_t(idx+l),local,uint16_t(u-l+1)});local+=u-l+1;}return;
+   }
+   int l=max(low[t][a],rem-sh[a+1]),u=min(high[t][a],rem-sl[a+1]);
+   for(int c=0;c<a;++c){l=max(l,need[c][q[c]][a]);u=min(u,rev[a][c][q[c]]);}
+   for(int x=l;x<=u;++x){q[a]=x;self(self,a+1,rem-x,idx+x*stride[a]);}
+  };
+  gen(gen,0,t,0);offsets[t+1]=offsets[t]+local;totalReq+=rows[t].size();
+  if(sec()>deadline-.03||totalReq>4000000)return false;
+ }
+ // Allocate traces one byte per progress cell; checkpoints when cap reached.
+ boundaries={0};
+ size_t cur=0;
+ for(int t=1;t<=n;++t){
+  size_t c=offsets[t+1]-offsets[t];
+  if(c>traceCap)return false;
+  if(cur+c>traceCap){boundaries.push_back(t-1);cur=0;}
+  cur+=c;peakBlock=max(peakBlock,cur);
+ }
+ boundaries.push_back(n);checkpointBytes=0;
+ for(size_t b=1;b+1<boundaries.size();++b){int t=boundaries[b];checkpointBytes+=(offsets[t+1]-offsets[t])*sizeof(A);}
+ if(checkpointBytes>(56ULL<<20)||peakBlock+checkpointBytes+size_t(grid)*(sizeof(A)+sizeof(uint16_t))+totalReq*sizeof(Row)>(192ULL<<20))return false;
+ dp.resize(grid);stamp.resize(grid);traces.resize(peakBlock);
+ return true;
+}
+inline P decode(int idx,int t){
+ P q{};int s=0;for(int a=0;a<k-1;++a){q[a]=idx/stride[a];idx%=stride[a];s+=q[a];}q[k-1]=t-s;return q;
+}
+inline size_t position(int idx,int t){
+ auto&r=rows[t];auto it=upper_bound(r.begin(),r.end(),idx,[](int x,const Row&z){return x<int(z.first);});
+ if(it==r.begin())throw logic_error("trace row");--it;if(idx>=int(it->first+it->count))throw logic_error("trace interval");return offsets[t]+it->off+idx-it->first;
+}
+void reset(){fill(stamp.begin(),stamp.end(),0);dp[0].fill(NEG);dp[0][0]=0;stamp[0]=1;}
+Snapshot capture(int t){
+ Snapshot s{t,{}};s.vals.reserve(offsets[t+1]-offsets[t]);
+ for(auto&r:rows[t])for(int i=0;i<r.count;++i)s.vals.push_back(dp[r.first+i]);return s;
+}
+void restore(int t){
+ if(t==0){reset();return;}
+ fill(stamp.begin(),stamp.end(),0);
+ const Snapshot* s=nullptr;for(auto&x:snapshots)if(x.depth==t)s=&x;
+ if(!s)throw logic_error("checkpoint missing");
+ size_t j=0;for(auto&r:rows[t])for(int i=0;i<r.count;++i){int idx=r.first+i;dp[idx]=s->vals[j++];stamp[idx]=t+1;}
+}
+Z coefficient;
+L chargeClipBill=INF;
+bool mincostMode=false;
+inline L charge(L bill){
+ if(mincostMode)return bill;
+ if(bill>chargeClipBill){clipped=true;return 1LL<<52;}
+ Z x=coefficient*bill>>48;
+ if(x>(1LL<<52)){clipped=true;return 1LL<<52;}return (L)x;
+}
+bool span(int from,int to,bool store,size_t base){
+ constexpr L neg=NEG;
+ for(int t=from+1;t<=to;++t){
+  if(sec()>deadline-.006)return false;
+  // Descending packed index is a topological overwrite order for a layer:
+  // predecessor index <= current; a same-index omitted-chain predecessor is
+  // read before overwriting. Stamp filters all obsolete rows.
+  size_t rowCounter=0;
+  for(auto it=rows[t].rbegin();it!=rows[t].rend();++it){
+   const Row&r=*it;
+   if((++rowCounter&63)==0&&sec()>deadline-.006)return false;
+   P q=decode(r.first+r.count-1,t);
+   L oFixed=0;for(int a=0;a<k-2;++a)oFixed+=pref[a][q[a]];
+   for(int x=r.count-1;x>=0;--x,--q[k-2],++q[k-1]){
+    int idx=r.first+x;
+    int last[K];L o=oFixed+pref[k-2][q[k-2]]+pref[k-1][q[k-1]];
+    for(int a=0;a<k;++a)last[a]=q[a]?chains[a][q[a]-1]:n;
+    A val;val.fill(neg);unsigned char tr=0;
+    for(int a=0;a<k;++a)if(q[a]){
+     int prev=idx-(a==k-1?0:stride[a]);
+     if(stamp[prev]!=t)continue;
+     int j=last[a],old=q[a]>=2?chains[a][q[a]-2]:n;
+     L b=neg;int pc=0;
+     if(t==1)b=0;
+     else {
+      for(int c=0;c<k;++c)if(dp[prev][c]!=neg){
+       L z=dp[prev][c]+gr[c==a?old:last[c]][j];
+       if(z>b){b=z;pc=c;}
+      }
+     }
+     if(b==neg)continue;
+     val[a]=b-charge((o-job[j].tok)*job[j].fee);tr|=(pc<<(a*2));
+    }
+    dp[idx]=val;stamp[idx]=t+1;
+    if(store)traces[offsets[t]+r.off+x-base]=tr;
+    ++visits;
+   }
+  }
+ }
+ return true;
+}
+L scalarPathValue(const Seq&p){
+ L o=0,v=0;int old=n;
+ for(int j:p){v+=gr[old][j]-charge(o*job[j].fee);o+=job[j].tok;old=j;}
+ return v;
+}
+void bound(L H,L mu,L f){
+ if(H<=0||fixedBill>capB)return;
+ Z a= Z(f)+ceilZ(Z(T)*(Q-H),H)-floorZ(Z(T)*fixedBill,capB);
+ if(mu>=M)a+=ceilZ(Z(T/M)*(mu-M)*(capB-fixedBill),capB);
+ else if(cheapBill<INF)a+=ceilZ(Z(T/M)*(mu-M)*(cheapBill-fixedBill),capB);
+ // x*exp(-x/H) reaches maximum at x=H. Directed exponent from V11.
+ if(a>0)return; // trivial 100 safe, don't evaluate positive huge exponent
+ auto ans=exact::exponential(H,Q+100000LL*(n-1),a,T);
+ ub=min(ub,ans.hi);
+}
+bool solve(L H,L mu,Seq& p,bool mincost=false){
+ if(sec()>deadline-.01)return false;
+ mincostMode=mincost;
+ coefficient=((Z(T/M)*mu)<<48)/capB;
+ chargeClipBill=coefficient?L(min<Z>(INF,(Z(1LL<<52)<<48)/coefficient)):INF;
+ for(int i=0;i<=n;++i)for(int j=0;j<n;++j)
+   gr[i][j]=mincost?0:ceilZ(Z(T)*arc[i][j].gain,H)-T/500000*arc[i][j].risk;
+ snapshots.clear();reset();++passes;
+ bool one=boundaries.size()==2;
+ for(int z=1;z<(int)boundaries.size();++z){
+  int from=boundaries[z-1],to=boundaries[z];if(!span(from,to,one,offsets[from+1])){timed=true;return false;}
+  if(z+1<(int)boundaries.size())snapshots.push_back(capture(to));
+ }
+ L f=NEG;int last=-1,idx=grid-1;
+ for(int a=0;a<k;++a)if(dp[idx][a]>f){f=dp[idx][a];last=a;}
+ if(last<0)return false;
+ if(!mincost){lastAnchor=H;lastMu=mu;lastScalar=f;bound(H,mu,f);}
+ p.assign(n,-1);P q{};for(int a=0;a<k;++a)q[a]=len[a];
+ for(int z=int(boundaries.size())-1;z>=1;--z){
+  int from=boundaries[z-1],to=boundaries[z];size_t base=offsets[from+1];
+  if(!one){restore(from);if(!span(from,to,true,base)){timed=true;p.clear();return false;}++recovers;}
+  for(int t=to;t>from;--t){
+   if(last<0||q[last]<=0)throw logic_error("bad predecessor");
+   int pc=(traces[position(idx,t)-base]>>(last*2))&3;
+   p[t-1]=chains[last][--q[last]];
+   if(last!=k-1)idx-=stride[last];last=pc;
+  }
+ }
+ auto ev=eval(p);
+ if(ev.bill>=INF||scalarPathValue(p)!=f)throw logic_error("rolling exact trace/eval mismatch");
+ lastScalarBill=ev.bill;
+ if(mincost){cheapBill=ev.bill;if(ev.bill-fixedBill!=-f)throw logic_error("mincost mismatch");}
+ offer(p);return true;
+}
+int run(int argc,char**argv){
+ AstraTextReader input;if(!input.load()||!input.finish())return 2;
+ if(n==1&&Q==0)Q=1;
+ if(argc>1)deadline=atof(argv[1]);
+ if(argc>2&&string(argv[2])!="-"){ifstream f(argv[2]);Seq p(n);bool ok=true;for(int &i:p){if(!(f>>i)){ok=false;break;}--i;}if(ok)offer(p);}
+ if(argc>3)traceCap=max<size_t>(1,stoull(argv[3]));
+ // Diagnostic fixed scalar coefficient for independent enumeration.
+ bool fixed=argc>5;
+ L fixedH=fixed?stoll(argv[4]):1,fixedMu=fixed?stoll(argv[5]):M;
+ if(fixed&&(fixedH<=0||fixedH>Q+100000LL*(n-1)||fixedMu<0||fixedMu>512*M))return 2;
+ warm();cover();
+ if(k==1)offer(chains[0]);
+ else if(k>=2&&k<=K&&makeGeometry()){
+  geometry=true;
+  Seq p;
+  int64_t H=max<L>(1,best.empty()?Q+85000LL*(n-1):bestX);
+  if(fixed){solve(fixedH,fixedMu,p);}
+  else{
+   bool ok=solve(H,M,p);
+   if(ok){
+    if(lastScalarBill>capB||best.empty()){
+     L lo=M,hi=2*M;
+     // First get minimum cost only if a legal witness is missing.
+     if(best.empty())solve(1,0,p,true);
+     bool haveHi=false;
+     for(;hi<=512*M&&sec()<deadline-.03;lo=hi,hi*=2){
+      if(!solve(H,hi,p))break;if(lastScalarBill<=capB){haveHi=true;break;}
+     }
+     if(haveHi)for(int i=0;i<7&&sec()<deadline-.03;++i){
+      L mid=(lo+hi)/2;if(mid==lo||mid==hi||!solve(H,mid,p))break;
+      if(lastScalarBill<=capB)hi=mid;else lo=mid;
+     }
+    }else {
+     // Genuine anchor update only, not tuning of local search parameters.
+     for(int i=0;i<4&&sec()<deadline-.03;++i){
+      L anchor=max<L>(1,bestX);
+      if(anchor==H)break;H=anchor;long double before=bestVal;
+      if(!solve(H,M,p)||bestVal<=before)break;
+     }
+    }
+   }
+  }
+ }else unsupported=true;
+ if(!best.empty()){for(int j:best)cout<<j+1<<" ";cout<<"\n";}
+ rusage ru{};getrusage(RUSAGE_SELF,&ru);
+ cerr<<setprecision(17)<<"{\"proof\":\"SCALAR_RELAXATION_ONLY\",\"global_exact\":false,\"n\":"<<n<<",\"chains\":"<<k
+     <<",\"geometry\":"<<(geometry?"true":"false")<<",\"unsupported\":"<<(unsupported?"true":"false")<<",\"time_cap\":"<<(timed?"true":"false")
+     <<",\"cells\":"<<offsets[n+1]<<",\"rows\":"<<totalReq<<",\"grid\":"<<grid<<",\"checkpoints\":"<<max(0,int(boundaries.size())-2)
+     <<",\"block_peak\":"<<peakBlock<<",\"checkpoint_bytes\":"<<checkpointBytes
+     <<",\"passes\":"<<passes<<",\"recovers\":"<<recovers<<",\"visits\":"<<visits<<",\"clipped\":"<<(clipped?"true":"false")
+     <<",\"wall\":"<<sec()<<",\"rss_kib\":"<<ru.ru_maxrss<<",\"score\":"<<bestVal<<",\"score_upper\":"<<double(ub)/T
+     <<",\"bill\":"<<bestBill<<",\"cheap_bill\":"<<cheapBill<<",\"scalar_H\":"<<lastAnchor<<",\"scalar_mu\":"<<lastMu
+     <<",\"scalar_value\":"<<lastScalar<<",\"scalar_route_bill\":"<<lastScalarBill<<"}\n";
+ return best.empty()?3:0;
+}
+}
+int main(int argc,char**argv){try{return astra_rolling::run(argc,argv);}catch(exception&e){cerr<<e.what()<<"\n";return 4;}}

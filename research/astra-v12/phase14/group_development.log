@@ -1,0 +1,45 @@
+D1-01.bin
+base 1222522 node_bn 1369139 arc_bn 1369139 witness 8332498845 uniq 217 time 0.340028
+corridor 151369139 edges 10033497 tooDense 1 time 0.61309
+D1-03.bin
+base 16761862 node_bn 18131233 arc_bn 18131233 witness 6812429810 uniq 237 time 0.24544
+corridor 168131233 edges 10050109 tooDense 1 time 0.364786
+D1-05.bin
+base 83834 node_bn 309266 arc_bn 309266 witness 4081407220 uniq 114 time 0.0515269
+corridor 150309266 edges 1956400 tooDense 0 time 0.0670174
+iter 0 K 16 uniq 114 add 3697 offset 87531 oldE 1956400 newE 1956400 inf 0 time 0.13133
+iter 1 K 16 uniq 141 add 0 offset 87531 oldE 1956400 newE 1956400 inf 0 time 0.189244
+iter 2 K 16 uniq 147 add 0 offset 87531 oldE 1956400 newE 1956400 inf 0 time 0.249088
+iter 3 K 16 uniq 150 add 0 offset 87531 oldE 1956400 newE 1956400 inf 0 time 0.305766
+final 309266 target 150309266 time 0.3058
+D1-12.bin
+base 86962 node_bn 325123 arc_bn 432460 witness 4234291823 uniq 130 time 0.0413296
+corridor 150432460 edges 1586938 tooDense 0 time 0.0513487
+iter 0 K 16 uniq 130 add 4626 offset 91588 oldE 1586938 newE 1586938 inf 0 time 0.0952852
+iter 1 K 16 uniq 131 add 0 offset 91588 oldE 1586938 newE 1586938 inf 0 time 0.147538
+iter 2 K 16 uniq 133 add 0 offset 91588 oldE 1586938 newE 1586938 inf 0 time 0.206783
+iter 3 K 16 uniq 138 add 0 offset 91588 oldE 1586938 newE 1586938 inf 0 time 0.251392
+final 432460 target 150432460 time 0.25143
+DS-04.bin
+base 17906586 node_bn 18561570 arc_bn 18704087 witness 8092593377 uniq 249 time 0.145647
+corridor 168704087 edges 5464879 tooDense 0 time 0.198248
+iter 0 K 16 uniq 249 add 159163 offset 18065749 oldE 5464879 newE 5464879 inf 0 time 0.400404
+iter 1 K 16 uniq 249 add 0 offset 18065749 oldE 5464879 newE 5464879 inf 0 time 0.576811
+iter 2 K 16 uniq 250 add 0 offset 18065749 oldE 5464879 newE 5464879 inf 0 time 0.747731
+iter 3 K 16 uniq 246 add 0 offset 18065749 oldE 5464879 newE 5464879 inf 0 time 0.918894
+final 18704087 target 168704087 time 0.918929
+DS-06.bin
+base 77815731 node_bn 79924103 arc_bn 79924103 witness 7066058369 uniq 236 time 0.264481
+corridor 229924103 edges 10015389 tooDense 1 time 0.351893
+DS-08.bin
+base 11818095 node_bn 12510204 arc_bn 12510204 witness 2502616512 uniq 163 time 0.0507522
+corridor 162510204 edges 2914411 tooDense 0 time 0.0687651
+iter 0 K 16 uniq 163 add 502551 offset 12320646 oldE 2914411 newE 2914411 inf 0 time 0.173267
+iter 1 K 16 uniq 159 add 0 offset 12320646 oldE 2914411 newE 2914411 inf 0 time 0.2746
+iter 2 K 16 uniq 167 add 0 offset 12320646 oldE 2914411 newE 2914411 inf 0 time 0.367908
+iter 3 K 16 uniq 168 add 0 offset 12320646 oldE 2914411 newE 2914411 inf 0 time 0.471566
+final 12510204 target 162510204 time 0.471603
+DS-11.bin
+base 0 node_bn 0 arc_bn 0 witness 0 uniq 12 time 5.3291e-05
+corridor 0 edges 13 tooDense 0 time 9.8449e-05
+final 0 target 0 time 0.000102395

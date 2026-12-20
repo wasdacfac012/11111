@@ -1,0 +1,115 @@
+{
+  "blind-narrow-chain": {
+    "cases": 1,
+    "runs": 2,
+    "solvers": {
+      "baseline": {
+        "cases": 1,
+        "total": 35.6493029639,
+        "folded25": 891.2325740975,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.009754551999321848,
+        "mean_cpu_s": 0.006571,
+        "max_rss_kib": 14240,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 1,
+        "total": 0.0,
+        "folded25": 0.0,
+        "status": {
+          "NONZERO": 1
+        },
+        "max_wall_s": 0.005375450999963505,
+        "mean_cpu_s": 0.00219,
+        "max_rss_kib": 14240,
+        "global_both_rounds_claimed": []
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 1,
+        "candidate": 0.0,
+        "baseline": 35.6493029639,
+        "delta": -35.6493029639,
+        "folded25_delta": -891.2325740975,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1
+      }
+    },
+    "reported_upper_coverage": 0,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 0,
+        "gap": 0
+      },
+      "candidate": {
+        "coverage": 0,
+        "gap": 0
+      }
+    }
+  },
+  "ALL": {
+    "cases": 1,
+    "runs": 2,
+    "solvers": {
+      "baseline": {
+        "cases": 1,
+        "total": 35.6493029639,
+        "folded25": 891.2325740975,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.009754551999321848,
+        "mean_cpu_s": 0.006571,
+        "max_rss_kib": 14240,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 1,
+        "total": 0.0,
+        "folded25": 0.0,
+        "status": {
+          "NONZERO": 1
+        },
+        "max_wall_s": 0.005375450999963505,
+        "mean_cpu_s": 0.00219,
+        "max_rss_kib": 14240,
+        "global_both_rounds_claimed": []
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 1,
+        "candidate": 0.0,
+        "baseline": 35.6493029639,
+        "delta": -35.6493029639,
+        "folded25_delta": -891.2325740975,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1
+      }
+    },
+    "reported_upper_coverage": 0,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 0,
+        "gap": 0
+      },
+      "candidate": {
+        "coverage": 0,
+        "gap": 0
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 0,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": false
+}

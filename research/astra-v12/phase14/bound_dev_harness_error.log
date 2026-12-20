@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ccb9fc102510/phase14/bound_bench.py", line 41, in <module>
+    rows.append(run(p,warm,mode,mu))
+                ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase14/bound_bench.py", line 14, in run
+    x=subprocess.run(['/usr/bin/time','-f','%e,%U,%S,%M','-o',str(met),str(exe),'3.65',str(warm),str(mode),'search',str(mu)],stdin=p.open('rb'),stdout=opo.open('wb'),stderr=err.open('wb'),timeout=4.3,preexec_fn=limits)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/time'

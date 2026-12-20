@@ -1,0 +1,251 @@
+{
+  "blind-chains": {
+    "cases": 12,
+    "runs": 72,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 288.9351686736,
+        "folded25": 601.94826807,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.116763969001113,
+        "mean_cpu_s": 2.368447625,
+        "max_rss_kib": 69996,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 289.25876013125,
+        "folded25": 602.6224169401041,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.063944792000257,
+        "mean_cpu_s": 1.92392275,
+        "max_rss_kib": 88352,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 276.1212418552,
+        "folded25": 575.2525871983333,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.17110457400031,
+        "mean_cpu_s": 2.214312,
+        "max_rss_kib": 102808,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 289.25876013125,
+        "baseline": 288.9351686736,
+        "delta": 0.32359145765000186,
+        "folded25_delta": 0.6741488701041705,
+        "wins": 1,
+        "ties": 10,
+        "losses": 1
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 289.25876013125,
+        "baseline": 276.1212418552,
+        "delta": 13.137518276050002,
+        "folded25_delta": 27.36982974177084,
+        "wins": 5,
+        "ties": 7,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 0.32383612268771955
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 0.0002446650377176951
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 13.13776294108772
+      }
+    }
+  },
+  "blind-ordinary": {
+    "cases": 12,
+    "runs": 48,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 389.87723761485,
+        "folded25": 812.2442450309375,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.1168950219998806,
+        "mean_cpu_s": 3.6924856666666668,
+        "max_rss_kib": 122248,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 389.75622667305,
+        "folded25": 811.9921389021875,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.113161093000599,
+        "mean_cpu_s": 3.6659842916666667,
+        "max_rss_kib": 120440,
+        "global_both_rounds_claimed": [
+          "O14-V1-20"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 389.75622667305,
+        "baseline": 389.87723761485,
+        "delta": -0.12101094180000516,
+        "folded25_delta": -0.2521061287500107,
+        "wins": 5,
+        "ties": 3,
+        "losses": 4
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 740.904714234672
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 741.0257251764721
+      }
+    }
+  },
+  "ALL": {
+    "cases": 24,
+    "runs": 120,
+    "solvers": {
+      "baseline": {
+        "cases": 24,
+        "total": 678.81240628845,
+        "folded25": 707.0962565504688,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.1168950219998806,
+        "mean_cpu_s": 3.030466645833333,
+        "max_rss_kib": 122248,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 24,
+        "total": 679.0149868043,
+        "folded25": 707.3072779211459,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.113161093000599,
+        "mean_cpu_s": 2.7949535208333334,
+        "max_rss_kib": 120440,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12",
+          "O14-V1-20"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 276.1212418552,
+        "folded25": 575.2525871983333,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.17110457400031,
+        "mean_cpu_s": 2.214312,
+        "max_rss_kib": 102808,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 24,
+        "candidate": 679.0149868043,
+        "baseline": 678.81240628845,
+        "delta": 0.2025805158499967,
+        "folded25_delta": 0.2110213706770799,
+        "wins": 6,
+        "ties": 13,
+        "losses": 5
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 289.25876013125,
+        "baseline": 276.1212418552,
+        "delta": 13.137518276050002,
+        "folded25_delta": 27.36982974177084,
+        "wins": 5,
+        "ties": 7,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 24,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 24,
+        "gap": 741.2285503573597
+      },
+      "candidate": {
+        "coverage": 24,
+        "gap": 741.0259698415098
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 13.13776294108772
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 166,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": true
+}

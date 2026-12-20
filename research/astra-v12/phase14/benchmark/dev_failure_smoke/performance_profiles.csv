@@ -1,0 +1,17 @@
+role,solver,tau,fraction,cases
+blind-narrow-chain,baseline,1.0,1.0,1
+blind-narrow-chain,baseline,1.001,1.0,1
+blind-narrow-chain,baseline,1.01,1.0,1
+blind-narrow-chain,baseline,1.05,1.0,1
+blind-narrow-chain,baseline,1.1,1.0,1
+blind-narrow-chain,baseline,1.25,1.0,1
+blind-narrow-chain,baseline,1.5,1.0,1
+blind-narrow-chain,baseline,2.0,1.0,1
+blind-narrow-chain,candidate,1.0,0.0,1
+blind-narrow-chain,candidate,1.001,0.0,1
+blind-narrow-chain,candidate,1.01,0.0,1
+blind-narrow-chain,candidate,1.05,0.0,1
+blind-narrow-chain,candidate,1.1,0.0,1
+blind-narrow-chain,candidate,1.25,0.0,1
+blind-narrow-chain,candidate,1.5,0.0,1
+blind-narrow-chain,candidate,2.0,0.0,1

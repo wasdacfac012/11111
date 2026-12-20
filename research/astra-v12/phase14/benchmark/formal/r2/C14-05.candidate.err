@@ -1,0 +1,7 @@
+warm_portfolio branch=lattice mode=exact chains=3 span=0.672222000000 graph_ready=1 global_exact=1 probe_score=27.825589578313 probe_upper=27.825589578313 mature_score=-1.000000000000 final=27.825589578313 score_upper=27.825589579313 wall=0.325117598000
+classifier ret=0 killed=0 wall=0.005099982000 cpu=0.004478000000 rss=1920
+probe ret=0 killed=0 wall=0.317779022000 cpu=0.311756000000 rss=83100 lastlog=[{"proof":"GLOBAL_OPTIMUM","global_exact":true,"graph_ready":true,"n":180,"chains":3,"nodes":226981,"states":669781,"setup":0.167388369,"score_lower":27.825589578313,"score_upper":27.825589578313,"raw_lo":"543036092079198184981765","raw_upper":"543036092079199234016505","scale":72057594037927936,"normalizer":27083486,"time":0.303928178,"expanded_labels":180,"cuts":2}]
+first ret=-1 killed=0 wall=0.000000000000 cpu=0.000000000000 rss=0
+second ret=-1 killed=0 wall=0.000000000000 cpu=0.000000000000 rss=0
+probe_certificate {"proof":"GLOBAL_OPTIMUM","global_exact":true,"graph_ready":true,"n":180,"chains":3,"nodes":226981,"states":669781,"setup":0.167388369,"score_lower":27.825589578313,"score_upper":27.825589578313,"raw_lo":"543036092079198184981765","raw_upper":"543036092079199234016505","scale":72057594037927936,"normalizer":27083486,"time":0.303928178,"expanded_labels":180,"cuts":2}
+{"proof":"GLOBAL_OPTIMUM","global_exact":true,"score_lo":27.825589578300,"score_upper":27.825589579313,"mode":"exact","chains":3,"graph_ready":true,"bound_conflict":false}

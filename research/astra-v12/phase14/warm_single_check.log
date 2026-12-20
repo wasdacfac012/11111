@@ -1,0 +1,8 @@
+C13-03 21.7716957663 0.12871863600048528 32568 {'proof': 'GLOBAL_OPTIMUM', 'global_exact': True, 'width': 2, 'mode': 'exact', 'score': 21.771695766266, 'wall': 0.121619877, 'rss_kib': 32568}
+C13-07 20.9966790802 0.7252741009997408 60856 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 3, 'mode': 'rolling-warm', 'score': 20.996679080245, 'wall': 0.717045918, 'rss_kib': 60856}
+C13-08 20.4327615587 3.2826757689999795 64716 {'proof': 'GLOBAL_OPTIMUM', 'global_exact': True, 'width': 3, 'mode': 'exact', 'score': 20.432761558743, 'wall': 3.274788471, 'rss_kib': 64716}
+C13-12 31.1925608965 3.293030412999542 82712 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 4, 'mode': 'rolling-warm', 'score': 31.192560896472, 'wall': 3.282060393, 'rss_kib': 82584}
+R05_500_3_normal 25.4436261446 1.7173329829993236 69392 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 3, 'mode': 'rolling-warm', 'score': 25.443626144599, 'wall': 1.709452323, 'rss_kib': 69392}
+D1-01 45.0983801577 3.95399909400021 78688 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 453, 'mode': 'mature', 'score': 45.098380157664, 'wall': 3.943334039, 'rss_kib': 78688}
+DS-06 29.6424412434 3.9597610290002194 84680 {'proof': 'INCUMBENT', 'global_exact': False, 'width': 12, 'mode': 'mature', 'score': 29.642441243352, 'wall': 3.944693126, 'rss_kib': 84680}
+PASS 112 small exact, 7 revealed development, 119 legal runs, peak RSS 84680

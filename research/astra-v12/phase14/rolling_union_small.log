@@ -1,0 +1,9 @@
+24 5 12 731 2 0 0
+48 12 34 2015 4 0 0
+72 17 48 2873 5 0 0
+96 23 62 3498 7 0 0
+120 28 80 4296 9 0 0
+144 37 110 5514 12 0 0
+168 42 121 6357 13 0 0
+192 46 129 7084 14 0 0
+PASS 192 complete sampled graphs 46 enumerated sampled geometric paths 129 all geometric paths 7084 strict tangent prunes 14 strict affine prunes 0 improved 0 total gains 0

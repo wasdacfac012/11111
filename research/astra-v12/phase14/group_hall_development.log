@@ -1,0 +1,66 @@
+=== D1-01.bin
+base 1222522 bottleneck 1369139 witness 8332498845
+target 2369138 infeas 0 rounds 3 arc_deleted 203917 node_deleted 52905 last_base 1228388 proven 1369139 next_limit 2369138 sec 0.725201
+target 1869137 infeas 0 rounds 3 arc_deleted 204244 node_deleted 70919 last_base 1229259 proven 1369139 next_limit 1869137 sec 1.39962
+target 1619137 infeas 0 rounds 3 arc_deleted 204434 node_deleted 91472 last_base 1229259 proven 1369139 next_limit 1619137 sec 1.99754
+target 1494137 infeas 1 rounds 2 arc_deleted 204541 node_deleted 104763 last_base 1380318 proven 1494138 next_limit 1619137 sec 2.31714
+target 1619136 infeas 0 rounds 3 arc_deleted 204434 node_deleted 91472 last_base 1229259 proven 1494138 next_limit 1619136 sec 2.85566
+target 1556636 infeas 1 rounds 4 arc_deleted 204696 node_deleted 145328 last_base 1757198 proven 1556637 next_limit 1619136 sec 3.43184
+certified 1556637 sec 3.43204
+=== D1-03.bin
+base 16761862 bottleneck 18131233 witness 6812429810
+target 19131232 infeas 0 rounds 3 arc_deleted 156989 node_deleted 5422 last_base 16761862 proven 18131233 next_limit 19131232 sec 0.430755
+target 18631231 infeas 0 rounds 4 arc_deleted 158222 node_deleted 9570 last_base 16909259 proven 18131233 next_limit 18631231 sec 1.00624
+target 18381231 infeas 0 rounds 3 arc_deleted 158699 node_deleted 11959 last_base 16940289 proven 18131233 next_limit 18381231 sec 1.48052
+target 18256231 infeas 1 rounds 2 arc_deleted 158598 node_deleted 10903 last_base 16940289 proven 18256232 next_limit 18381231 sec 1.81326
+target 18381230 infeas 0 rounds 3 arc_deleted 158699 node_deleted 11959 last_base 16940289 proven 18256232 next_limit 18381230 sec 2.21149
+target 18318730 infeas 1 rounds 3 arc_deleted 158826 node_deleted 12835 last_base 18454173 proven 18318731 next_limit 18381230 sec 2.64632
+certified 18318731 sec 2.64636
+=== D1-05.bin
+base 83834 bottleneck 309266 witness 4081407220
+target 1309265 infeas 0 rounds 3 arc_deleted 44757 node_deleted 5614 last_base 111680 proven 309266 next_limit 1309265 sec 0.0624347
+target 809264 infeas 0 rounds 4 arc_deleted 45027 node_deleted 7451 last_base 146223 proven 309266 next_limit 809264 sec 0.131849
+target 559264 infeas 1 rounds 2 arc_deleted 45089 node_deleted 6917 last_base 146223 proven 559265 next_limit 809264 sec 0.170859
+target 809263 infeas 0 rounds 4 arc_deleted 45027 node_deleted 7451 last_base 146223 proven 559265 next_limit 809263 sec 0.261528
+target 684263 infeas 0 rounds 4 arc_deleted 45069 node_deleted 7813 last_base 146223 proven 559265 next_limit 684263 sec 0.360207
+target 621763 infeas 0 rounds 4 arc_deleted 45095 node_deleted 8136 last_base 146223 proven 559265 next_limit 621763 sec 0.426744
+certified 559265 sec 0.426832
+=== D1-12.bin
+base 86962 bottleneck 432460 witness 4234291823
+target 1432459 infeas 0 rounds 3 arc_deleted 38531 node_deleted 5797 last_base 91039 proven 432460 next_limit 1432459 sec 0.0451564
+target 932458 infeas 0 rounds 3 arc_deleted 38752 node_deleted 6965 last_base 94422 proven 432460 next_limit 932458 sec 0.0872343
+target 682458 infeas 0 rounds 3 arc_deleted 38849 node_deleted 7652 last_base 94422 proven 432460 next_limit 682458 sec 0.128705
+target 557458 infeas 1 rounds 2 arc_deleted 38922 node_deleted 7376 last_base 266857 proven 557459 next_limit 682458 sec 0.157238
+target 682457 infeas 0 rounds 3 arc_deleted 38849 node_deleted 7652 last_base 94422 proven 557459 next_limit 682457 sec 0.198727
+target 619957 infeas 1 rounds 2 arc_deleted 38888 node_deleted 7128 last_base 244855 proven 619958 next_limit 682457 sec 0.227962
+certified 619958 sec 0.22804
+=== DS-04.bin
+base 17906586 bottleneck 18704087 witness 8092593377
+target 19704086 infeas 1 rounds 2 arc_deleted 55517 node_deleted 7585 last_base 18913289 proven 19704087 next_limit 8092593377 sec 0.125517
+target 21704086 infeas 0 rounds 2 arc_deleted 53877 node_deleted 1618 last_base 17906586 proven 19704087 next_limit 21704086 sec 0.265887
+target 20704085 infeas 0 rounds 2 arc_deleted 54743 node_deleted 3299 last_base 17906586 proven 19704087 next_limit 20704085 sec 0.404394
+target 20204085 infeas 0 rounds 3 arc_deleted 55111 node_deleted 4935 last_base 17906586 proven 19704087 next_limit 20204085 sec 0.763875
+target 19954085 infeas 0 rounds 3 arc_deleted 55306 node_deleted 6141 last_base 17906586 proven 19704087 next_limit 19954085 sec 0.973788
+target 19829085 infeas 1 rounds 3 arc_deleted 56236 node_deleted 18757 last_base 19763624 proven 19829086 next_limit 19954085 sec 1.16111
+certified 19829086 sec 1.16125
+=== DS-06.bin
+base 77815731 bottleneck 79924103 witness 7066058369
+target 80924102 infeas 0 rounds 3 arc_deleted 141646 node_deleted 12828 last_base 77815731 proven 79924103 next_limit 80924102 sec 0.375042
+target 80424101 infeas 0 rounds 3 arc_deleted 142777 node_deleted 22178 last_base 77852543 proven 79924103 next_limit 80424101 sec 0.736567
+target 80174101 infeas 1 rounds 3 arc_deleted 143224 node_deleted 28820 last_base 80323234 proven 80174102 next_limit 80424101 sec 1.0787
+target 80424100 infeas 0 rounds 3 arc_deleted 142777 node_deleted 22178 last_base 77852543 proven 80174102 next_limit 80424100 sec 1.4896
+target 80299100 infeas 1 rounds 3 arc_deleted 143023 node_deleted 25496 last_base 80323234 proven 80299101 next_limit 80424100 sec 1.81216
+target 80424099 infeas 0 rounds 3 arc_deleted 142777 node_deleted 22178 last_base 77852543 proven 80299101 next_limit 80424099 sec 2.17245
+certified 80299101 sec 2.17249
+=== DS-08.bin
+base 11818095 bottleneck 12510204 witness 2502616512
+target 13510203 infeas 0 rounds 2 arc_deleted 48139 node_deleted 9977 last_base 11818095 proven 12510204 next_limit 13510203 sec 0.049775
+target 13010202 infeas 0 rounds 3 arc_deleted 49360 node_deleted 13185 last_base 11818095 proven 12510204 next_limit 13010202 sec 0.114025
+target 12760202 infeas 1 rounds 3 arc_deleted 50175 node_deleted 16710 last_base 12161690 proven 12760203 next_limit 13010202 sec 0.167318
+target 13010201 infeas 0 rounds 3 arc_deleted 49360 node_deleted 13185 last_base 11818095 proven 12760203 next_limit 13010201 sec 0.226791
+target 12885201 infeas 0 rounds 3 arc_deleted 49698 node_deleted 14291 last_base 11818095 proven 12760203 next_limit 12885201 sec 0.284435
+target 12822701 infeas 0 rounds 3 arc_deleted 50004 node_deleted 15807 last_base 11891471 proven 12760203 next_limit 12822701 sec 0.341811
+certified 12760203 sec 0.341919
+=== DS-11.bin
+base 0 bottleneck 0 witness 0
+certified 0 sec 4.2695e-05

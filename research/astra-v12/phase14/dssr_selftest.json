@@ -1,0 +1,10 @@
+{
+  "instances": 100,
+  "enumerated_paths": 36177,
+  "distinct_paths": 1715,
+  "independent_oracles": 600,
+  "adaptive_rounds": 538,
+  "clipped": 92,
+  "exact_return": 508,
+  "failures": 0
+}

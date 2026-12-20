@@ -1,0 +1,3 @@
+Tangent passes=24 calls=3833856 leaves=54054 complete=0
+single exact validated progress=7624 states=7176
+{"proof":"GLOBAL_OPTIMUM","global_exact":true,"width":4,"mode":"exact","score":20.823442676905,"wall":3.244647416,"rss_kib":24784}

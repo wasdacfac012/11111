@@ -1,0 +1,57 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "mixed",
+      "command": []
+    },
+    "v13": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen",
+        "{limit}",
+        "affine",
+        "full"
+      ]
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase14/bin/warm_portfolio_frozen",
+        "auto",
+        "{limit}",
+        "{seed}"
+      ]
+    }
+  },
+  "workers": 2,
+  "cpus": [
+    6,
+    7
+  ],
+  "rounds": 2,
+  "internal": 4.12,
+  "external": 4.3,
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "as_limit": 268435456,
+  "data": "/workspace/scratch/ccb9fc102510/phase14/benchmark/blind",
+  "manifest_sha": "ba2a25201225757206f1cbc601210fd0163e1cc75cffc7ffaa192879e1108b9e",
+  "formal": true,
+  "freeze": "/workspace/scratch/ccb9fc102510/phase14/benchmark/freeze.json",
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen": "3b0c2c07cf05254639cf6d1e0a786567835b378a9ae23ff1e153e7bcec712bed",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/classify": "5ced88586f12ca6425666f489dc2c54b45dc15baa876c7a938b84d96773f78be",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/flat": "5dff9fe44bebd2e87efb7ba03b028cf1bc84c9ddf48b93b01758745c4c7403d3",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/free": "c686b71404886853764dae4f677cce41c12c1fc842e631b4a5278bd00ff58f70",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/lattice": "ab5cee3cd98f35b0b5d64c1d1ab50fa849ff3f7bafad8a37504b723bbbd35b5b",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/tight": "48a62428d18a4f77d33572ba76e5eb91f676bfbe22c8cda694007161b1bb46da",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/v10repo": "223a9ac23546f8888395176df45c89ac4be11b97c163483af8d82101a89a4fdd",
+    "/workspace/scratch/ccb9fc102510/phase14/bin/warm_portfolio_frozen": "cb9873c6ef048d1cd08d34376c5f264259a2fcf94b917a44be45c57c94902c96",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/scorer": "ef7cec631992b9cce0db3d6e5709fc95ff019f39e1bfec03f2f556ff55f419c8"
+  },
+  "selection": null,
+  "cwd": "/workspace/scratch/ccb9fc102510",
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

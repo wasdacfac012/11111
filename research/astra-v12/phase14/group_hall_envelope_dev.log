@@ -1,0 +1,133 @@
+==== 1000000 D1-01.bin
+base 1222522 node_bn 1369139 arc_bn 1369139 witness 8332498845 uniq 217 time 0.325709
+corridor 2369139 edges 493341 tooDense 0 time 0.38729
+iter 0 K 48 uniq 217 add 83079 offset 1305601 oldE 493341 newE 476419 inf 0 time 0.5581
+iter 1 K 48 uniq 213 add 0 offset 1305601 oldE 476419 newE 476419 inf 0 time 0.725103
+iter 2 K 48 uniq 208 add 0 offset 1305601 oldE 476419 newE 476419 inf 0 time 0.942028
+iter 3 K 48 uniq 225 add 0 offset 1305601 oldE 476419 newE 476419 inf 0 time 1.16927
+final 1369139 target 2369139 time 1.16934
+status 0
+==== 1000000 D1-03.bin
+base 16761862 node_bn 18131233 arc_bn 18131233 witness 6812429810 uniq 237 time 0.285686
+corridor 19131233 edges 547237 tooDense 0 time 0.380053
+iter 0 K 48 uniq 237 add 563847 offset 17325709 oldE 547237 newE 415622 inf 0 time 0.681299
+iter 1 K 48 uniq 232 add 0 offset 17325709 oldE 415622 newE 415622 inf 0 time 0.999161
+iter 2 K 48 uniq 243 add 0 offset 17325709 oldE 415622 newE 415622 inf 0 time 1.28938
+iter 3 K 48 uniq 232 add 0 offset 17325709 oldE 415622 newE 415622 inf 0 time 1.55488
+final 18131233 target 19131233 time 1.55497
+status 0
+==== 1000000 D1-05.bin
+base 83834 node_bn 309266 arc_bn 309266 witness 4081407220 uniq 114 time 0.0646724
+corridor 1309266 edges 57476 tooDense 0 time 0.0723911
+iter 0 K 48 uniq 114 add 14414 offset 98248 oldE 57476 newE 57195 inf 0 time 0.126605
+iter 1 K 48 uniq 134 add 0 offset 98248 oldE 57195 newE 57195 inf 0 time 0.173509
+iter 2 K 48 uniq 127 add 0 offset 98248 oldE 57195 newE 57195 inf 0 time 0.211383
+iter 3 K 48 uniq 148 add 0 offset 98248 oldE 57195 newE 57195 inf 0 time 0.250229
+final 309266 target 1309266 time 0.250865
+status 0
+==== 1000000 D1-12.bin
+base 86962 node_bn 325123 arc_bn 432460 witness 4234291823 uniq 130 time 0.0571409
+corridor 1432460 edges 46359 tooDense 0 time 0.0636691
+iter 0 K 48 uniq 130 add 16197 offset 103159 oldE 46359 newE 46136 inf 0 time 0.113574
+iter 1 K 48 uniq 142 add 0 offset 103159 oldE 46136 newE 46136 inf 0 time 0.16183
+iter 2 K 48 uniq 158 add 0 offset 103159 oldE 46136 newE 46133 inf 0 time 0.20497
+iter 3 K 48 uniq 154 add 52 offset 103211 oldE 46133 newE 46133 inf 0 time 0.246578
+final 432460 target 1432460 time 0.246664
+status 0
+==== 1000000 DS-04.bin
+base 17906586 node_bn 18561570 arc_bn 18704087 witness 8092593377 uniq 249 time 0.177406
+corridor 19704087 edges 158796 tooDense 0 time 0.212013
+iter 0 K 48 uniq 249 add 362827 offset 18269413 oldE 158796 newE 131503 inf 0 time 0.419437
+iter 1 K 48 uniq 254 add 0 offset 18269413 oldE 131503 newE 131496 inf 0 time 0.621173
+iter 2 K 48 uniq 242 add 0 offset 18269413 oldE 131496 newE 131496 inf 0 time 0.810144
+iter 3 K 48 uniq 233 add 0 offset 18269413 oldE 131496 newE 131494 inf 0 time 0.992794
+final 18704087 target 19704087 time 0.992873
+status 0
+==== 1000000 DS-06.bin
+base 77815731 node_bn 79924103 arc_bn 79924103 witness 7066058369 uniq 236 time 0.305995
+corridor 80924103 edges 327938 tooDense 0 time 0.368838
+iter 0 K 48 uniq 236 add 4294967295 offset 77815731 oldE 327938 newE 0 inf 1 time 0.645521
+final 80924104 target 80924103 time 0.645557
+status 0
+==== 1000000 DS-08.bin
+base 11818095 node_bn 12510204 arc_bn 12510204 witness 2502616512 uniq 163 time 0.0632398
+corridor 13510204 edges 104197 tooDense 0 time 0.0717402
+iter 0 K 48 uniq 163 add 921246 offset 12739341 oldE 104197 newE 27383 inf 0 time 0.124114
+iter 1 K 48 uniq 178 add 186597 offset 12925938 oldE 27383 newE 24874 inf 0 time 0.165397
+iter 2 K 48 uniq 159 add 0 offset 12925938 oldE 24874 newE 24857 inf 0 time 0.202655
+iter 3 K 48 uniq 159 add 0 offset 12925938 oldE 24857 newE 24857 inf 0 time 0.23841
+final 12925938 target 13510204 time 0.238446
+status 0
+==== 1000000 DS-11.bin
+base 0 node_bn 0 arc_bn 0 witness 0 uniq 12 time 6.8804e-05
+corridor 0 edges 13 tooDense 0 time 0.000110107
+final 0 target 0 time 0.000113782
+status 0
+==== 10000000 D1-01.bin
+base 1222522 node_bn 1369139 arc_bn 1369139 witness 8332498845 uniq 217 time 0.307858
+corridor 11369139 edges 7099512 tooDense 0 time 0.506273
+iter 0 K 48 uniq 217 add 83079 offset 1305601 oldE 7099512 newE 6966203 inf 0 time 1.9971
+iter 1 K 48 uniq 225 add 0 offset 1305601 oldE 6966203 newE 6966203 inf 0 time 3.2291
+iter 2 K 48 uniq 208 add 0 offset 1305601 oldE 6966203 newE 6966203 inf 0 time 4.45596
+iter 3 K 48 uniq 226 add 0 offset 1305601 oldE 6966203 newE 6966203 inf 0 time 5.79221
+final 1369139 target 11369139 time 5.79224
+status 0
+==== 10000000 D1-03.bin
+base 16761862 node_bn 18131233 arc_bn 18131233 witness 6812429810 uniq 237 time 0.253598
+corridor 28131233 edges 6199311 tooDense 0 time 0.520422
+iter 0 K 48 uniq 237 add 563847 offset 17325709 oldE 6199311 newE 5643164 inf 0 time 1.39513
+iter 1 K 48 uniq 250 add 0 offset 17325709 oldE 5643164 newE 5643164 inf 0 time 2.20039
+iter 2 K 48 uniq 252 add 0 offset 17325709 oldE 5643164 newE 5643164 inf 0 time 2.96918
+iter 3 K 48 uniq 236 add 0 offset 17325709 oldE 5643164 newE 5643164 inf 0 time 3.75588
+final 18131233 target 28131233 time 3.75591
+status 0
+==== 10000000 D1-05.bin
+base 83834 node_bn 309266 arc_bn 309266 witness 4081407220 uniq 114 time 0.0498737
+corridor 10309266 edges 429559 tooDense 0 time 0.0620372
+iter 0 K 48 uniq 114 add 4121 offset 87955 oldE 429559 newE 429396 inf 0 time 0.143795
+iter 1 K 48 uniq 142 add 0 offset 87955 oldE 429396 newE 429396 inf 0 time 0.218436
+iter 2 K 48 uniq 121 add 0 offset 87955 oldE 429396 newE 429396 inf 0 time 0.287138
+iter 3 K 48 uniq 123 add 0 offset 87955 oldE 429396 newE 429396 inf 0 time 0.352886
+final 309266 target 10309266 time 0.352922
+status 0
+==== 10000000 D1-12.bin
+base 86962 node_bn 325123 arc_bn 432460 witness 4234291823 uniq 130 time 0.0433488
+corridor 10432460 edges 316006 tooDense 0 time 0.0528052
+iter 0 K 48 uniq 130 add 14136 offset 101098 oldE 316006 newE 315520 inf 0 time 0.11828
+iter 1 K 48 uniq 132 add 0 offset 101098 oldE 315520 newE 315520 inf 0 time 0.189377
+iter 2 K 48 uniq 152 add 0 offset 101098 oldE 315520 newE 315520 inf 0 time 0.255763
+iter 3 K 48 uniq 153 add 0 offset 101098 oldE 315520 newE 315520 inf 0 time 0.320148
+final 432460 target 10432460 time 0.320184
+status 0
+==== 10000000 DS-04.bin
+base 17906586 node_bn 18561570 arc_bn 18704087 witness 8092593377 uniq 249 time 0.166338
+corridor 28704087 edges 1077334 tooDense 0 time 0.219358
+iter 0 K 48 uniq 249 add 362827 offset 18269413 oldE 1077334 newE 1029768 inf 0 time 0.450133
+iter 1 K 48 uniq 225 add 0 offset 18269413 oldE 1029768 newE 1029768 inf 0 time 0.685844
+iter 2 K 48 uniq 246 add 0 offset 18269413 oldE 1029768 newE 1029768 inf 0 time 0.921848
+iter 3 K 48 uniq 231 add 0 offset 18269413 oldE 1029768 newE 1029768 inf 0 time 1.19511
+final 18704087 target 28704087 time 1.19519
+status 0
+==== 10000000 DS-06.bin
+base 77815731 node_bn 79924103 arc_bn 79924103 witness 7066058369 uniq 236 time 0.295355
+corridor 89924103 edges 4386963 tooDense 0 time 0.505422
+iter 0 K 48 uniq 236 add 3519519 offset 81335250 oldE 4386963 newE 2160416 inf 0 time 1.26166
+iter 1 K 48 uniq 232 add 0 offset 81335250 oldE 2160416 newE 2160416 inf 0 time 1.65861
+iter 2 K 48 uniq 246 add 0 offset 81335250 oldE 2160416 newE 2160416 inf 0 time 2.04446
+iter 3 K 48 uniq 241 add 0 offset 81335250 oldE 2160416 newE 2160416 inf 0 time 2.43399
+final 81335250 target 89924103 time 2.43402
+status 0
+==== 10000000 DS-08.bin
+base 11818095 node_bn 12510204 arc_bn 12510204 witness 2502616512 uniq 163 time 0.0497
+corridor 22510204 edges 1614427 tooDense 0 time 0.0732339
+iter 0 K 48 uniq 163 add 910746 offset 12728841 oldE 1614427 newE 1434868 inf 0 time 0.241589
+iter 1 K 48 uniq 167 add 0 offset 12728841 oldE 1434868 newE 1434868 inf 0 time 0.451688
+iter 2 K 48 uniq 152 add 0 offset 12728841 oldE 1434868 newE 1434868 inf 0 time 0.630873
+iter 3 K 48 uniq 150 add 0 offset 12728841 oldE 1434868 newE 1434868 inf 0 time 0.815834
+final 12728841 target 22510204 time 0.815925
+status 0
+==== 10000000 DS-11.bin
+base 0 node_bn 0 arc_bn 0 witness 0 uniq 12 time 6.624e-05
+corridor 0 edges 13 tooDense 0 time 0.000147302
+final 0 target 0 time 0.000157567
+status 0

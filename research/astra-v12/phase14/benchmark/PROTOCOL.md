@@ -51,3 +51,19 @@ taskset -c 6,7 python phase14/benchmark/harness.py bench \
 ```
 
 此外用公共非盲开发种子验证全部24题生成路径（仅保留独立验证日志 `dev_generator_check.log`，全部见证合法），不读取正式种子；故障烟测 `dev_failure_smoke` 明确使 /bin/false 非零退出，确认计0分。
+
+## 归档移机复现（非新盲测）
+
+归档需要保留 `replay_required_paths.txt` 列出的完整相对路径（冻结前所有依赖源码/二进制、24题输入/见证及记录）；`old/`、`phase12/`、`phase13/`、`phase14/` 相对位置不变。新机器若兼容原二进制，可直接验证；否则先在**独立解压副本**重编译，绝不能覆盖原正式工作树：
+
+```bash
+# 在新解压副本根目录，选择两枚获准CPU；下面6、7仅示例。
+taskset -c 6,7 bash phase14/benchmark/replay_build.sh
+taskset -c 6,7 python phase14/benchmark/replay_relocate.py \
+  --dest phase14/benchmark/replay_new_machine --allow-rebuilt-binaries
+# 上一步会输出完整定时复现命令，仍为同一已公开输入，不称盲测。
+```
+
+若使用档案中原二进制，不需要 rebuild 或 allow-rebuilt-binaries。脚本匹配所有源码哈希，允许明确记录重编译后的新二进制哈希而不篡改旧冻结；另存原冻结SHA、重定位后机器配置/CPU和所有变化记录。创建新目录，输入通过符号链接指向原归档，不修改原数据。移机后的比较结果可能受CPU、编译器、时钟、启发式扰动影响；原正式数值仅指原环境。
+
+注意：当前 harness 仅用新副本中的 freeze 记录执行相同定时网格，仍会标注其程序化 `formal=true`（协议执行完整）；重定位记录中的 `replay_not_independent_blind=true` 明确区分其为事后复现，无论结果是否一致均不得将其称为新独立盲集。

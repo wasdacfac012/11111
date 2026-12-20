@@ -1,0 +1,200 @@
+g++ (Debian 14.2.0-19) 14.2.0
+BUILD_EXIT=0
+REPLAY ONLY, seed already revealed; no new blind claim.
+Relocated hash differences in rebuilt binaries 2
+To reproduce timed evaluation: taskset -c 6,7 python /tmp/astra14-replay-apcax5di/phase14/benchmark/harness.py bench --data /tmp/astra14-replay-apcax5di/phase14/benchmark/replay_rebuilt/data --dest /tmp/astra14-replay-apcax5di/phase14/benchmark/replay_rebuilt/results --freeze /tmp/astra14-replay-apcax5di/phase14/benchmark/replay_rebuilt/freeze_relocated.json --workers 2 --rounds 2
+[
+  {
+    "file": "/tmp/astra14-replay-apcax5di/phase13/bin/chain_resource_frozen",
+    "archived_sha256": "3b0c2c07cf05254639cf6d1e0a786567835b378a9ae23ff1e153e7bcec712bed",
+    "recompiled_sha256": "18b45d971f3de6bd73febe5b196791a82e03eb4aac6eb0dcd4c9501f313b4d77"
+  },
+  {
+    "file": "/tmp/astra14-replay-apcax5di/phase14/bin/warm_rolling_frozen",
+    "archived_sha256": "b37a118b565223ad0971eb9f172fdf8209c7375730c261998ec6400a43be7cc0",
+    "recompiled_sha256": "0ed704f96004e5bfa1f543ab126d31305ee0c7ce91dabc6bec868beeb12c27ae"
+  }
+]
+total frozen binaries: 12
+round 1 C14-01 [('candidate', 'OK', 31.5718290016), ('v13', 'OK', 31.5718290016), ('baseline', 'OK', 31.5718290016)]
+{
+  "blind-chains": {
+    "cases": 1,
+    "runs": 3,
+    "solvers": {
+      "baseline": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.009433403000002727,
+        "mean_cpu_s": 0.006300999999999999,
+        "max_rss_kib": 14908,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.017493352000201412,
+        "mean_cpu_s": 0.013728,
+        "max_rss_kib": 14196,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      },
+      "v13": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.007962028000292776,
+        "mean_cpu_s": 0.0045049999999999995,
+        "max_rss_kib": 14908,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 1,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "candidate": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "v13": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      }
+    }
+  },
+  "ALL": {
+    "cases": 1,
+    "runs": 3,
+    "solvers": {
+      "baseline": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.009433403000002727,
+        "mean_cpu_s": 0.006300999999999999,
+        "max_rss_kib": 14908,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.017493352000201412,
+        "mean_cpu_s": 0.013728,
+        "max_rss_kib": 14196,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      },
+      "v13": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.007962028000292776,
+        "mean_cpu_s": 0.0045049999999999995,
+        "max_rss_kib": 14908,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 1,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "candidate": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "v13": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 4,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": false
+}
+REBUILT_SMOKE_EXIT=0
+3b0c2c07cf05254639cf6d1e0a786567835b378a9ae23ff1e153e7bcec712bed  phase13/bin/chain_resource_original_name
+b37a118b565223ad0971eb9f172fdf8209c7375730c261998ec6400a43be7cc0  phase14/bin/rolling_original_name
+REPLAY ONLY, seed already revealed; no new blind claim.
+Relocated hash differences in rebuilt binaries 0
+To reproduce timed evaluation: taskset -c 6,7 python /tmp/astra14-replay-apcax5di/phase14/benchmark/harness.py bench --data /tmp/astra14-replay-apcax5di/phase14/benchmark/replay_exact_rebuilt/data --dest /tmp/astra14-replay-apcax5di/phase14/benchmark/replay_exact_rebuilt/results --freeze /tmp/astra14-replay-apcax5di/phase14/benchmark/replay_exact_rebuilt/freeze_relocated.json --workers 2 --rounds 2

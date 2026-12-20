@@ -1,0 +1,7 @@
+warm_portfolio branch=v10repo mode=mature-fallback chains=13 span=0.073672400000 graph_ready=0 global_exact=0 probe_score=23.152530010693 probe_upper=100.000000000000 mature_score=27.286037154027 final=27.286037154027 score_upper=100.000000000000 wall=4.020665419000
+classifier ret=0 killed=0 wall=0.012790290000 cpu=0.010838000000 rss=2048
+probe ret=0 killed=0 wall=0.259578051000 cpu=0.254712000000 rss=60040 lastlog=[{"proof":"GRAPH_CAP","global_exact":false,"graph_ready":false,"n":398,"chains":13,"nodes":240161,"states":0,"setup":0,"score_lower":23.152530010693,"score_upper":100,"raw_lo":"999619227517119758920840","raw_upper":"4317537768250123252400128","scale":72057594037927936,"normalizer":59917873,"time":0.220735943,"expanded_labels":0,"cuts":0}]
+first ret=0 killed=0 wall=3.742678666000 cpu=3.683008000000 rss=16684
+second ret=-1 killed=0 wall=0.000000000000 cpu=0.000000000000 rss=0
+probe_certificate {"proof":"GRAPH_CAP","global_exact":false,"graph_ready":false,"n":398,"chains":13,"nodes":240161,"states":0,"setup":0,"score_lower":23.152530010693,"score_upper":100,"raw_lo":"999619227517119758920840","raw_upper":"4317537768250123252400128","scale":72057594037927936,"normalizer":59917873,"time":0.220735943,"expanded_labels":0,"cuts":0}
+{"proof":"PORTFOLIO_INCUMBENT","global_exact":false,"score_lo":27.286037154000,"score_upper":100.000000000000,"mode":"mature-fallback","chains":13,"graph_ready":false,"bound_conflict":false}

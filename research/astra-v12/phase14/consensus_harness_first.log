@@ -1,0 +1,55 @@
+126 passed 832176 160779
+D1-01 pair OK -0.0 0.3233
+D1-02 pair OK -0.0 0.2473
+D1-03 pair OK -0.0 0.33
+D1-04 pair OK -0.0 0.0421
+D1-05 pair OK -0.0 0.0247
+D1-07 pair OK -0.0 0.326
+D1-11 pair OK -0.0 0.0108
+D1-12 pair OK -0.0 0.0155
+D1-13 pair OK -0.0 0.1785
+D1-15 pair OK -0.0 0.2469
+D1-20 pair OK -0.0 0.0007
+D1-24 pair OK -0.0 0.0014
+D2-01 pair OK -0.0 0.1413
+D2-03 pair OK -0.0 0.2007
+D2-04 pair OK -0.0 0.191
+D2-05 pair OK -0.0 0.0684
+D2-08 pair OK 0.001628146 0.013
+D2-10 pair OK -0.0 0.2557
+D2-12 pair OK -0.0 0.021
+D2-13 pair OK -0.0 0.1229
+D2-20 pair OK -0.0 0.0005
+D2-23 pair OK -0.0 0.2817
+D2-25 pair OK 0.001219473 0.0439
+DS-01 pair OK -0.0 0.3041
+DS-02 pair OK -0.0 0.2685
+DS-03 pair OK -0.0 0.2435
+DS-04 pair OK -0.0 0.044
+DS-05 pair OK 0.076629716 0.069
+DS-06 pair OK -0.0 0.3219
+DS-07 pair OK -0.0 0.0546
+DS-08 pair OK 0.002696993 0.033
+DS-09 pair OK -0.0 0.0004
+DS-10 pair OK -0.0 0.0003
+DS-11 pair OK 0.0 0.0004
+DS-12 pair OK -0.0 0.0008
+Traceback (most recent call last):
+  File "/workspace/scratch/ccb9fc102510/phase14/consensus_dev.py", line 57, in <module>
+    if 'dev' in sys.argv:dev()
+                         ^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase14/consensus_dev.py", line 51, in dev
+    z=go(f,pp,m,d/f'{tag}.{m}.out',1.5)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ccb9fc102510/phase14/consensus_dev.py", line 14, in go
+    d=json.loads(out.with_suffix('.err').read_text())
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

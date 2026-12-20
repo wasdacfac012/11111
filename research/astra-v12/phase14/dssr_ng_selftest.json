@@ -1,0 +1,9 @@
+{
+  "instances": 120,
+  "enumerated_paths": 82792,
+  "distinct_paths": 3754,
+  "oracle_calls": 816,
+  "adaptive_rounds": 1386,
+  "clipped_calls": 104,
+  "failures": 0
+}

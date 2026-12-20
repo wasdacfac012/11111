@@ -1,0 +1,18 @@
+===DS-06
+smooth 0.024 60 loss=577.653 elapsed=0.50865
+smooth 0.005 60 loss=514.724 elapsed=0.698708
+smooth 0.001 56 loss=504.941 elapsed=0.8958
+smooth 0.024 60 loss=566.427 elapsed=1.31928
+smooth 0.005 60 loss=510.479 elapsed=1.44409
+smooth 0.001 60 loss=501.744 elapsed=1.56575
+n 480 top 5040222273 constant -3823592363 cutoff 9120626207 suffix_extra 2013369562 witness_score 17.292164753171 root_ub 43.0480147606 time 2.152878653
+n 480 static_witness 7016740456 cutoff 9120626207 pruned 1 pruned_static 105 infeasible 1 sec 0.353875
+===D1-01
+smooth 0.024 60 loss=783.859 elapsed=0.89693
+smooth 0.005 0 loss=713.606 elapsed=0.901836
+smooth 0.024 60 loss=777.386 elapsed=1.46232
+smooth 0.005 60 loss=710.625 elapsed=1.67125
+smooth 0.001 51 loss=698.852 elapsed=1.85023
+n 453 top 6966601248 constant -3816908983 cutoff 9281169782 suffix_extra 942191189 witness_score 21.433446066533 root_ub 54.2210701178 time 2.893798723
+n 453 static_witness 8338978123 cutoff 9281169782 pruned 1 pruned_static 59 infeasible 1 sec 0.219832
+===DS-11

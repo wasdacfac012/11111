@@ -1,0 +1,364 @@
+{
+  "freeze_sha256": "719439b90bdc0635fef7162cfa2c90a22aec1d82e1fa4172c078116780471076",
+  "manifest_sha256": "2b525b577e156c7fbd80cae3067c3c17755354627c58d7519dd52c82436ab195",
+  "seed_commitment": "c7f721489517d0f80d7a46101904b505c504efc29c4ca017ebd7318a032e679c",
+  "immutable_sources": 34,
+  "immutable_binaries": 12,
+  "prior_manifest_disjoint": 5,
+  "chronological_log_sequence_verified": true,
+  "all_120_grid_seed_cpu_order_verified": true,
+  "independent_decimal_and_integer_checks_verified": true,
+  "valid_runs": 120,
+  "statuses": {
+    "OK": 120
+  },
+  "summaries": {
+    "blind-chains": {
+      "baseline": {
+        "total": 264.9170306594,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.119516525999643,
+        "max_rss_kib": 85592,
+        "mean_cpu_s": 2.6992666666666665
+      },
+      "candidate": {
+        "total": 265.3893859662,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 3.776205594000203,
+        "max_rss_kib": 85292,
+        "mean_cpu_s": 1.5986524583333332
+      },
+      "v13": {
+        "total": 252.9943702062,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.155799880999439,
+        "max_rss_kib": 89516,
+        "mean_cpu_s": 2.3626123333333333
+      },
+      "delta_vs_mixed": {
+        "delta": 0.4723553068000008,
+        "wins": 3,
+        "ties": 9,
+        "losses": 0
+      },
+      "delta_vs_V13": {
+        "delta": 12.395015760000001,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    "blind-ordinary": {
+      "baseline": {
+        "total": 384.3674368762,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.132840983999813,
+        "max_rss_kib": 100880,
+        "mean_cpu_s": 3.6858937083333334
+      },
+      "candidate": {
+        "total": 384.03365539865,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 3.9574298890001955,
+        "max_rss_kib": 85280,
+        "mean_cpu_s": 3.5659049583333333
+      },
+      "delta_vs_mixed": {
+        "delta": -0.3337814775500014,
+        "wins": 5,
+        "ties": 1,
+        "losses": 6
+      }
+    },
+    "ALL": {
+      "baseline": {
+        "total": 649.2844675356,
+        "run_count": 48,
+        "statuses": {
+          "OK": 48
+        },
+        "max_wall_s": 4.132840983999813,
+        "max_rss_kib": 100880,
+        "mean_cpu_s": 3.1925801875
+      },
+      "candidate": {
+        "total": 649.42304136485,
+        "run_count": 48,
+        "statuses": {
+          "OK": 48
+        },
+        "max_wall_s": 3.9574298890001955,
+        "max_rss_kib": 85292,
+        "mean_cpu_s": 2.5822787083333334
+      },
+      "v13": {
+        "total": 252.9943702062,
+        "run_count": 24,
+        "statuses": {
+          "OK": 24
+        },
+        "max_wall_s": 4.155799880999439,
+        "max_rss_kib": 89516,
+        "mean_cpu_s": 2.3626123333333333
+      },
+      "delta_vs_mixed": {
+        "delta": 0.1385738292499994,
+        "wins": 8,
+        "ties": 10,
+        "losses": 6
+      },
+      "delta_vs_V13": {
+        "delta": 12.395015760000001,
+        "wins": 7,
+        "ties": 5,
+        "losses": 0
+      }
+    }
+  },
+  "certificate_distribution": {
+    "blind-chains": {
+      "candidate": {
+        "per_round": {
+          "1": 8,
+          "2": 8
+        },
+        "both_rounds": [
+          "CT-01",
+          "CT-02",
+          "CT-03",
+          "CT-04",
+          "CT-05",
+          "CT-08",
+          "CT-09",
+          "CT-12"
+        ],
+        "report_types": {
+          "GLOBAL_OPTIMUM": 16,
+          "INCUMBENT": 8
+        }
+      },
+      "v13": {
+        "per_round": {
+          "1": 5,
+          "2": 5
+        },
+        "both_rounds": [
+          "CT-01",
+          "CT-02",
+          "CT-04",
+          "CT-05",
+          "CT-09"
+        ],
+        "report_types": {
+          "GLOBAL_OPTIMUM": 10,
+          "TIME_FRONTIER_CAP": 11,
+          "MEMORY_FRONTIER_CAP": 3
+        }
+      }
+    },
+    "blind-ordinary": {
+      "candidate": {
+        "per_round": {
+          "1": 1,
+          "2": 1
+        },
+        "both_rounds": [
+          "OT-V1-20"
+        ],
+        "report_types": {
+          "INCUMBENT": 22,
+          "GLOBAL_OPTIMUM": 2
+        }
+      }
+    }
+  },
+  "proof_records": 72,
+  "upper_conflicts": 0,
+  "own_interval_conflicts": 0,
+  "exact_claim_below_best": 0,
+  "claimed_score_mismatches": 0,
+  "attribution": {
+    "blind-chains": {
+      "exact_with_tangent_complete": {
+        "1": {
+          "cases": [
+            "CT-01",
+            "CT-02",
+            "CT-03",
+            "CT-08"
+          ],
+          "delta_mixed": 0.012959911700001214,
+          "delta_v13": 0.0419556735000004,
+          "tangent_completes": 4,
+          "exact": 4
+        },
+        "2": {
+          "cases": [
+            "CT-01",
+            "CT-02",
+            "CT-03",
+            "CT-08"
+          ],
+          "delta_mixed": 0.013001617500002283,
+          "delta_v13": 0.0419556735000004,
+          "tangent_completes": 4,
+          "exact": 4
+        }
+      },
+      "exact_other_or_tangent_incomplete": {
+        "1": {
+          "cases": [
+            "CT-04",
+            "CT-05",
+            "CT-09",
+            "CT-12"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.06269781510000172,
+          "tangent_completes": 0,
+          "exact": 4
+        },
+        "2": {
+          "cases": [
+            "CT-04",
+            "CT-05",
+            "CT-09",
+            "CT-12"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.06269781510000172,
+          "tangent_completes": 0,
+          "exact": 4
+        }
+      },
+      "rolling-warm": {
+        "1": {
+          "cases": [
+            "CT-06",
+            "CT-07",
+            "CT-10",
+            "CT-11"
+          ],
+          "delta_mixed": 0.45937454219999907,
+          "delta_v13": 12.2903622714,
+          "tangent_completes": 0,
+          "exact": 0
+        },
+        "2": {
+          "cases": [
+            "CT-06",
+            "CT-07",
+            "CT-10",
+            "CT-11"
+          ],
+          "delta_mixed": 0.45937454219999907,
+          "delta_v13": 12.2903622714,
+          "tangent_completes": 0,
+          "exact": 0
+        }
+      }
+    },
+    "blind-ordinary": {
+      "mature_width_gt16": {
+        "1": {
+          "cases": [
+            "OT-V1-01",
+            "OT-V1-02",
+            "OT-V1-05",
+            "OT-V2-03",
+            "OT-V2-13",
+            "OT-V2-22",
+            "OT-V3-04",
+            "OT-V3-15",
+            "OT-V3-23"
+          ],
+          "delta_mixed": -0.1676310543000099,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        },
+        "2": {
+          "cases": [
+            "OT-V1-01",
+            "OT-V1-02",
+            "OT-V1-05",
+            "OT-V2-03",
+            "OT-V2-13",
+            "OT-V2-22",
+            "OT-V3-04",
+            "OT-V3-15",
+            "OT-V3-23"
+          ],
+          "delta_mixed": -0.21311464930000668,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        }
+      },
+      "mature_possible_initial_probe": {
+        "1": {
+          "cases": [
+            "OT-V1-03",
+            "OT-V2-12"
+          ],
+          "delta_mixed": -0.18345613209999456,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        },
+        "2": {
+          "cases": [
+            "OT-V1-03",
+            "OT-V2-12"
+          ],
+          "delta_mixed": -0.10336111939999526,
+          "delta_v13": 0.0,
+          "tangent_completes": 0,
+          "exact": 0
+        }
+      },
+      "exact_with_tangent_complete": {
+        "1": {
+          "cases": [
+            "OT-V1-20"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.0,
+          "tangent_completes": 1,
+          "exact": 1
+        },
+        "2": {
+          "cases": [
+            "OT-V1-20"
+          ],
+          "delta_mixed": 0.0,
+          "delta_v13": 0.0,
+          "tangent_completes": 1,
+          "exact": 1
+        }
+      }
+    }
+  },
+  "notes": [
+    "Certificate audit checks consistency only against observed legal solutions; Tide emits a final exact flag, not a numeric bound or an independently replayable full mathematical proof.",
+    "Exact with completed tangent means that a completed tangent search is logged somewhere in that case, not that it is proven to be the only stage producing the final proof.",
+    "Tide logs do not include mature same-run witness score; no causal rolling gain inferred solely from mode-specific paired deltas.",
+    "Mature width >16 bypasses narrow probe gate. Mature width <=16 with no tangent record may have attempted a failed sparse graph build; logs do not establish it.",
+    "This audit reads final results and does not update any original freeze, input, output, or formal result."
+  ]
+}

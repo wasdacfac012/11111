@@ -1,0 +1,127 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "mixed",
+      "command": []
+    },
+    "v13": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen",
+        "{limit}",
+        "affine",
+        "full"
+      ]
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase14/bin/warm_portfolio_frozen",
+        "auto",
+        "{limit}",
+        "{seed}"
+      ]
+    }
+  },
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen": "3b0c2c07cf05254639cf6d1e0a786567835b378a9ae23ff1e153e7bcec712bed",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/classify": "5ced88586f12ca6425666f489dc2c54b45dc15baa876c7a938b84d96773f78be",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/flat": "5dff9fe44bebd2e87efb7ba03b028cf1bc84c9ddf48b93b01758745c4c7403d3",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/free": "c686b71404886853764dae4f677cce41c12c1fc842e631b4a5278bd00ff58f70",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/lattice": "ab5cee3cd98f35b0b5d64c1d1ab50fa849ff3f7bafad8a37504b723bbbd35b5b",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/tight": "48a62428d18a4f77d33572ba76e5eb91f676bfbe22c8cda694007161b1bb46da",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/v10repo": "223a9ac23546f8888395176df45c89ac4be11b97c163483af8d82101a89a4fdd",
+    "/workspace/scratch/ccb9fc102510/phase14/bin/warm_portfolio_frozen": "cb9873c6ef048d1cd08d34376c5f264259a2fcf94b917a44be45c57c94902c96",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/scorer": "ef7cec631992b9cce0db3d6e5709fc95ff019f39e1bfec03f2f556ff55f419c8",
+    "/workspace/scratch/ccb9fc102510/phase14/bin/warm_chain_probe_frozen": "c7ee9b56b06045b29ce5cbc6aefe9ebe8d0cc09ec732119960bc4324bd28440a",
+    "/workspace/scratch/ccb9fc102510/phase14/bin/warm_v10_frozen": "878a194a73e8bdc1805cab47247c5740297c86f7ac484a415bf3a4c91ae6c7a3",
+    "/workspace/scratch/ccb9fc102510/phase14/bin/warm_rolling_frozen": "b37a118b565223ad0971eb9f172fdf8209c7375730c261998ec6400a43be7cc0"
+  },
+  "sources": {
+    "/workspace/scratch/ccb9fc102510/phase14/benchmark/harness.py": "b48ad8c1c6159eed884796d8c91e153b1df8e03689520fbeadcc8d23fb43fa1b",
+    "/workspace/scratch/ccb9fc102510/phase14/benchmark/generate.py": "cbc7fccb9cd2789140387593dc9b9d1938ee717ac277f719eb736772e40d9b09",
+    "/workspace/scratch/ccb9fc102510/phase13/benchmark.py": "bae4619f5d5acb7f3669c526094d8b10185ea10b359c72eb61f2e290a936898e",
+    "/workspace/scratch/ccb9fc102510/phase13/make_bench_data.py": "27b016aa34eefc7f92678f8e1202221cfa4d6b271fb71d1889588280c332b5d4",
+    "/workspace/scratch/ccb9fc102510/phase12/make_bench_data.py": "5c084f1f2cad936a9e6aa0e5cef744cfdf44af32114ef8c7759849a57314f587",
+    "/workspace/scratch/ccb9fc102510/old/Astra_V11_samples.py": "8ec3768911d6c268187df228271c16483f17e1c08f3370804f35959217690b1a",
+    "/workspace/scratch/ccb9fc102510/old/Astra_V11.cpp": "29b3b71386c2402d3b0b0465164dfcdf32410ab86cf37af7e95b3019cfe7adfb",
+    "/workspace/scratch/ccb9fc102510/phase12/baseline_classify.cpp": "64b99d5b8c207152116143663075f1a47e70f002d2c58e2d171d1375a447b337",
+    "/workspace/scratch/ccb9fc102510/phase12/baseline_Astra_V10.cpp": "16cfca0f1973a9f3f737b603082fb6317140d235703c2abd018ebe268f8fa84c",
+    "/workspace/scratch/ccb9fc102510/phase12/baseline_V10_instrumented.cpp": "dc562bb9f990284b84ff5801f6b9b9c84b3829b34d65575f949473ce046bb502",
+    "/workspace/scratch/ccb9fc102510/phase12/local_scorer.cpp": "b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/phase13/AstraChainResource.cpp": "7b5d16f525f3c39deb2d7a2e79a73420cdc850ff3a1e7bd01f888b351e170ef0",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/phase12/AstraChainExact.cpp": "3c608336d797eb9bd1ccc5c45a8356789c6fd023a32817b14a4c9005cf58e311",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/phase12/pareto_envelope.hpp": "b7a5534e7ed51cf42c26d994f94a440b232c21830d3e731f4f16d0c7dc3aae32",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/old/AstraJoint.cpp": "f56a8015f755140e15ae07604c812e0d02ca1b97cf3f910044ab5a95a8b72e56",
+    "/workspace/scratch/ccb9fc102510/phase14/benchmark/blind_seed_commitment.txt": "72b9358077a0e480c9ba388fecaa83252e08e716918508f38db86328f6e465c3",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_portfolio.cpp": "3696151c6f8954c389c0e9818eec1df5183ee9761b31009fdf193e1837b53454",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_chain_probe.cpp": "8794719ada6035e793680b66b818cfa8d0943b42bb8fe261304a61390229cb2e",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_chain_core.hpp": "c8c77254a21c13bafe9f24dc9217cc24e6454dc1a8eb8a084f4280c3eb20d0f0",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_v10.cpp": "515f44fbeb74387f06375dbfee5cda123f0f1edb84206ded48877ec0db997847",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_make_v10.py": "c8f3092e4a3a2435f81410c5a2c0fbaa63f4ac456a34c6a3fb74f3acbd4c7491",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_rolling_frozen.cpp": "e3756af455cdd5c463e2b266d26d8542d0507ebb2ec19a586b72e74fb482b7fd",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_build.sh": "7ea9271856695be0a37baffa2234b13db0fee1c5697693b870ddc4c4d30d8a15",
+    "/workspace/scratch/ccb9fc102510/phase14/warm_frozen.sha256": "bd7d5b8703b9f3812219f94869dc3fcd4d3900ef7071d5a04c34861bf011a349",
+    "/workspace/scratch/ccb9fc102510/phase12/stage_wrapper.cpp": "d170a495e48051afefebb187c1dabc6c78e2cca0a2db835781586d7552d9f283",
+    "/workspace/scratch/ccb9fc102510/phase12/pareto_envelope.hpp": "b7a5534e7ed51cf42c26d994f94a440b232c21830d3e731f4f16d0c7dc3aae32",
+    "/workspace/scratch/ccb9fc102510/old/AstraJoint.cpp": "f56a8015f755140e15ae07604c812e0d02ca1b97cf3f910044ab5a95a8b72e56",
+    "/workspace/scratch/ccb9fc102510/phase13/baseline_V47_cxx17.cpp": "9c4176c4014f2c3d09020b4b5e521de281347d8d7701a1a41d917c856acbf94a",
+    "/workspace/scratch/ccb9fc102510/phase13/AstraChainResource.cpp": "7b5d16f525f3c39deb2d7a2e79a73420cdc850ff3a1e7bd01f888b351e170ef0"
+  },
+  "binaries_extra": [
+    "phase14/bin/warm_chain_probe_frozen",
+    "phase14/bin/warm_v10_frozen",
+    "phase14/bin/warm_rolling_frozen",
+    "phase13/bin/classify",
+    "phase13/bin/flat",
+    "phase13/bin/free",
+    "phase13/bin/lattice",
+    "phase13/bin/tight"
+  ],
+  "sources_extra": [
+    "phase14/warm_portfolio.cpp",
+    "phase14/warm_chain_probe.cpp",
+    "phase14/warm_chain_core.hpp",
+    "phase14/warm_v10.cpp",
+    "phase14/warm_make_v10.py",
+    "phase14/warm_rolling_frozen.cpp",
+    "phase14/warm_build.sh",
+    "phase14/warm_frozen.sha256",
+    "phase12/stage_wrapper.cpp",
+    "phase12/pareto_envelope.hpp",
+    "phase12/baseline_V10_instrumented.cpp",
+    "phase12/baseline_classify.cpp",
+    "old/AstraJoint.cpp",
+    "old/Astra_V11.cpp",
+    "phase13/baseline_V47_cxx17.cpp",
+    "phase13/AstraChainResource.cpp"
+  ],
+  "blind_seed_commitment": "0f0ce7e1a040f9de59fe77d67b2e0e6e4424cbd0243ba266a0dc715ea792f6dd",
+  "case_roles": {
+    "blind-chains": [
+      "baseline",
+      "v13",
+      "candidate"
+    ],
+    "blind-ordinary": [
+      "baseline",
+      "candidate"
+    ]
+  },
+  "rounds": 2,
+  "workers": 2,
+  "internal": 4.12,
+  "external": 4.3,
+  "as_limit": 268435456,
+  "cpus": [
+    6,
+    7
+  ],
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cwd": "/workspace/scratch/ccb9fc102510",
+  "note": "two rounds reversed per case; fixed shared seed pair; V13 only on targeted chains"
+}

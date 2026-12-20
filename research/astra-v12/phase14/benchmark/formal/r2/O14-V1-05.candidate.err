@@ -1,0 +1,14 @@
+warm_portfolio branch=tight mode=mature-only chains=196 graph_ready=0 global_exact=0 overhead=0.0123775
+{"proof":"PORTFOLIO_INCUMBENT","global_exact":false,"score_lo":0,"score_upper":100,"mode":"mature-only","chains":196,"graph_ready":false}
+start 0.04818 pts 19.263385 smith 0.997611 bill 0.997628 tau 4890.21
+p0 w240 t0.2754 seq327 prep0.039 wave0.188 tau3255 fit0.059 eta12.00 pressure0.60 exp1.165 peak27.399460 b0.999946 ratio0.97724 best27.3994599
+p1 w405 t0.5127 seq327 prep0.039 wave0.198 tau3130 fit0.081 eta12.26 pressure0.60 exp1.120 peak27.381433 b0.999984 ratio0.99326 best27.3994599
+p2 w570 t0.8953 seq327 prep0.055 wave0.327 tau4173 fit0.029 eta12.83 pressure0.60 exp1.132 peak27.402182 b0.999914 ratio0.96412 best27.4021820
+p3 w735 t1.2816 seq327 prep0.047 wave0.339 tau3814 fit0.053 eta12.85 pressure0.60 exp1.099 peak27.410355 b0.999928 ratio0.96988 best27.4103552
+p4 w900 t1.7399 seq327 prep0.038 wave0.420 tau2670 fit0.103 eta12.98 pressure0.60 exp1.070 peak27.411321 b0.999979 ratio0.99120 best27.4113209
+p5 w970 t2.3552 seq327 prep0.051 wave0.565 tau4890 fit0.021 eta13.54 pressure0.60 exp1.085 peak27.397454 b0.999998 ratio0.99900 best27.4113209
+p6 w970 t3.0445 seq327 prep0.051 wave0.638 tau3255 fit0.043 eta14.30 pressure0.60 exp1.033 peak27.353202 b0.999857 ratio0.94013 best27.4113209
+p7 w570 t3.4669 seq327 prep0.055 wave0.367 tau3130 fit0.062 eta13.79 pressure0.60 exp1.022 peak27.383971 b0.999982 ratio0.99252 best27.4113209
+exact 0 checks1226254 cmp42713088 width243 leaves0 mis0
+integer 5 cap 27.4401822510 score 27.4113209035 gap 0.0288613475
+Pool 1725 nodes226924 arcs899624 keep14999 passes15 labels0 phase0.206 solve0.412 pre27.41132090 mid27.41132090 post27.41132090

@@ -1,0 +1,14 @@
+{
+  "boundary_checks": 15294,
+  "synthetic_cases": 72,
+  "structural_permutations": 844,
+  "budget_legal": 621,
+  "plane_tests": 397,
+  "root_nonanchor_tests": 325,
+  "root_nonanchor_pruned": 0,
+  "witness_anchored_root_certs": 62,
+  "branch_cuts": 221,
+  "nonanchor_branch_cut": 162,
+  "checked_descendants": 547,
+  "leaf_evals": 80
+}

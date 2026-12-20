@@ -1,0 +1,299 @@
+round 1 C14-01 [('candidate', 'OK', 31.5718290016), ('v13', 'OK', 31.5718290016), ('baseline', 'OK', 31.5718290016)]
+round 1 C14-02 [('candidate', 'OK', 17.6766650548), ('v13', 'OK', 17.6766650548), ('baseline', 'OK', 17.6766650548)]
+round 1 C14-03 [('candidate', 'OK', 21.6796616619), ('v13', 'OK', 21.6796616619), ('baseline', 'OK', 21.6796616619)]
+round 1 C14-04 [('candidate', 'OK', 17.2118274167), ('v13', 'OK', 17.2118274167), ('baseline', 'OK', 17.2118274167)]
+round 1 C14-05 [('candidate', 'OK', 27.8255895783), ('v13', 'OK', 27.8255895783), ('baseline', 'OK', 27.8255895783)]
+round 1 C14-06 [('candidate', 'OK', 29.432909835), ('v13', 'OK', 25.3057469329), ('baseline', 'OK', 29.432909835)]
+round 1 C14-07 [('candidate', 'OK', 21.1731494296), ('v13', 'OK', 18.6933893249), ('baseline', 'OK', 21.1731494296)]
+round 1 C14-08 [('baseline', 'OK', 14.9025687118), ('v13', 'OK', 14.9002478408), ('candidate', 'OK', 14.9024341998)]
+round 1 C14-09 [('baseline', 'OK', 32.3904059369), ('v13', 'OK', 32.3904059369), ('candidate', 'OK', 32.3904059369)]
+round 1 C14-10 [('candidate', 'OK', 25.1001783226), ('v13', 'OK', 24.0714358683), ('baseline', 'OK', 25.1001783226)]
+round 1 C14-11 [('baseline', 'OK', 30.6520176041), ('v13', 'OK', 25.4810394875), ('candidate', 'OK', 30.9806843594)]
+round 1 C14-12 [('candidate', 'OK', 19.3134037506), ('v13', 'OK', 19.3134037506), ('baseline', 'OK', 19.3134037506)]
+round 1 O14-V1-01 [('baseline', 'OK', 48.4267485201), ('candidate', 'OK', 48.4380564563)]
+round 1 O14-V1-02 [('baseline', 'OK', 44.7299350509), ('candidate', 'OK', 44.7264108895)]
+round 1 O14-V1-03 [('candidate', 'OK', 34.6261164826), ('baseline', 'OK', 34.6121662103)]
+round 1 O14-V1-05 [('baseline', 'OK', 27.4113209035), ('candidate', 'OK', 27.4336058611)]
+round 1 O14-V1-20 [('baseline', 'OK', 30.7819518495), ('candidate', 'OK', 30.7819518495)]
+round 1 O14-V2-03 [('candidate', 'OK', 33.4365717623), ('baseline', 'OK', 33.3610991028)]
+round 1 O14-V2-12 [('candidate', 'OK', 27.3015698507), ('baseline', 'OK', 27.2892728316)]
+round 1 O14-V2-13 [('baseline', 'OK', 25.9338183725), ('candidate', 'OK', 25.9475358763)]
+round 1 O14-V2-22 [('baseline', 'OK', 29.0222316405), ('candidate', 'OK', 29.0246243137)]
+round 1 O14-V3-04 [('baseline', 'OK', 32.8475844388), ('candidate', 'OK', 32.7974454933)]
+round 1 O14-V3-15 [('candidate', 'OK', 28.1684058848), ('baseline', 'OK', 28.1684058848)]
+round 1 O14-V3-23 [('candidate', 'OK', 27.1601763803), ('baseline', 'OK', 27.157424758)]
+round 2 C14-01 [('baseline', 'OK', 31.5718290016), ('v13', 'OK', 31.5718290016), ('candidate', 'OK', 31.5718290016)]
+round 2 C14-02 [('baseline', 'OK', 17.6766650548), ('v13', 'OK', 17.6766650548), ('candidate', 'OK', 17.6766650548)]
+round 2 C14-03 [('baseline', 'OK', 21.6796616619), ('v13', 'OK', 21.6796616619), ('candidate', 'OK', 21.6796616619)]
+round 2 C14-04 [('baseline', 'OK', 17.2118274167), ('v13', 'OK', 17.2118274167), ('candidate', 'OK', 17.2118274167)]
+round 2 C14-05 [('baseline', 'OK', 27.8255895783), ('v13', 'OK', 27.8255895783), ('candidate', 'OK', 27.8255895783)]
+round 2 C14-06 [('baseline', 'OK', 29.432909835), ('v13', 'OK', 25.3057469329), ('candidate', 'OK', 29.432909835)]
+round 2 C14-07 [('baseline', 'OK', 21.1731494296), ('v13', 'OK', 18.6933893249), ('candidate', 'OK', 21.1731494296)]
+round 2 C14-08 [('candidate', 'OK', 14.9024773679), ('v13', 'OK', 14.9002478408), ('baseline', 'OK', 14.9024555982)]
+round 2 C14-09 [('candidate', 'OK', 32.3904059369), ('v13', 'OK', 32.3904059369), ('baseline', 'OK', 32.3904059369)]
+round 2 C14-10 [('baseline', 'OK', 25.1001783226), ('v13', 'OK', 24.0714358683), ('candidate', 'OK', 25.1001783226)]
+round 2 C14-11 [('candidate', 'OK', 30.9806843594), ('v13', 'OK', 25.4810394875), ('baseline', 'OK', 30.6620554571)]
+round 2 C14-12 [('baseline', 'OK', 19.3134037506), ('v13', 'OK', 19.3134037506), ('candidate', 'OK', 19.3134037506)]
+round 2 O14-V1-01 [('candidate', 'OK', 48.4727961644), ('baseline', 'OK', 48.4727961644)]
+round 2 O14-V1-02 [('candidate', 'OK', 44.740267495), ('baseline', 'OK', 44.740267495)]
+round 2 O14-V1-03 [('baseline', 'OK', 34.6128405375), ('candidate', 'OK', 34.6247796976)]
+round 2 O14-V1-05 [('candidate', 'OK', 27.4113209035), ('baseline', 'OK', 27.4336058611)]
+round 2 O14-V1-20 [('candidate', 'OK', 30.7819518495), ('baseline', 'OK', 30.7819518495)]
+round 2 O14-V2-03 [('baseline', 'OK', 33.3602401128), ('candidate', 'OK', 33.415686336)]
+round 2 O14-V2-12 [('baseline', 'OK', 27.2521226991), ('candidate', 'OK', 27.286037154)]
+round 2 O14-V2-13 [('candidate', 'OK', 25.9375904528), ('baseline', 'OK', 25.937089516)]
+round 2 O14-V2-22 [('candidate', 'OK', 28.998872895), ('baseline', 'OK', 29.042632714)]
+round 2 O14-V3-04 [('candidate', 'OK', 32.8140825528), ('baseline', 'OK', 32.8350374094)]
+round 2 O14-V3-15 [('baseline', 'OK', 28.1684058848), ('candidate', 'OK', 28.1684058848)]
+round 2 O14-V3-23 [('baseline', 'OK', 27.3755254228), ('candidate', 'OK', 27.0181908603)]
+{
+  "blind-chains": {
+    "cases": 12,
+    "runs": 72,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 288.9351686736,
+        "folded25": 601.94826807,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.116763969001113,
+        "mean_cpu_s": 2.368447625,
+        "max_rss_kib": 69996,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 289.25876013125,
+        "folded25": 602.6224169401041,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.063944792000257,
+        "mean_cpu_s": 1.92392275,
+        "max_rss_kib": 88352,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 276.1212418552,
+        "folded25": 575.2525871983333,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.17110457400031,
+        "mean_cpu_s": 2.214312,
+        "max_rss_kib": 102808,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 289.25876013125,
+        "baseline": 288.9351686736,
+        "delta": 0.32359145765000186,
+        "folded25_delta": 0.6741488701041705,
+        "wins": 1,
+        "ties": 10,
+        "losses": 1
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 289.25876013125,
+        "baseline": 276.1212418552,
+        "delta": 13.137518276050002,
+        "folded25_delta": 27.36982974177084,
+        "wins": 5,
+        "ties": 7,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 0.32383612268771955
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 0.0002446650377176951
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 13.13776294108772
+      }
+    }
+  },
+  "blind-ordinary": {
+    "cases": 12,
+    "runs": 48,
+    "solvers": {
+      "baseline": {
+        "cases": 12,
+        "total": 389.87723761485,
+        "folded25": 812.2442450309375,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.1168950219998806,
+        "mean_cpu_s": 3.6924856666666668,
+        "max_rss_kib": 122248,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 12,
+        "total": 389.75622667305,
+        "folded25": 811.9921389021875,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.113161093000599,
+        "mean_cpu_s": 3.6659842916666667,
+        "max_rss_kib": 120440,
+        "global_both_rounds_claimed": [
+          "O14-V1-20"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 12,
+        "candidate": 389.75622667305,
+        "baseline": 389.87723761485,
+        "delta": -0.12101094180000516,
+        "folded25_delta": -0.2521061287500107,
+        "wins": 5,
+        "ties": 3,
+        "losses": 4
+      }
+    },
+    "reported_upper_coverage": 12,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 12,
+        "gap": 740.904714234672
+      },
+      "candidate": {
+        "coverage": 12,
+        "gap": 741.0257251764721
+      }
+    }
+  },
+  "ALL": {
+    "cases": 24,
+    "runs": 120,
+    "solvers": {
+      "baseline": {
+        "cases": 24,
+        "total": 678.81240628845,
+        "folded25": 707.0962565504688,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.1168950219998806,
+        "mean_cpu_s": 3.030466645833333,
+        "max_rss_kib": 122248,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 24,
+        "total": 679.0149868043,
+        "folded25": 707.3072779211459,
+        "status": {
+          "OK": 48
+        },
+        "max_wall_s": 4.113161093000599,
+        "mean_cpu_s": 2.7949535208333334,
+        "max_rss_kib": 120440,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12",
+          "O14-V1-20"
+        ]
+      },
+      "v13": {
+        "cases": 12,
+        "total": 276.1212418552,
+        "folded25": 575.2525871983333,
+        "status": {
+          "OK": 24
+        },
+        "max_wall_s": 4.17110457400031,
+        "mean_cpu_s": 2.214312,
+        "max_rss_kib": 102808,
+        "global_both_rounds_claimed": [
+          "C14-01",
+          "C14-02",
+          "C14-03",
+          "C14-04",
+          "C14-05",
+          "C14-12"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 24,
+        "candidate": 679.0149868043,
+        "baseline": 678.81240628845,
+        "delta": 0.2025805158499967,
+        "folded25_delta": 0.2110213706770799,
+        "wins": 6,
+        "ties": 13,
+        "losses": 5
+      },
+      "V13": {
+        "cases": 12,
+        "candidate": 289.25876013125,
+        "baseline": 276.1212418552,
+        "delta": 13.137518276050002,
+        "folded25_delta": 27.36982974177084,
+        "wins": 5,
+        "ties": 7,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 24,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 24,
+        "gap": 741.2285503573597
+      },
+      "candidate": {
+        "coverage": 24,
+        "gap": 741.0259698415098
+      },
+      "v13": {
+        "coverage": 12,
+        "gap": 13.13776294108772
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 166,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": true
+}

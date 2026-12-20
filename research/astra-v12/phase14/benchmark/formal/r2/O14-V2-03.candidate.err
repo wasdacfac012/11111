@@ -1,0 +1,2 @@
+warm_portfolio branch=v10repo mode=mature-only chains=431 graph_ready=0 global_exact=0 overhead=0.0141415
+{"proof":"PORTFOLIO_INCUMBENT","global_exact":false,"score_lo":0,"score_upper":100,"mode":"mature-only","chains":431,"graph_ready":false}

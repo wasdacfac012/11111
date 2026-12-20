@@ -1,0 +1,182 @@
+fresh root /tmp/astra14-replay-apcax5di
+REPLAY ONLY, seed already revealed; no new blind claim.
+Relocated hash differences in rebuilt binaries 0
+To reproduce timed evaluation: taskset -c 6,7 python /tmp/astra14-replay-apcax5di/phase14/benchmark/harness.py bench --data /tmp/astra14-replay-apcax5di/phase14/benchmark/replay/data --dest /tmp/astra14-replay-apcax5di/phase14/benchmark/replay/results --freeze /tmp/astra14-replay-apcax5di/phase14/benchmark/replay/freeze_relocated.json --workers 2 --rounds 2
+All 24 witnesses pass score/constraint audit.
+round 1 C14-01 [('candidate', 'OK', 31.5718290016), ('v13', 'OK', 31.5718290016), ('baseline', 'OK', 31.5718290016)]
+{
+  "blind-chains": {
+    "cases": 1,
+    "runs": 3,
+    "solvers": {
+      "baseline": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.01246792199981428,
+        "mean_cpu_s": 0.009901,
+        "max_rss_kib": 14960,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.01143717899958574,
+        "mean_cpu_s": 0.009415999999999999,
+        "max_rss_kib": 14248,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      },
+      "v13": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.007641271000466077,
+        "mean_cpu_s": 0.0044989999999999995,
+        "max_rss_kib": 14960,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 1,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "candidate": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "v13": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      }
+    }
+  },
+  "ALL": {
+    "cases": 1,
+    "runs": 3,
+    "solvers": {
+      "baseline": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.01246792199981428,
+        "mean_cpu_s": 0.009901,
+        "max_rss_kib": 14960,
+        "global_both_rounds_claimed": []
+      },
+      "candidate": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.01143717899958574,
+        "mean_cpu_s": 0.009415999999999999,
+        "max_rss_kib": 14248,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      },
+      "v13": {
+        "cases": 1,
+        "total": 31.5718290016,
+        "folded25": 789.29572504,
+        "status": {
+          "OK": 1
+        },
+        "max_wall_s": 0.007641271000466077,
+        "mean_cpu_s": 0.0044989999999999995,
+        "max_rss_kib": 14960,
+        "global_both_rounds_claimed": [
+          "C14-01"
+        ]
+      }
+    },
+    "comparisons": {
+      "mixed": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      },
+      "V13": {
+        "cases": 1,
+        "candidate": 31.5718290016,
+        "baseline": 31.5718290016,
+        "delta": 0.0,
+        "folded25_delta": 0.0,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "reported_upper_coverage": 1,
+    "upper_gaps_by_solver": {
+      "baseline": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "candidate": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      },
+      "v13": {
+        "coverage": 1,
+        "gap": 4.172306944383308e-11
+      }
+    }
+  },
+  "certificate_audit": {
+    "reported_records": 4,
+    "upper_below_best": 0,
+    "interval_own_bad": 0,
+    "note": "Cross-check solver-reported intervals, not independent proof of validity."
+  },
+  "formal": false
+}
+Relocation with archived executable bytes verified; source rebuild next.

@@ -1,0 +1,28 @@
+phase14/warm_portfolio.cpp: OK
+phase14/warm_chain_probe.cpp: OK
+phase14/warm_chain_core.hpp: OK
+phase14/warm_v10.cpp: OK
+phase14/warm_make_v10.py: OK
+phase14/warm_rolling_frozen.cpp: OK
+phase14/warm_build.sh: OK
+phase14/bin/warm_portfolio_frozen: OK
+phase14/bin/warm_chain_probe_frozen: OK
+phase14/bin/warm_v10_frozen: OK
+phase14/bin/warm_rolling_frozen: OK
+phase13/bin/classify: OK
+phase13/bin/flat: OK
+phase13/bin/free: OK
+phase13/bin/lattice: OK
+phase13/bin/tight: OK
+phase12/stage_wrapper.cpp: OK
+phase12/pareto_envelope.hpp: OK
+phase12/baseline_V10_instrumented.cpp: OK
+phase12/baseline_classify.cpp: OK
+old/AstraJoint.cpp: OK
+old/Astra_V11.cpp: OK
+phase13/baseline_V47_cxx17.cpp: OK
+phase13/AstraChainResource.cpp: OK
+Frozen phase14/benchmark/freeze.json 2a63f544b68ee00f429df3fc6340a66a412295a44b4ac436b0b800f6232c57ac
+phase14/benchmark/blind 24 manifest_sha256 ba2a25201225757206f1cbc601210fd0163e1cc75cffc7ffaa192879e1108b9e
+Generation finished: candidate freeze preserved 2a63f544b68ee00f429df3fc6340a66a412295a44b4ac436b0b800f6232c57ac
+All 24 witnesses pass score/constraint audit.
