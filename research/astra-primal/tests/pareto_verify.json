@@ -1,0 +1,16 @@
+{
+  "seed": 170393,
+  "cases": 240,
+  "unsupported_counterexample": true,
+  "block_pair_bounds": 240,
+  "block_precedence_exact": 194,
+  "envelope_intervals": 320,
+  "envelope_strictly_below_one_anchor": 266,
+  "structural_permutations": 974986,
+  "feasible_permutations": 784047,
+  "pair_delta_checks": 123611,
+  "labels_plain": 109402,
+  "labels_old": 61808,
+  "labels_new": 61570,
+  "cases_new_reduces_old": 47
+}

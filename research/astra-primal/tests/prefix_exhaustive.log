@@ -1,0 +1,1 @@
+PASS cases=120 seed=10540667317 permutations=785946 feasible=35245 planted_suboptimal=71 variants=[120, 120, 120] nodes=123750 budget_cuts=4065 upper_cuts=24189
