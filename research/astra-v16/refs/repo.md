@@ -1,0 +1,24 @@
+# 研究仓库去重记录
+
+## 2026-12-20 16:54 UTC 首查
+
+GitHub 接口列出全部 9 个分支，再按分支读取头提交。下表反映查询时点，结论取自对应版本的研究档案。下列历史试验未在本轮重跑。
+
+| 分支 | 提交 | 当时提交说明 |
+|---|---|---|
+| experiment/astra-f14b | [65ef2c1a01d5d6ead86485e6aef333daebc4b962](https://github.com/wasdacfac012/11111/commit/65ef2c1a01d5d6ead86485e6aef333daebc4b962) | 在相同 S02 输入上交错复测 F13、F14、F14B 和 M04，存档 300 份合法输出 |
+| experiment/astra-v10 | [21953246a2124b68b1e29331d2c795c530242eec](https://github.com/wasdacfac012/11111/commit/21953246a2124b68b1e29331d2c795c530242eec) | 保存 Astra V10 实验版，S03 两轮平均提升 1.003038 分 |
+| experiment/astra-v47 | [e94b8478b1d92383bffd20d641d307b0020de49a](https://github.com/wasdacfac012/11111/commit/e94b8478b1d92383bffd20d641d307b0020de49a) | 保存 Astra V47 实验版，S03 三轮均分 907.608231 |
+| main | [e039f086a5e4558326ff4eb93189a68ea2b7c5cb](https://github.com/wasdacfac012/11111/commit/e039f086a5e4558326ff4eb93189a68ea2b7c5cb) | 补齐 F13 与 F15 在 T08、X25 和 S03 的三种子对照与复判 |
+| research/astra-primal-replication | [a7d2b80850bf9ccd340d6f598ebb645b5df6cf41](https://github.com/wasdacfac012/11111/commit/a7d2b80850bf9ccd340d6f598ebb645b5df6cf41) | Archive Astra Beacon, matched F15/Tide benchmark and signed-fragment tests |
+| research/astra-v12 | [f2480e288e954a9f1ee96c2445bf03b722dd3ef9](https://github.com/wasdacfac012/11111/commit/f2480e288e954a9f1ee96c2445bf03b722dd3ef9) | Archive Astra V12 research: verified bounds, exact chain solvers, frozen A/B results (no baseline promotion) |
+| research/astra-v13 | [557ae7dc4fad688c68849bbde95e41a1959ef79d](https://github.com/wasdacfac012/11111/commit/557ae7dc4fad688c68849bbde95e41a1959ef79d) | Astra V13: sparse exact resource DAG, rank diffusion and independent narrow-chain blind results |
+| research/astra-v14 | [b4fef42f75f83ec150922eebe6bdcc451842c809](https://github.com/wasdacfac012/11111/commit/b4fef42f75f83ec150922eebe6bdcc451842c809) | Add V14 formal paired trials, certificate audits, literature and reproducible research |
+| research/astra-v15 | [2421733d48a638fee95cf0036fca4c5ce5e0b5b5](https://github.com/wasdacfac012/11111/commit/2421733d48a638fee95cf0036fca4c5ce5e0b5b5) | Record first independent blind test, adaptive ceilings, and seven parallel research tracks |
+
+### 影响本轮的结果
+
+- [V15 检查点](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/CHECKPOINT.md)及[逐题上界](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/adaptive_bounds.csv)。逐行十进制复加，S03-05、12、18 比 V11 分别收紧 0.032853944466、0.006908355421、0.026593280331，合计 0.066355580218。上界从 917.639359835372 更新为 917.573004255154。CSV 中 V15a 的显示均分为 908.56991926975，两项显示值相减为 9.003084985404。复加只核算表值，未重建原始证书。限这套本地输入。
+- [交替环与切面](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/exchange/REPORT.md)。无父后继交换 3、5、7 切口组合及短双环，S03 全卷给额外 0.8 秒后合计 +0.021447481。窗极值与矩形前驱判定、按冲突路径做互斥分支、首条删弧的匹配继承均已试过。按 Smith 计费压缩到 11 块再子集 DP 的无前驱全窗重构相较强解每题低约 0.8 至 1.05 分。重做相同收缩与变深度交换的理由不足。
+- [进度格点](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/grid/README.md)、[弧流](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/arc/README.md)、[跨带](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/corridor/REPORT.md)、[后缀补全](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/stitch/README.md)。已有两链定价、进度流、惰性分叉、同步带交换及按锚原序完成后缀。最后一种在 25 道成熟 Fused 路线上没有新增收益。仅优化每条链局部最优仍缺乏多链相容的保证。
+- [Beacon](https://github.com/wasdacfac012/11111/blob/a7d2b80850bf9ccd340d6f598ebb645b5df6cf41/research/astra-beacon/REPORT.md)。相邻两片段分别反转和互换，12 道普通强起点未改善。V12 的两父后继交替环、V13 的指派切点也已有尝试。可利用现有试验转向有联合约束的多块筛选，避免把重接单独当作新算法。

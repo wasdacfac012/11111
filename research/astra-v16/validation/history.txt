@@ -1,0 +1,9 @@
+V11 175 rows, 700 OK. Bounds: 175 rows. S03 SHA256 25/25
+V15a historical 908.56991926975 upper 917.573004255154 needed 6.43008073025
+flat 2.445929668131 minimum needed if all other caps attained 0
+free 1.773260854003 minimum needed if all other caps attained 0
+ideals 0.910101723815 minimum needed if all other caps attained 0
+lattice 3.181335531717 minimum needed if all other caps attained 0.608331276563
+narrow 1.0E-11 minimum needed if all other caps attained 0
+small -3.4E-11 minimum needed if all other caps attained 0
+tight 0.692457207762 minimum needed if all other caps attained 0
