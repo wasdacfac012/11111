@@ -1,0 +1,12 @@
+fused branch=tight
+start 0.05759 pts 19.637374 smith 0.997944 bill 0.997947 tau 4944.19
+p0 w240 t0.3679 seq410 prep0.115 wave0.195 tau3381 fit0.057 eta12.00 pressure0.60 exp1.424 peak29.279952 b1.000000 ratio0.99996 best29.2799524
+p1 w405 t0.8009 seq410 prep0.095 wave0.338 tau3164 fit0.069 eta13.32 pressure0.60 exp1.244 peak29.607703 b0.999997 ratio0.99871 best29.6077026
+p2 w570 t1.2955 seq410 prep0.102 wave0.392 tau4334 fit0.031 eta14.06 pressure0.60 exp1.252 peak29.691356 b0.999996 ratio0.99830 best29.6913557
+p3 w735 t1.9296 seq410 prep0.072 wave0.562 tau3856 fit0.056 eta14.83 pressure0.60 exp1.132 peak29.702242 b0.999984 ratio0.99243 best29.7022418
+p4 w900 t2.5793 seq410 prep0.093 wave0.557 tau2774 fit0.117 eta15.51 pressure0.60 exp1.094 peak29.694896 b0.999986 ratio0.99323 best29.7022418
+p5 w962 t3.3634 seq410 prep0.080 wave0.705 tau4944 fit0.021 eta16.23 pressure0.60 exp1.083 peak29.706943 b0.999990 ratio0.99491 best29.7069431
+exact 1 checks15270 cmp153540 width35 leaves40 mis0
+integer 5 cap 29.7125290091 score 29.7092088464 gap 0.0033201626
+Pool 1629 nodes219227 arcs846128 keep1821 passes15 labels0 phase0.084 solve0.049 pre29.70694315 mid29.70694315 post29.70920885
+{"proof":"INCUMBENT","global_exact":false,"width":241,"mode":"mature","score":29.709208846423,"wall":3.506577395,"rss_kib":101776}

@@ -1,0 +1,41 @@
+Target: 915 V11: 908.59358375570 Upper: 917.639359835372 Needed: 6.40641624430 Max slack: 2.639359835372 Fraction needed (%): 70.8221847177572050387769894092623672955475
+R1: 908.6187912746 R2: 908.5683762368 MaxV10/V11 across 4 runs: 908.7533154204
+Manifest SHA256: f313976b6b6e16cb5fc2ce407b72a733a78000bffbceb31c08bd01bf8eedbaaf 25 reference hashes matched, 25 historical upper tables matched. This does not re-prove the historical upper bounds.
+Minimum improved cases: 12 top11 cap: 6.126151982900 top12 cap: 6.516302663763
+Group: lattice n= 5 cap= 3.160231347317 minGain= 0.520871511901 minN= 1 maxOnly= 911.753815103017
+Group: flat n= 5 cap= 2.445929668131 minGain= 0 minN= 0 maxOnly= 911.039513423831
+Group: free n= 6 cap= 1.768643974853 minGain= 0 minN= 0 maxOnly= 910.362227730553
+Group: ideals n= 2 cap= 0.910141648315 minGain= 0 minN= 0 maxOnly= 909.503725404015
+Group: tight n= 4 cap= 0.760829441080 minGain= 0 minN= 0 maxOnly= 909.354413196780
+Group: narrow n= 2 cap= 2.0E-11 minGain= 0 minN= 0 maxOnly= 908.593583755720
+Group: small n= 1 cap= 0 minGain= 0 minN= 0 maxOnly= 908.59358375570
+Group: lattice+flat n= 10 cap= 5.606161015448 minGain= 2.966801180032 minN= 5 maxOnly= 914.199744771148
+Group: lattice+free n= 11 cap= 4.928875322170 minGain= 2.289515486754 minN= 4 maxOnly= 913.522459077870
+Group: lattice+ideals n= 7 cap= 4.070372995632 minGain= 1.431013160216 minN= 2 maxOnly= 912.663956751332
+Group: lattice+tight n= 9 cap= 3.921060788397 minGain= 1.281700952981 minN= 2 maxOnly= 912.514644544097
+Group: lattice+narrow n= 7 cap= 3.160231347337 minGain= 0.520871511921 minN= 1 maxOnly= 911.753815103037
+Group: lattice+small n= 6 cap= 3.160231347317 minGain= 0.520871511901 minN= 1 maxOnly= 911.753815103017
+Group: flat+free n= 11 cap= 4.214573642984 minGain= 1.575213807568 minN= 4 maxOnly= 912.808157398684
+Group: flat+ideals n= 7 cap= 3.356071316446 minGain= 0.716711481030 minN= 2 maxOnly= 911.949655072146
+Group: flat+tight n= 9 cap= 3.206759109211 minGain= 0.567399273795 minN= 1 maxOnly= 911.800342864911
+Group: flat+narrow n= 7 cap= 2.445929668151 minGain= 0 minN= 0 maxOnly= 911.039513423851
+Group: flat+small n= 6 cap= 2.445929668131 minGain= 0 minN= 0 maxOnly= 911.039513423831
+Group: free+ideals n= 8 cap= 2.678785623168 minGain= 0.039425787752 minN= 1 maxOnly= 911.272369378868
+Group: free+tight n= 10 cap= 2.529473415933 minGain= 0 minN= 0 maxOnly= 911.123057171633
+Group: free+narrow n= 8 cap= 1.768643974873 minGain= 0 minN= 0 maxOnly= 910.362227730573
+Group: free+small n= 7 cap= 1.768643974853 minGain= 0 minN= 0 maxOnly= 910.362227730553
+Group: ideals+tight n= 6 cap= 1.670971089395 minGain= 0 minN= 0 maxOnly= 910.264554845095
+Group: ideals+narrow n= 4 cap= 0.910141648335 minGain= 0 minN= 0 maxOnly= 909.503725404035
+Group: ideals+small n= 3 cap= 0.910141648315 minGain= 0 minN= 0 maxOnly= 909.503725404015
+Group: tight+narrow n= 6 cap= 0.760829441100 minGain= 0 minN= 0 maxOnly= 909.354413196800
+Group: tight+small n= 5 cap= 0.760829441080 minGain= 0 minN= 0 maxOnly= 909.354413196780
+Group: narrow+small n= 3 cap= 2.0E-11 minGain= 0 minN= 0 maxOnly= 908.593583755720
+Group: lattice+flat+free n= 16 cap= 7.374804990301 minGain= 4.735445154885 minN= 8 maxOnly= 915.968388746001
+Group: lattice+flat+ideals n= 12 cap= 6.516302663763 minGain= 3.876942828347 minN= 7 maxOnly= 915.109886419463
+Group: lattice+flat+tight n= 14 cap= 6.366990456528 minGain= 3.727630621112 minN= 6 maxOnly= 914.960574212228
+Group: lattice+flat+narrow n= 12 cap= 5.606161015468 minGain= 2.966801180052 minN= 5 maxOnly= 914.199744771168
+Group: lattice+flat+small n= 11 cap= 5.606161015448 minGain= 2.966801180032 minN= 5 maxOnly= 914.199744771148
+Robustness check: top 11 cap + V11 + 25 × printed one-shot tolerance= 914.719735739850
+If at most 12 improve, required fraction of top-12 slack: 0.983136691904432908640191823868868326441646
+If lattice + flat only, 914.199744771148
+If known caps reduced by more than 2.639359835372 , S03 target excluded.
