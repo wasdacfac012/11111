@@ -1,0 +1,62 @@
+{
+  "schema": 15,
+  "scope": "s03",
+  "created_ns": 1797782716372197933,
+  "machine": {
+    "cpus": [
+      0,
+      1
+    ],
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "root": "/workspace/scratch/ccb9fc102510"
+  },
+  "workers": 2,
+  "S03": "/workspace/scratch/ccb9fc102510/phase15/s03",
+  "solvers": {
+    "baseline": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase14/bin/fused",
+        "{limit}",
+        "{seed}"
+      ]
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase15/bin/survival",
+        "{limit}",
+        "{seed}"
+      ]
+    }
+  },
+  "blind_seed_sha": "132a79ad66903d73a62263d6b6b9e7000a5cc0e88949e5292e7ff995a1745c76",
+  "sources": {
+    "/workspace/scratch/ccb9fc102510/phase15/bench/PROTOCOL.md": "833ec227149c4d7f5f54cf3b67744680cbb74a1a5a0e7334b7e09a44b7c8f606",
+    "/workspace/scratch/ccb9fc102510/old/Astra_V11_samples.py": "8ec3768911d6c268187df228271c16483f17e1c08f3370804f35959217690b1a",
+    "/workspace/scratch/ccb9fc102510/phase12/make_bench_data.py": "5c084f1f2cad936a9e6aa0e5cef744cfdf44af32114ef8c7759849a57314f587",
+    "/workspace/scratch/ccb9fc102510/phase13/benchmark.py": "bae4619f5d5acb7f3669c526094d8b10185ea10b359c72eb61f2e290a936898e",
+    "/workspace/scratch/ccb9fc102510/phase13/s03_recovery/S03.sha256": "f313976b6b6e16cb5fc2ce407b72a733a78000bffbceb31c08bd01bf8eedbaaf",
+    "/workspace/scratch/ccb9fc102510/old/Astra_V11_逐题对照.csv": "c876195d1414f0396c1dfee3f513eda199713ef1bbe0f5f3491f3377fa31fa76",
+    "/workspace/scratch/ccb9fc102510/phase12/local_scorer.cpp": "b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e",
+    "/workspace/scratch/ccb9fc102510/phase14/fused.cpp": "5b7f1434988bf717a11752c70033290008d31ca1f5cf9cf6426f7fdc90ff45a3",
+    "/workspace/scratch/ccb9fc102510/phase15/bench/commitment.json": "4069962a106f68cf1c6133cebd1ff319759f48a71eceb058002a61651732877d",
+    "/workspace/scratch/ccb9fc102510/phase15/bench/harness.py": "e440fc220ec25c3564a6a15652f3c418b9431928c3f44fab69dc9bc6b466c64f",
+    "/workspace/scratch/ccb9fc102510/phase15/survival.cpp": "46ae455d5b8c46a61bcd430dada830dc2661118d3aa172f7f7d1fcc11b282e13"
+  },
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase13/bin/scorer": "ef7cec631992b9cce0db3d6e5709fc95ff019f39e1bfec03f2f556ff55f419c8",
+    "/workspace/scratch/ccb9fc102510/phase14/bin/fused": "2e0b35a815e4a9d499359be8d43616f2cb5626cc75e9b9ff6be536b6e2b1c670",
+    "/workspace/scratch/ccb9fc102510/phase15/bin/survival": "8033bb089fea72437b3610e8ee050ba72f8822c75617afd2d71e4d0706b16b70"
+  },
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "rounds": 2,
+  "internal": 4.12,
+  "external": 4.3,
+  "AS_limit": 268435456
+}
