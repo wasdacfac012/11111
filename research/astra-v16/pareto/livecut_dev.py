@@ -4,9 +4,9 @@ app,scorer,I=map(lambda a:Path(a).resolve(),sys.argv[1:4])
 def limit():resource.setrlimit(resource.RLIMIT_AS,(268435456,268435456))
 for case in range(1,26):
     path=I/f'V{case:03}.in';data=path.read_bytes()
-    for enabled in ([1,0] if 'reverse' in sys.argv[4:] else [0,1]):
+    for enabled in ([2] if 'guard' in sys.argv[4:] else [1,0] if 'reverse' in sys.argv[4:] else [0,1]):
         cmd=[app,str(enabled)]
-        r={'case':path.stem,'sha256':hashlib.sha256(data).hexdigest(),'solver':['blocks','adaptive'][enabled],'score':0.}
+        r={'case':path.stem,'sha256':hashlib.sha256(data).hexdigest(),'solver':['blocks','adaptive','guard'][enabled],'score':0.}
         start=time.monotonic()
         try:
             proc=subprocess.run(cmd,input=data,capture_output=True,timeout=4.30,preexec_fn=limit)

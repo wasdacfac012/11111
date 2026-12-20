@@ -9,6 +9,8 @@ scorer=Path(sys.argv[2]).resolve()
 manifest={name:h for h,name in [r.split() for r in (base/'inputs.sha256').read_text().splitlines()]}
 def replay(tag):
  root=base/tag
+ transfer=tag.startswith('transfer/')
+ files=manifest if not transfer else {n:h for h,n in [r.split()for r in (base/'transfer/inputs.sha256').read_text().splitlines()]}
  meta=json.loads((root/'meta.json').read_text())
  rows=list(csv.DictReader((root/'runs.csv').open()))
  cases=list(csv.DictReader((root/'cases.csv').open()))
@@ -23,8 +25,9 @@ def replay(tag):
     assert key not in seen and int(r['seed'])==meta['seeds'][q-1] and int(r['cpu'])==meta['cpus'][i%len(meta['cpus'])]
     seen.add(key)
     src=scratch/('s03/inputs' if name.startswith('S03-')else 'Astra_research/reproduce')/(name+'.in')
+    if transfer:src=scratch/'transfer'/(name+'.in')
     assert sha(src)==meta['names'][name]
-    if '/'in name:assert manifest[name+'.in']==meta['names'][name]
+    if '/'in name:assert files[name+'.in']==meta['names'][name]
     stem=root/'runs'/f'{i:03}-{q}-{v}'
     assert json.loads(stem.with_suffix('.json').read_text())['status']==r['status']
     out=stem.with_suffix('.out');assert sha(out)==r['output']

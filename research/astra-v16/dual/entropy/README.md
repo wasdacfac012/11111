@@ -56,3 +56,13 @@ check.txt 使用 n=1..8 元素 0..6 的 32,768 个整数矩阵，以子集 DP �
 moments.txt 用 Python 任意精度整数对另外 4,096 例验证三次界，永久式为正 2,065 例，正值取等 278 例，比新二次界严格更紧 2,038 例。另核对全部 104,448 个列多项式。两个脚本均未发现违规。
 
 开发沿用 ../tree/README.md 的九道全窗无前驱旧 I 题，内部软限 90 秒，固定第一轮完整搜索，种子 15076213，256 MiB 地址空间上限。与同轮 accelerate 和 common 对比，验分使用原 local_scorer。此组不能算作 4.3 秒盲测。
+
+spectral.csv 和 comparison.csv 的 9 例首轮合计 408.2958768504，相比 accelerate +0.2925444699，6 胜 2 平 1 负，相比 common +0.0538142475。全部输出合法，CPU 时间合计 5.38603 秒。首轮比现有代理强，有 0.1619172426 分来自单例 V005，不能外推或据此选作正式算法。原始日志和输出保存在 routes.zip。
+
+六轮对照见 comparison6.csv。固定六轮新二次界合计 408.8394014447，相比同项目 inherit 的 408.9093015161 降低 0.0699000714，2 胜 4 平 3 负，相比 common 降低 0.0592284711。9 个输出均合法，CPU 合计 25.65825 秒。多轮没有保住首轮优势。路径配分界更紧不代表前缀间的真分次序更准确。本分支暂不纳入正式对照。
+
+    S=../../../scratch
+    sed 's/trial<40/trial<6/' spectral.cpp >$S/spec6.cpp
+    g++ -std=c++17 -O3 -march=native -DTRACE $S/spec6.cpp -o $S/dspec6
+    python3 one.py spec6 >spec6.csv
+    python3 compare6.py >comparison6.csv

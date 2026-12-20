@@ -107,3 +107,26 @@ python3 -B rook_patch.py "$V15" patched.cpp
 **跨题型。** rook_other.py 将同样的定价函数移到公开旧 I 的另两个分支。open 为 005、008、009、010、013、017、053、063、073，tight 为 014、016、023、024、055、065。单遍差值分别 −0.5660737978、−1.059953857，同时间单轮 −0.2200878489、+0.0155250717。逐题数据在 rook_other2.csv、rook_other4.csv、rook_time2.csv、rook_time4.csv。open 计时中途从 CPU3 转到 CPU1，tight 计时与编译进程共享 CPU1，因此这些是开发筛查。现有结果只支持继续研究等费分支以及独立的 [多链校正](CHAINMATCH.md)。
 
 rook_sanity.py 对本节及主实验 9 个 JSONL 文件共 230 个输出重新核验，230 个均合法，见 rook_sanity.json。
+
+## 从整层整数再定价迁移存活域
+
+[整层再定价](LIVECUT.md) 对整数退出费有效。将存活并集用于随机匹配估计可以检验收益是否可迁移到已较强的构造。若某个组外伙伴已从同层全部标签消失，任何未来后缀都不再能把仍活的端点 v 与该伙伴相连。记这些消失的外边概率质量和为 dᵥ，原外部余量为 ρᵥ。给每个组内部分匹配的未覆盖活端点 v 乘因子 μᵥ=1−dᵥ/ρᵥ。原概率截断后 dᵥ<ρᵥ。程序取不低于 10⁻⁹ 以保护浮点数。
+
+    Z_new(S) = μₓ Z_new(S∖{x}) + Σ_{y∈S∖{x}} wₓᵧ Z_new(S∖{x,y})
+    φ_new(S) = φ(S)+log[Z_new(S)/Z(S)].
+
+仅更新存活并集内的子掩码，并对同层各状态重算其已累计价格。每个检查点额外 O(E + Wc + Σ m_g 2^|U_g|) 次操作，仍保留 O(1) 单项评价。程序按最多 15 个非根检查层重算。若把外边解释为独立于组内匹配的未覆盖端点标签，条件概率恰为 μᵥ。这一独立性忽略了组间对同一列的竞争和历史标签，所得价格只用于排序。这里没有把整数最小割当作熵模型的精确计数。
+
+overflow_gen.py 独立生成 7 道随机全窗等费题 F064、080、100、120、144、176、208，并额外加入旧 I021。两次均限于首个正向构造，第二轮交换顺序。单线程 CPU2，原评分器，种子 14035119，内限 4.04 秒、外限 4.30 秒、地址空间 256 MiB。32 个输出均有效，全部经独立读入、散列和 Decimal 评分验证。两轮相同，原 rook 合计 278.0948319780，更新余量后 278.0881037013，2 胜 5 平 1 负。新题合计 −0.0103507208。详见 overflow_paired.csv、overflow_replay.json。此项不推荐合入。
+
+```bash
+python3 -B overflow_gen.py flowgen
+python3 -B overflow.py overflow.cpp one
+python3 -B coupled_build.py "$V15" firstrook.cpp rook one
+g++ -O3 -std=c++17 -march=native -DTRACE firstrook.cpp -o firstrook
+g++ -O3 -std=c++17 -march=native -DTRACE overflow.cpp -o overflow
+ROOK_IDS=21 taskset -c 2 python3 -B rookdev.py "$REP/local_scorer" "$I" flow1 flowgen ./firstrook ./overflow >overflow_first.jsonl
+ROOK_IDS=21 taskset -c 2 python3 -B rookdev.py "$REP/local_scorer" "$I" flow2 flowgen ./overflow ./firstrook >overflow_reverse.jsonl
+python3 -B overflow_summary.py >overflow_paired.csv
+python3 -B livecut_replay.py "$I" flowgen overflow_first.jsonl overflow_reverse.jsonl
+```

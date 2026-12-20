@@ -1,0 +1,1 @@
+5 input hashes, 5 bounds, 19395 prefix decisions, attribution sums, all zip CRC checks passed

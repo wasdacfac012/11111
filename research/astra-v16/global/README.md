@@ -74,3 +74,7 @@ g++ -O3 -std=c++17 -march=native dev.cpp -o dev
 * [双指派全局重接](双指派全局重接.md) 为最后一条直接构造主线，包括独立只读题面 [Astra_DualSupport.cpp](Astra_DualSupport.cpp)、[五道新生成开发题](fresh_inputs.zip)、[逐题分数](joined.csv)、[全域整数界](bounds.csv) 和独立小例验证。
 
 * [逐前缀失分归因](逐前缀失分归因.md) 比较三条路线的真实增益、风险、收费、强制后继损失和单移反事实。
+
+* [双端稀缺性保护](双端稀缺性保护.md) 直接构造中段及末段并用真实分段贡献复核机会损失的迁移。
+
+执行 `python3 validate_global.py` 可核验五题输入哈希、上界差额、19395 个逐步决策数量、两种逐段分解的和及压缩包完整性。

@@ -1,0 +1,1 @@
+PASS samples 1120 n 3..9 masks 2285 legal 2172 variable 543 positive 49 permutations 8182200

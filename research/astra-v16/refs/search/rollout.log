@@ -1,0 +1,28 @@
+HTTP Error 429: Too Many Requests
+https://api.crossref.org/works?query.bibliographic=constrained+traveling+salesman+problem+rollout+algorithms+dynamic+programming+feasibility&rows=8 200
+constrained  Path TSP by Dynamic Programming 10.1017/9781009445436.017
+constrained  The cost-constrained traveling salesman problem 10.2172/6223080
+constrained  Solving the Parallel Drone Scheduling Traveling Salesman Problem via Constraint Programming 10.3390/a16010040
+constrained  Angle Bisector Algorithm and Modified Dynamic Programming Algorithm for Dubins Traveling Salesman Problem 10.36227/techrxiv.14767593.v1
+constrained  Angle Bisector Algorithm and Modified Dynamic Programming Algorithm for Dubins Traveling Salesman Problem 10.36227/techrxiv.14767593
+constrained  The traveling salesman problem in constraint programming 10.70675/782ee29azc160z4ea3z87f5ze4d8e6534463
+constrained  Linear Programming Formulation of the Multi-Depot Multiple Traveling Salesman Problem with Differentiated Travel Costs 10.5772/12927
+constrained  Approaches to the Travelling Salesman Problem Using Evolutionary Computing Algorithms 10.5772/5584
+https://api.crossref.org/works?query.bibliographic=sequential+ordering+problem+dynamic+programming+restricted+neighborhoods&rows=8 200
+sequential o Restricted dynamic programming based neighborhoods for the hop-constrained minimum spanning tree problem 10.1007/s10732-009-9123-5
+sequential o An algorithm combining linear programming and an ant system for the sequential ordering problem 10.1037/e605272012-015
+sequential o Dynamic Programming and Sequential Decision-Making 10.1017/9781009379175.008
+sequential o Hierarchical Ordering of Sequential Processes 10.1007/978-1-4757-3472-0_5
+sequential o Appendix E Computations Required for the Feature Ordering and Pattern Classification Experiments Using Dynamic Programming 10.1016/s0076-5392(08)60030-2
+sequential o Restricted Dynamic Programming Heuristic for the Problem of Combined Vehicle Routing and Break Scheduling 10.1007/978-3-8349-6732-9_6
+sequential o A Simulation Based Restricted Dynamic Programming approach for the Green Time Dependent Vehicle Routing Problem 10.1016/j.cor.2017.06.023
+sequential o Multiple-Shooting Analytical Adaptive Dynamic Programming Algorithm in the Circular Restricted Three-Body Problem 10.1016/j.ifacol.2025.11.529
+https://api.crossref.org/works?query.bibliographic=traveling+salesman+problem+precedence+constrained+look-ahead+dynamic+programming&rows=8 200
+traveling sa Revisiting dynamic programming for precedence-constrained traveling salesman problem and its time-dependent generalization 10.1016/j.ejor.2018.06.003
+traveling sa The precedence-constrained asymmetric traveling salesman polytope 10.1007/bf01585767
+traveling sa Dynamic Programming Strategies for the Traveling Salesman Problem with Time Window and Precedence Constraints 10.1287/opre.45.3.365
+traveling sa On extended formulations for the precedence constrained asymmetric traveling salesman problem 10.1002/net.20122
+traveling sa The cost-constrained traveling salesman problem 10.2172/6223080
+traveling sa THE PRECEDENCE CONSTRAINED TRAVELING SALESMAN PROBLEM 10.15807/jorsj.34.152
+traveling sa Angle Bisector Algorithm and Modified Dynamic Programming Algorithm for Dubins Traveling Salesman Problem 10.36227/techrxiv.14767593.v1
+traveling sa Linear time algorithm for Precedence Constrained Asymmetric Generalized Traveling Salesman Problem 10.1016/j.ifacol.2016.07.767

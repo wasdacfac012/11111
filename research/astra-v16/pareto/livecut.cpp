@@ -33,6 +33,7 @@ struct LiveModel:Model{
     }
  }
 };
+#ifndef LIVECUT_NO_MAIN
 int main(int argc,char **argv){
  AstraTextReader f;if(!f.load()||!f.finish())return 2;
  auto m=make_unique<LiveModel>();
@@ -44,3 +45,4 @@ int main(int argc,char **argv){
  if(m->ans.empty())return 3;
  for(int i:m->ans)cout<<i+1<<' ';cout<<'\n';
 }
+#endif
