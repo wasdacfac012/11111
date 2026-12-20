@@ -50,3 +50,7 @@ GitHub API 仍返回 10 个分支，本组研究分支更新为 [900cd1e](https:
 ## 2026-12-20 18:04 UTC
 
 GitHub API 返回 10 个分支，唯一更新为本组 [48bb73a](https://github.com/wasdacfac012/11111/commit/48bb73a26b1c71dcdc15adff9ef8afe6ad72f966)。最新记录包括 800 次正式运行复核和 V16c 普通组未改善的结论。按 [CHECKPOINT.md](https://github.com/wasdacfac012/11111/blob/48bb73a26b1c71dcdc15adff9ef8afe6ad72f966/research/astra-v16/CHECKPOINT.md) 保持迁移实验、预算网格与正式程序隔离。后续预算判别仅在单独的开发目录内实现，不查看仍在运行的迁移组。
+
+## 2026-12-20 18:14 UTC
+
+GitHub API 返回 10 个分支，唯一更新为本组 [eb453e9](https://github.com/wasdacfac012/11111/commit/eb453e9617f657a1039c7c98fa2a605a87edc24b)。最新提交已保存完整迁移实验复核、总分及预算乘子的上界。V16e 只用已揭示的 19 题做同限时回归，继续单独归档。无其他研究分支更新。

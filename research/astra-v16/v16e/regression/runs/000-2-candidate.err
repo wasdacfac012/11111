@@ -1,0 +1,18 @@
+fused branch=tight
+edf 2351845993503 2356491533252
+phase 0 cheapest 2351845335293 states 484536 seconds 0.241028
+budget_test projection=absolute free=2351937986914 cap=2356491533252 violation=0
+rate 1 passes 1 seconds 0.313518
+phase 1 cheapest 2351845989256 states 499009 seconds 0.530541
+budget_test projection=relative free=2353338404499 cap=2356491533252 violation=0
+rate 1 passes 1 seconds 0.580718
+dag_fallback measured=1 time=0.58342
+start 0.17136 pts 18.137736 smith 0.998028 bill 0.998028 tau 4869.96
+p0 w240 t0.7510 seq365 prep0.174 wave0.405 tau3208 fit0.052 eta12.00 pressure0.60 exp1.359 peak27.032731 b1.000000 ratio0.99988 best27.0327308
+p1 w405 t1.4757 seq365 prep0.171 wave0.554 tau3117 fit0.082 eta13.32 pressure0.60 exp1.194 peak26.998919 b0.999999 ratio0.99937 best27.0327308
+p2 w570 t2.9213 seq352 prep0.162 wave1.283 tau4113 fit0.021 eta14.07 pressure0.60 exp1.192 peak26.998919 b0.999999 ratio0.99937 best27.0327308
+lattice paths2 raw16703 old79880
+exact 1 checks23004 cmp272527 width48 leaves46 mis0
+integer 5 cap 27.1083335653 score 27.1043141447 gap 0.0040194206
+Pool 712 nodes80569 arcs290355 keep1442 passes15 labels0 phase0.072 solve0.046 pre27.03273076 mid27.09972142 post27.10431414
+{"proof":"INCUMBENT","global_exact":false,"width":220,"mode":"dual-mature","score":27.104314144732,"wall":3.633833515,"rss_kib":83328}

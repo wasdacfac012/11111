@@ -1,0 +1,1 @@
+{"case": "regular/chains", "round": 1, "seed": 15076213, "version": "baseline", "order": 1, "cpu": 0, "status": "OK", "exit": 0, "wall": 4.002429, "rss": 85404, "output": "5ec9fda48976e66d7926edf387da62d1498b23c57e42b3e6a83161580984c73e", "points": "33.5753178024", "cost": 5382530446818, "gain": 28619205, "risk": 74214, "decimal": "33.57531780243790812638241018"}

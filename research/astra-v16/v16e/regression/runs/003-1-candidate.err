@@ -1,0 +1,13 @@
+fused branch=tight
+edf 3703624958238 3704535182512
+phase 0 cheapest 3703588909191 states 498933 seconds 0.223153
+budget_test projection=absolute free=3705742521679 cap=3704535182512 violation=1
+rate 266.492 passes 10 seconds 0.569942
+phase 1 cheapest 3703627413651 states 499293 seconds 0.687115
+budget_test projection=relative free=3706250165584 cap=3704535182512 violation=1
+rate 227.238 passes 10 seconds 0.932144
+phase 2 cheapest 3703588909191 states 498933 seconds 1.03696
+budget_test projection=absolute free=3705752067896 cap=3704535182512 violation=1
+rate 204.38 passes 10 seconds 1.3036
+chart 2 seconds 3.96025
+{"proof":"INCUMBENT","global_exact":false,"width":79,"mode":"weighted","score":24.898785641024,"wall":3.96423432,"rss_kib":52388}

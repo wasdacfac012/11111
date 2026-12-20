@@ -1,0 +1,23 @@
+fused branch=tight
+edf 2314259407847 2321832197609
+phase 0 cheapest 2314244561748 states 499981 seconds 0.0715673
+budget_test projection=absolute free=2316332535197 cap=2321832197609 violation=0
+rate 1 passes 1 seconds 0.103873
+phase 1 cheapest 2314385480484 states 492661 seconds 0.201862
+budget_test projection=relative free=2317260622968 cap=2321832197609 violation=0
+rate 1 passes 1 seconds 0.24627
+dag_fallback measured=1 time=0.246286
+start 0.04971 pts 19.625833 smith 0.996687 bill 0.997285 tau 4721.70
+p0 w240 t0.2168 seq260 prep0.041 wave0.126 tau3612 fit0.034 eta12.00 pressure0.60 exp0.944 peak30.965651 b0.999959 ratio0.98767 best30.9656506
+p1 w405 t0.4330 seq260 prep0.045 wave0.171 tau3022 fit0.049 eta12.46 pressure0.60 exp0.906 peak30.957913 b0.999945 ratio0.98352 best30.9656506
+p2 w570 t0.8494 seq260 prep0.050 wave0.366 tau4631 fit0.020 eta12.85 pressure0.60 exp0.914 peak30.968569 b0.999971 ratio0.99111 best30.9685691
+p3 w735 t1.1943 seq260 prep0.054 wave0.290 tau3683 fit0.040 eta13.41 pressure0.60 exp0.865 peak30.939809 b0.999905 ratio0.97135 best30.9685691
+p4 w900 t1.5870 seq260 prep0.039 wave0.353 tau2964 fit0.081 eta13.57 pressure0.60 exp0.829 peak30.925939 b0.999837 ratio0.95085 best30.9685691
+p5 w970 t2.0441 seq260 prep0.048 wave0.409 tau4722 fit0.037 eta13.31 pressure0.60 exp0.899 peak30.939809 b0.999905 ratio0.97135 best30.9685691
+p6 w970 t2.4926 seq260 prep0.039 wave0.410 tau3612 fit0.034 eta13.48 pressure0.60 exp0.848 peak30.925939 b0.999837 ratio0.95085 best30.9685691
+p7 w970 t2.9930 seq260 prep0.050 wave0.450 tau3022 fit0.109 eta13.21 pressure0.60 exp0.848 peak30.932083 b0.999877 ratio0.96294 best30.9685691
+p8 w292 t3.2013 seq260 prep0.060 wave0.148 tau4631 fit0.027 eta13.20 pressure0.60 exp0.891 peak30.925939 b0.999837 ratio0.95085 best30.9685691
+exact 1 checks3074 cmp10975 width13 leaves14 mis0
+integer 5 cap 30.9971656280 score 30.9936406589 gap 0.0035249691
+Pool 1546 nodes199133 arcs811733 keep717 passes15 labels0 phase0.155 solve0.050 pre30.96856914 mid30.99055368 post30.99364066
+{"proof":"INCUMBENT","global_exact":false,"width":71,"mode":"dual-mature","score":30.99364065889,"wall":3.662420696,"rss_kib":107060}

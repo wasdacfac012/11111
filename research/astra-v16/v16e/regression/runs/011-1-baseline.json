@@ -1,0 +1,1 @@
+{"case": "grid/cell41", "round": 1, "seed": 15076213, "version": "baseline", "order": 1, "cpu": 0, "status": "OK", "exit": 0, "wall": 3.539482, "rss": 99720, "output": "c69c75c46e63e809010a5954c2a220f709e10f1596dc2505d6ca77acdbcd9c02", "points": "26.0592848381", "cost": 6781824784770, "gain": 39345791, "risk": 122577, "decimal": "26.05928483809534707523910879"}
