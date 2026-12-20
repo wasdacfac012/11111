@@ -1,0 +1,1 @@
+{"case": "S03-25", "round": 1, "seed": 15076213, "version": "candidate", "order": 1, "cpu": 0, "status": "OK", "exit": 0, "wall": 3.799516, "rss": 67688, "output": "4f501264c589f41689acd1e3d2e125c968dacf56000ef572f65ce3ebbf332b1d", "points": "27.9073057403", "cost": 3859554756606, "gain": 21597302, "risk": 120871, "decimal": "27.90730574032999842445506528"}

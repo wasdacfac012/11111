@@ -1,0 +1,1 @@
+{"case": "stress/19", "round": 1, "seed": 15076213, "version": "baseline", "order": 2, "cpu": 1, "status": "OK", "exit": 0, "wall": 0.299059, "rss": 59852, "output": "8ea56a960e880668595e1790d24fb0073c1bdbc6944483cec7cd1cbb3053cf8f", "points": "40.5660169385", "cost": 1705217589970, "gain": 9550876, "risk": 18872, "decimal": "40.56601693849099307330303793"}

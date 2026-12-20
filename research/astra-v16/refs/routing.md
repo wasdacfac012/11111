@@ -35,3 +35,25 @@
 ### 优先级
 
 候选冲突能直接排除多少旧松弛的优质弧，应在开发集单列统计。首先检验第 1 节的多次过割和第 2 节的联合片段条件。其次只在发现实际不相容后再做第 3 节的细化。若约化量、互斥命中均低，避免耗时引入另一个全局指派求解。所有加强界都需要单独检验能否转化为真实得分。
+
+## 5　转向顺序恢复，2026-12-20 17:09 UTC
+
+以[指定中文原句“如何最快解决受限货郎担问题”](https://www.bing.com/search?q=如何最快解决受限货郎担问题)检索。Bing 返回的前几项与题意不符，百度返回验证页，Google 请求遇到频控。继续把检索收窄到受限旅行商、顺序排序与精确搜索、seriation、permutation synchronization，再以 Crossref 和论文原文核对。未找到能保证本题普遍最快的算法。改问一个可验证的问题，知道相对位置偏差或邻接概率后，能否同时恢复所有任务的位置。
+
+[Singer，Angular Synchronization by Eigenvectors and Semidefinite Programming](https://arxiv.org/pdf/0905.3174)，式 (1.6)–(1.7)、第 2 节，[期刊 DOI](https://doi.org/10.1016/j.acha.2010.02.001)。边测量提供两个相位的差，构造包含方向的 Hermitian 矩阵，主特征向量给出相位；SDP 可放松单位模约束。真实无噪声、图连通且相位一致时，选定参考点就能由任意生成树恢复其余角度。Astra 的真实相邻边位移等于一步，把虚点作为固定参考。低残差指派提供多条互相矛盾的候选弧，错误并非原文的独立均匀离群噪声，所以只能把角度作为位置偏好来试验。原型采用锚定的复数迭代，每次 O(E+n)，另需稠密位置指派 O(n³)。关键困难是不同弧会同时争用同一位置，低频相近并不意味着精确相邻。
+
+[Fogel、Jenatton、Bach、d’Aspremont，Convex Relaxations for Permutation Problems](https://arxiv.org/pdf/1306.4805)，定义 2.1、命题 2.11–2.12 及第 3 节。对可排序成 Robinson 形式并满足相应分解条件的相似度，排序与 2-SUM 二次指派联系起来。无噪声和适当谱条件下可按 Fiedler 向量恢复排序；有噪声时用双随机矩阵和已知偏序约束形成凸放松。Astra 的偏序可限制位置矩阵的各行，位置窗则删除矩阵项。对称相似度会丢掉任务方向，故只借用由相似度预测位置再投影成排列的方法。稠密谱分解一般 O(n³)，迭代乘法每步 O(n²)，显式双随机矩阵 O(n²) 存储。实验的位移投影选择直接解线性指派，完整凸二次规划没有纳入时限。
+
+独立开发记录见 gsd/phase.cpp、gsd/phase.csv。该方法只借用相位估计与排序的结构，未引用文献中的算法性能为本题保证。
+
+## 6　从环状增长转向全序重组，2026-12-20 17:24 UTC
+
+再次用 [如何最快解决受限货郎担问题](https://duckduckgo.com/html/?q=如何最快解决受限货郎担问题) 检索，DuckDuckGo 这次返回分支限界和压缩状态等通用中文资料，Bing 多条无关，Google 仍受频控。按“受约束旅行商→大规模邻域→循环交换与动态规划→树上顺序恢复”继续查 Crossref 与论文原文。要刻画的是可达排列集合、实际可行性检查和账单耦合，不采用外部实现。
+
+[Pesch 与 Glover，TSP Ejection Chains](https://leeds-faculty.colorado.edu/glover/275%20-%20TSP%20Ejection%20Chains.pdf)，第 2.2–3 节、图 1。用一条链和一个环的参考结构保留两个回填成旅行商环的机会，允许连续变动交替路径。若每步扫描所有接入点，链长 L 的一次试探按每点 O(1) 估改计为 O(nL)，枚举所有链仍指数。文中的无向图结构能随时还原两个旅行商环，但不能保证有向费用、线性位置窗和前驱同时满足。Astra 的对应做法是保留合法父路，将候选子段嵌回同一占位区间，在每一步验证起秩和外侧两弧。旧版已经尝试过后继交换，故此处不复做单链重接。
+
+[Ergun 与 Orlin，A dynamic programming methodology in very large scale neighborhood search applied to the traveling salesman problem](https://doi.org/10.1016/j.disopt.2005.10.002)，[工作论文摘要](https://doi.org/10.2139/ssrn.489784)。本次取到 Crossref 工作论文摘要，未以全文细节佐证复杂度。摘要将递归定义邻域与限制标准 TSP 动态规划的状态集合分开，分别覆盖 pyramidal、twisted sequences、dynasearch 及 Balas–Simonetti 等构造。在 Astra 中前者给出子树合并，后者允许按费用敏感度选保留哪些理想。若保留 K 个理想，每个可有 d 个末点、d 个扩展，固定线性标量可按 O(Kd²) 做转移，不包含建图。真实预算和非线性前沿需要额外标签，最坏可指数。
+
+[Bar-Joseph、Gifford 与 Jaakkola，Fast Optimal Leaf Ordering for Hierarchical Clustering](https://people.csail.mit.edu/tommi/papers/ZivGifJaa-ismb01.pdf)，图 2、Algorithm complexity，[DOI](https://doi.org/10.1093/bioinformatics/17.suppl_1.s22)。对固定二叉层次树的 2^(n−1) 种一致叶序，以左右端点为条件递推合并，论文算法 O(n⁴) 时间、O(n²) 空间。这里把固定树改成可选分裂点的区间族，同步维护端点、可平移起始秩、真实账单与两个弧属性。父次序给出跨块前驱的单向检查。此推广的标签数无多项式保证，截断版只作可行解构造。具体实现见 rotation/chart.hpp。
+
+[Pacheco 等，Exponential-Size Neighborhoods for the Pickup-and-Delivery Traveling Salesman Problem](https://arxiv.org/pdf/2107.05189)，第 3 节的 2k-Opt 与 Balas-Simonetti 两节。前者用正反子序列递推一次选择多层嵌套的 2-opt，在文中模型上用 O(n²) 时间和空间。后者以当前位置、末点、提前及延迟集合做 DAG 最短路，文中用 O(k²·2^(k−2)·n) 时间、O(k·2^(k−2)·n) 空间。取送约束可用已访集合判定。Astra 还要验证每个任务全部前驱、位置和累计账单。反转时每条内部弧都可能变化，不能套用仅依赖边界的对称代价差分。适合改用任意有向子段合并，或按加权逆序机会成本生成可换序关系。统一序距限 k 会不公平地限制低费用任务。
