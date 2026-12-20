@@ -1,0 +1,286 @@
+{
+  "suites": [
+    [
+      "/workspace/scratch/ccb9fc102510/phase15/s03",
+      [
+        {
+          "case": "S03-01",
+          "role": "historical-S03",
+          "n": "445",
+          "type": "free",
+          "sha256": "7839b0c69875e12b39715d529c7f1515c5c4a34c70febd19e98ae4bdb86f8b11",
+          "window_ratio": "1.0000000",
+          "upper": "48.356549141588",
+          "upper_method": "historical-S03",
+          "V11_mean": "47.97809572295"
+        },
+        {
+          "case": "S03-02",
+          "role": "historical-S03",
+          "n": "445",
+          "type": "time",
+          "sha256": "43d14c047611611647402fb08da19b8432503d0281fdaed0e94ff3ba8db108b9",
+          "window_ratio": "0.3995910",
+          "upper": "44.426600042793",
+          "upper_method": "historical-S03",
+          "V11_mean": "43.9498148546"
+        },
+        {
+          "case": "S03-03",
+          "role": "historical-S03",
+          "n": "500",
+          "type": "chain",
+          "sha256": "9d3d058086aabab3307f7d9e95ffedd537cf4ae4ee1ab26e2648b2c446d3f9cd",
+          "window_ratio": "0.5414560",
+          "upper": "35.874110501907",
+          "upper_method": "historical-S03",
+          "V11_mean": "35.1340927529"
+        },
+        {
+          "case": "S03-04",
+          "role": "historical-S03",
+          "n": "445",
+          "type": "window",
+          "sha256": "43ff36f399417437de956984efd5fb194252fb826b5cacd7f0b6a6c09f83d40f",
+          "window_ratio": "0.0839540",
+          "upper": "33.348329836560",
+          "upper_method": "historical-S03",
+          "V11_mean": "32.8995590679"
+        },
+        {
+          "case": "S03-05",
+          "role": "historical-S03",
+          "n": "320",
+          "type": "tight",
+          "sha256": "0015815822231ba719764045ab9b35702b242fafc9b030d89900a82c0fec3859",
+          "window_ratio": "0.2487012",
+          "upper": "30.016391703395",
+          "upper_method": "historical-S03",
+          "V11_mean": "29.8237917477"
+        },
+        {
+          "case": "S03-06",
+          "role": "historical-S03",
+          "n": "500",
+          "type": "chain",
+          "sha256": "44eac70908ffff71cf3acecbf808883029abde86f6a5ded2edfc52fe78916181",
+          "window_ratio": "0.5427880",
+          "upper": "39.218567817572",
+          "upper_method": "historical-S03",
+          "V11_mean": "38.27704982335"
+        },
+        {
+          "case": "S03-07",
+          "role": "historical-S03",
+          "n": "500",
+          "type": "time",
+          "sha256": "f343021851eab40a1e3877f18bf90b5d2cfc90da1e6ec364fde82c4fb50358d2",
+          "window_ratio": "0.3966720",
+          "upper": "32.770909512683",
+          "upper_method": "historical-S03",
+          "V11_mean": "32.3015966894"
+        },
+        {
+          "case": "S03-08",
+          "role": "historical-S03",
+          "n": "320",
+          "type": "free",
+          "sha256": "d19270c801b2725b15b640dff115b6bfcc7dec74168bafffbce43bbd61fa7cb9",
+          "window_ratio": "1.0000000",
+          "upper": "40.111022086445",
+          "upper_method": "historical-S03",
+          "V11_mean": "39.7997035973"
+        },
+        {
+          "case": "S03-09",
+          "role": "historical-S03",
+          "n": "250",
+          "type": "exact",
+          "sha256": "1d4e56140db76c4caf4a0b011be91639254fc4f7b2cb6a9bd6a35b894f631787",
+          "window_ratio": "0.0823040",
+          "upper": "29.280115553690",
+          "upper_method": "historical-S03",
+          "V11_mean": "29.2801155537"
+        },
+        {
+          "case": "S03-10",
+          "role": "historical-S03",
+          "n": "410",
+          "type": "time",
+          "sha256": "9ec524c3ccb2fbe20cf4a57c6220d6a5a0cf6c3095fd5fcdc273f774d335bc62",
+          "window_ratio": "0.3819334",
+          "upper": "37.206265702101",
+          "upper_method": "historical-S03",
+          "V11_mean": "36.6907330248"
+        },
+        {
+          "case": "S03-11",
+          "role": "historical-S03",
+          "n": "200",
+          "type": "free",
+          "sha256": "6452966fd6597fb700c097e132b04a19f59a914403bf7b2edb55c90b8d9122e9",
+          "window_ratio": "1.0000000",
+          "upper": "47.362991624933",
+          "upper_method": "historical-S03",
+          "V11_mean": "47.0256983409"
+        },
+        {
+          "case": "S03-12",
+          "role": "historical-S03",
+          "n": "320",
+          "type": "tight",
+          "sha256": "a4a5e1a455571fcee129f149bf1731323d0009854861d3b5ede9c8734e92b1a1",
+          "window_ratio": "0.2469824",
+          "upper": "27.751975743284",
+          "upper_method": "historical-S03",
+          "V11_mean": "27.5776543368"
+        },
+        {
+          "case": "S03-13",
+          "role": "historical-S03",
+          "n": "445",
+          "type": "chain",
+          "sha256": "d9f82031ae79660d1436623aca53e119fc69add373e7542f5a77f22b3c022b09",
+          "window_ratio": "0.5580659",
+          "upper": "26.056519306513",
+          "upper_method": "historical-S03",
+          "V11_mean": "25.66636862565"
+        },
+        {
+          "case": "S03-14",
+          "role": "historical-S03",
+          "n": "410",
+          "type": "free",
+          "sha256": "fec1e26faec7122e5002d0d2cd77812874df82b0376582b8200dfbe8c4966333",
+          "window_ratio": "1.0000000",
+          "upper": "47.036116737666",
+          "upper_method": "historical-S03",
+          "V11_mean": "46.7478574797"
+        },
+        {
+          "case": "S03-15",
+          "role": "historical-S03",
+          "n": "445",
+          "type": "time",
+          "sha256": "2bb6748eb6a751c8eb9c4153462a93a41bfd842d26d5ddbf06df3cc25e76cba0",
+          "window_ratio": "0.3800581",
+          "upper": "45.141219170983",
+          "upper_method": "historical-S03",
+          "V11_mean": "44.5692732749"
+        },
+        {
+          "case": "S03-16",
+          "role": "historical-S03",
+          "n": "250",
+          "type": "exact",
+          "sha256": "8ff93ccbdab3af2230a8025fb579fb4963f92ddbe290867b921b7c0805f94c42",
+          "window_ratio": "0.0900000",
+          "upper": "36.143842918720",
+          "upper_method": "historical-S03",
+          "V11_mean": "36.1438429187"
+        },
+        {
+          "case": "S03-17",
+          "role": "historical-S03",
+          "n": "445",
+          "type": "chain",
+          "sha256": "9d6a1585cb719a49ce220ec9a330c18d9dab2ccca88717190a1223ff9fc913d5",
+          "window_ratio": "0.5491731",
+          "upper": "33.979639391757",
+          "upper_method": "historical-S03",
+          "V11_mean": "33.41963040475"
+        },
+        {
+          "case": "S03-18",
+          "role": "historical-S03",
+          "n": "350",
+          "type": "tight",
+          "sha256": "07a4d18e6791adcacf9f0c17d5949334f51ae066ff8a6eeeb8fb6ab8b5e98e01",
+          "window_ratio": "0.2489224",
+          "upper": "30.098689578591",
+          "upper_method": "historical-S03",
+          "V11_mean": "29.9059076899"
+        },
+        {
+          "case": "S03-19",
+          "role": "historical-S03",
+          "n": "225",
+          "type": "time",
+          "sha256": "51a4392cf972b604d34abf2789fe06eb80a1ea5de183f83f882baffe1e8425c1",
+          "window_ratio": "0.3881679",
+          "upper": "40.689000700571",
+          "upper_method": "historical-S03",
+          "V11_mean": "40.2766476173"
+        },
+        {
+          "case": "S03-20",
+          "role": "historical-S03",
+          "n": "13",
+          "type": "exact",
+          "sha256": "b281d6d7689f61cd1c9bc67f488551a52416b9946e41364b34a2306eb3f96ba1",
+          "window_ratio": "0.9112426",
+          "upper": "29.280896460766",
+          "upper_method": "historical-S03",
+          "V11_mean": "29.2808964608"
+        },
+        {
+          "case": "S03-21",
+          "role": "historical-S03",
+          "n": "320",
+          "type": "free",
+          "sha256": "36c72c7b97c9f2b08fb5b4399060e724e5a3a8ff094f04649f8e84c3aaeb44ac",
+          "window_ratio": "1.0000000",
+          "upper": "41.379599892742",
+          "upper_method": "historical-S03",
+          "V11_mean": "41.0984034241"
+        },
+        {
+          "case": "S03-22",
+          "role": "historical-S03",
+          "n": "410",
+          "type": "tight",
+          "sha256": "f0793feab638d80112e98e0e6097cb7663cd5ccc9b41e1a0a8bc31277d5ddd59",
+          "window_ratio": "0.2445211",
+          "upper": "29.905463623310",
+          "upper_method": "historical-S03",
+          "V11_mean": "29.7043374331"
+        },
+        {
+          "case": "S03-23",
+          "role": "historical-S03",
+          "n": "410",
+          "type": "chain",
+          "sha256": "c63025875268382da617b1180f86b154068bfd371671beb7199b5e6bc68dc40c",
+          "window_ratio": "0.5449137",
+          "upper": "35.831741386218",
+          "upper_method": "historical-S03",
+          "V11_mean": "35.3032054500"
+        },
+        {
+          "case": "S03-24",
+          "role": "historical-S03",
+          "n": "100",
+          "type": "free",
+          "sha256": "1ed5ce681239c3272eb260d2ddc96227ce8895681f4a8a2bbd4e9dbdc88d5ca8",
+          "window_ratio": "1.0000000",
+          "upper": "47.995079645729",
+          "upper_method": "historical-S03",
+          "V11_mean": "47.8229565893"
+        },
+        {
+          "case": "S03-25",
+          "role": "historical-S03",
+          "n": "320",
+          "type": "window",
+          "sha256": "af444a7fec854b95ce971a01f879d09eb45b52f56ac07e3aa85b703758a93096",
+          "window_ratio": "0.1298730",
+          "upper": "28.377721754855",
+          "upper_method": "historical-S03",
+          "V11_mean": "27.9163508752"
+        }
+      ]
+    ]
+  ],
+  "freeze_sha256": "4c6c248086ccd2721dad43f4f561d15c111f7ca4192f3c3b4fc3a8d782b6e446",
+  "start_ns": 1797782716576764178
+}

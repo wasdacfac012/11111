@@ -1,0 +1,92 @@
+round 1 S03-01 [('baseline', 'OK', 47.9759801528), ('candidate', 'OK', 47.9759801528)]
+round 1 S03-02 [('baseline', 'OK', 43.9498148546), ('candidate', 'OK', 43.9498148546)]
+round 1 S03-03 [('baseline', 'OK', 35.1313628746), ('candidate', 'OK', 35.1263671502)]
+round 1 S03-04 [('baseline', 'OK', 32.7381649886), ('candidate', 'OK', 32.9094452362)]
+round 1 S03-05 [('candidate', 'OK', 29.8237917477), ('baseline', 'OK', 29.8237917477)]
+round 1 S03-06 [('baseline', 'OK', 38.2834928114), ('candidate', 'OK', 38.2704076388)]
+round 1 S03-07 [('candidate', 'OK', 32.3015966894), ('baseline', 'OK', 32.3015966894)]
+round 1 S03-08 [('baseline', 'OK', 39.8054379973), ('candidate', 'OK', 39.8054379973)]
+round 1 S03-09 [('candidate', 'OK', 29.2801155537), ('baseline', 'OK', 29.2801155537)]
+round 1 S03-10 [('baseline', 'OK', 36.6907330248), ('candidate', 'OK', 36.6907330248)]
+round 1 S03-11 [('baseline', 'OK', 47.0256473441), ('candidate', 'OK', 47.0256983409)]
+round 1 S03-12 [('baseline', 'OK', 27.5776543368), ('candidate', 'OK', 27.5776543368)]
+round 1 S03-13 [('candidate', 'OK', 25.6663194522), ('baseline', 'OK', 25.6653564318)]
+round 1 S03-14 [('candidate', 'OK', 46.7664253935), ('baseline', 'OK', 46.7664253935)]
+round 1 S03-15 [('baseline', 'OK', 44.5692732749), ('candidate', 'OK', 44.5692732749)]
+round 1 S03-16 [('candidate', 'OK', 36.1438429187), ('baseline', 'OK', 36.1298739456)]
+round 1 S03-17 [('baseline', 'OK', 33.4072052458), ('candidate', 'OK', 33.4289700284)]
+round 1 S03-18 [('baseline', 'OK', 29.9059076899), ('candidate', 'OK', 29.9059076899)]
+round 1 S03-19 [('candidate', 'OK', 40.2766476173), ('baseline', 'OK', 40.2766476173)]
+round 1 S03-20 [('baseline', 'OK', 29.2808964608), ('candidate', 'OK', 29.2808964608)]
+round 1 S03-21 [('baseline', 'OK', 41.088107804), ('candidate', 'OK', 41.088107804)]
+round 1 S03-22 [('baseline', 'OK', 29.703499326), ('candidate', 'OK', 29.7092088464)]
+round 1 S03-23 [('candidate', 'OK', 35.2938602966), ('baseline', 'OK', 35.3068304321)]
+round 1 S03-24 [('candidate', 'OK', 47.8229565893), ('baseline', 'OK', 47.8229565893)]
+round 1 S03-25 [('candidate', 'OK', 27.9115413785), ('baseline', 'OK', 27.8265379972)]
+round 2 S03-01 [('candidate', 'OK', 47.9719035492), ('baseline', 'OK', 47.9719035492)]
+round 2 S03-02 [('candidate', 'OK', 43.9498148546), ('baseline', 'OK', 43.9498148546)]
+round 2 S03-03 [('candidate', 'OK', 35.1218069179), ('baseline', 'OK', 35.1354984721)]
+round 2 S03-04 [('candidate', 'OK', 32.9075891923), ('baseline', 'OK', 32.7939535175)]
+round 2 S03-05 [('baseline', 'OK', 29.8237917477), ('candidate', 'OK', 29.8237917477)]
+round 2 S03-06 [('candidate', 'OK', 38.2490681275), ('baseline', 'OK', 38.2824877511)]
+round 2 S03-07 [('baseline', 'OK', 32.3015966894), ('candidate', 'OK', 32.3015966894)]
+round 2 S03-08 [('candidate', 'OK', 39.7939691973), ('baseline', 'OK', 39.7939691973)]
+round 2 S03-09 [('baseline', 'OK', 29.2452669029), ('candidate', 'OK', 29.2801155537)]
+round 2 S03-10 [('candidate', 'OK', 36.6907330248), ('baseline', 'OK', 36.6907330248)]
+round 2 S03-11 [('candidate', 'OK', 47.0256983409), ('baseline', 'OK', 47.0256983409)]
+round 2 S03-12 [('candidate', 'OK', 27.5776543368), ('baseline', 'OK', 27.5776543368)]
+round 2 S03-13 [('baseline', 'OK', 25.6704824996), ('candidate', 'OK', 25.6694664496)]
+round 2 S03-14 [('baseline', 'OK', 46.7292895659), ('candidate', 'OK', 46.7283635515)]
+round 2 S03-15 [('candidate', 'OK', 44.5692732749), ('baseline', 'OK', 44.5692732749)]
+round 2 S03-16 [('baseline', 'OK', 36.1298739456), ('candidate', 'OK', 36.1438429187)]
+round 2 S03-17 [('candidate', 'OK', 33.4265060098), ('baseline', 'OK', 33.4108189912)]
+round 2 S03-18 [('candidate', 'OK', 29.9059076899), ('baseline', 'OK', 29.9059076899)]
+round 2 S03-19 [('baseline', 'OK', 40.2766476173), ('candidate', 'OK', 40.2766476173)]
+round 2 S03-20 [('candidate', 'OK', 29.2808964608), ('baseline', 'OK', 29.2808964608)]
+round 2 S03-21 [('candidate', 'OK', 41.1086990442), ('baseline', 'OK', 41.1086990442)]
+round 2 S03-22 [('candidate', 'OK', 29.703499326), ('baseline', 'OK', 29.7092088464)]
+round 2 S03-23 [('baseline', 'OK', 35.3003994224), ('candidate', 'OK', 35.3057136735)]
+round 2 S03-24 [('baseline', 'OK', 47.8229565893), ('candidate', 'OK', 47.8229565893)]
+round 2 S03-25 [('baseline', 'OK', 27.7892017834), ('candidate', 'OK', 27.9033239282)]
+{
+  "freeze_sha256": "4c6c248086ccd2721dad43f4f561d15c111f7ca4192f3c3b4fc3a8d782b6e446",
+  "runs": 100,
+  "failures": 0,
+  "internal_failures": 0,
+  "S03_915": "BELOW_TARGET",
+  "groups": {
+    "historical-S03": {
+      "cases": 25,
+      "wins": 6,
+      "ties": 14,
+      "losses": 5,
+      "delta": "0.25525192015",
+      "upper": "917.639359835372",
+      "baseline": {
+        "round1": "908.3333105840",
+        "round2": "908.2960241152",
+        "mean": "908.3146673496",
+        "decimal_mean": "908.31466734953312877692526880122794637590018305660547610793545",
+        "upper_gap": "9.32469248583887122307473119877205362409981694339452389206455",
+        "statuses": {
+          "OK": 50
+        },
+        "max_wall_s": 3.963171287000023,
+        "max_rss_kib": 114036
+      },
+      "candidate": {
+        "round1": "908.6010004737",
+        "round2": "908.5388380658",
+        "mean": "908.56991926975",
+        "decimal_mean": "908.56991926967230013873959624058479861186478999305230129635645",
+        "upper_gap": "9.06944056569969986126040375941520138813521000694769870364355",
+        "statuses": {
+          "OK": 50
+        },
+        "max_wall_s": 3.961837890999959,
+        "max_rss_kib": 125892
+      }
+    }
+  },
+  "S03_both_rounds_915": false
+}
