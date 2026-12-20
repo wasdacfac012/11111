@@ -22,3 +22,7 @@ GitHub 接口列出全部 9 个分支，再按分支读取头提交。下表反�
 - [交替环与切面](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/exchange/REPORT.md)。无父后继交换 3、5、7 切口组合及短双环，S03 全卷给额外 0.8 秒后合计 +0.021447481。窗极值与矩形前驱判定、按冲突路径做互斥分支、首条删弧的匹配继承均已试过。按 Smith 计费压缩到 11 块再子集 DP 的无前驱全窗重构相较强解每题低约 0.8 至 1.05 分。重做相同收缩与变深度交换的理由不足。
 - [进度格点](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/grid/README.md)、[弧流](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/arc/README.md)、[跨带](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/corridor/REPORT.md)、[后缀补全](https://github.com/wasdacfac012/11111/blob/2421733d48a638fee95cf0036fca4c5ce5e0b5b5/research/astra-v12/phase15/stitch/README.md)。已有两链定价、进度流、惰性分叉、同步带交换及按锚原序完成后缀。最后一种在 25 道成熟 Fused 路线上没有新增收益。仅优化每条链局部最优仍缺乏多链相容的保证。
 - [Beacon](https://github.com/wasdacfac012/11111/blob/a7d2b80850bf9ccd340d6f598ebb645b5df6cf41/research/astra-beacon/REPORT.md)。相邻两片段分别反转和互换，12 道普通强起点未改善。V12 的两父后继交替环、V13 的指派切点也已有尝试。可利用现有试验转向有联合约束的多块筛选，避免把重接单独当作新算法。
+
+## 2026-12-20 17:04 UTC
+
+GitHub 分支接口返回 10 项。新增 research/astra-v16，头为 [102813d](https://github.com/wasdacfac012/11111/commit/102813d281fa6e53fc3cf3c6e5bd3b2dce905283)，系本轮已存档的 S03 核对和不相邻片段实验。其他九个分支的头提交均未变化，不重复这一批实验。

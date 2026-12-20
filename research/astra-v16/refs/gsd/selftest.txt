@@ -1,0 +1,1 @@
+cases 1000 permutations 8074842 legal 60379 cut_checks 11216613 directional_demand_checks 379858 OK
