@@ -1,0 +1,21 @@
+{'suite': 'ordinary', 'arm': 'f15', 'cases': 25, 'runs': 50, 'r1': 837.1027720251, 'r2': 837.3561311719, 'avg': 837.2294515985, 'count_valid': 50, 'max_wall': 4.148395, 'max_rss': 43764, 'proof_labels': 0}
+{'suite': 'ordinary', 'arm': 'm04', 'cases': 25, 'runs': 50, 'r1': 836.5387638546, 'r2': 836.4949474355, 'avg': 836.51685564505, 'count_valid': 50, 'max_wall': 4.140858, 'max_rss': 82700, 'proof_labels': 0}
+{'suite': 'ordinary', 'arm': 'tide', 'cases': 25, 'runs': 50, 'r1': 837.7118374093, 'r2': 837.911329379, 'avg': 837.8115833941499, 'count_valid': 50, 'max_wall': 3.982774, 'max_rss': 87220, 'proof_labels': 2}
+{'suite': 'ordinary', 'variant': 'f15', 'control': 'm04', 'diff': 0.7125959534499966, 'r1': 0.5640081704999886, 'r2': 0.8611837364000046, 'wins': 15, 'ties': 2, 'losses': 8}
+{'suite': 'ordinary', 'variant': 'tide', 'control': 'f15', 'diff': 0.5821317956499978, 'r1': 0.6090653842000187, 'r2': 0.555198207099977, 'wins': 17, 'ties': 2, 'losses': 6}
+{'suite': 'narrow', 'arm': 'f15', 'cases': 12, 'runs': 24, 'r1': 283.0254037379, 'r2': 283.0196773601, 'avg': 283.022540549, 'count_valid': 24, 'max_wall': 4.139781, 'max_rss': 58336, 'proof_labels': 0}
+{'suite': 'narrow', 'arm': 'm04', 'cases': 12, 'runs': 24, 'r1': 282.9925211991, 'r2': 282.9962615801, 'avg': 282.99439138959997, 'count_valid': 24, 'max_wall': 4.138019, 'max_rss': 131304, 'proof_labels': 0}
+{'suite': 'narrow', 'arm': 'tide', 'cases': 12, 'runs': 24, 'r1': 283.0213688574, 'r2': 282.9807267485, 'avg': 283.00104780295, 'count_valid': 24, 'max_wall': 4.016388, 'max_rss': 125268, 'proof_labels': 8}
+{'suite': 'narrow', 'variant': 'f15', 'control': 'm04', 'diff': 0.028149159400001622, 'r1': 0.03288253880000269, 'r2': 0.023415780000000552, 'wins': 2, 'ties': 8, 'losses': 2}
+{'suite': 'narrow', 'variant': 'tide', 'control': 'f15', 'diff': -0.021492746049998956, 'r1': -0.0040348805000007815, 'r2': -0.03895061159999713, 'wins': 2, 'ties': 7, 'losses': 3}
+{'suite': 'beacon_ordinary', 'arm': 'beacon', 'cases': 25, 'runs': 50, 'r1': 847.5241089002, 'r2': 847.5066918612, 'avg': 847.5154003806999, 'count_valid': 50, 'max_wall': 4.108788, 'max_rss': 52772, 'proof_labels': 0}
+{'suite': 'beacon_ordinary', 'arm': 'f15', 'cases': 25, 'runs': 50, 'r1': 847.6085565597, 'r2': 847.6763067162, 'avg': 847.64243163795, 'count_valid': 50, 'max_wall': 4.142946, 'max_rss': 50256, 'proof_labels': 0}
+{'suite': 'beacon_ordinary', 'arm': 'sterile', 'cases': 25, 'runs': 50, 'r1': 847.6608027554, 'r2': 847.6983597662, 'avg': 847.6795812608, 'count_valid': 50, 'max_wall': 4.144995, 'max_rss': 52544, 'proof_labels': 0}
+{'suite': 'beacon_ordinary', 'variant': 'beacon', 'control': 'f15', 'diff': -0.12703125725000852, 'r1': -0.08444765950000033, 'r2': -0.16961485500001672, 'wins': 12, 'ties': 4, 'losses': 9}
+{'suite': 'beacon_ordinary', 'variant': 'beacon', 'control': 'sterile', 'diff': -0.1641808801000142, 'r1': -0.13669385520000787, 'r2': -0.1916679050000205, 'wins': 11, 'ties': 2, 'losses': 12}
+{'suite': 'beacon_narrow', 'arm': 'beacon', 'cases': 12, 'runs': 24, 'r1': 282.6026403275, 'r2': 282.6011112723, 'avg': 282.6018757999, 'count_valid': 24, 'max_wall': 4.109745, 'max_rss': 148768, 'proof_labels': 8}
+{'suite': 'beacon_narrow', 'arm': 'f15', 'cases': 12, 'runs': 24, 'r1': 282.5387712297, 'r2': 282.5527239373, 'avg': 282.5457475835, 'count_valid': 24, 'max_wall': 4.135949, 'max_rss': 57176, 'proof_labels': 0}
+{'suite': 'beacon_narrow', 'arm': 'sterile', 'cases': 12, 'runs': 24, 'r1': 282.5746618722, 'r2': 282.598731781, 'avg': 282.5866968266, 'count_valid': 24, 'max_wall': 4.10538, 'max_rss': 64216, 'proof_labels': 0}
+{'suite': 'beacon_narrow', 'variant': 'beacon', 'control': 'f15', 'diff': 0.05612821640000121, 'r1': 0.06386909780000138, 'r2': 0.04838733500000103, 'wins': 2, 'ties': 9, 'losses': 1}
+{'suite': 'beacon_narrow', 'variant': 'beacon', 'control': 'sterile', 'diff': 0.015178973300002951, 'r1': 0.027978455300004867, 'r2': 0.0023794913000010354, 'wins': 1, 'ties': 9, 'losses': 2}
+independently checked 444 valid out of 444

@@ -1,0 +1,1 @@
+Fixed named baselines frozen before drawing ordinary 25 and independently planted narrow 12. F15 bounded-clock-only instrumented, Tide keeps internal published 4.05 max, all under external 4.30/256 MiB.
