@@ -1,0 +1,29 @@
+HTTP Error 429: Too Many Requests
+HTTP Error 429: Too Many Requests
+https://api.crossref.org/works?query.bibliographic=approximate+dynamic+programming+stochastic+rollout+route+cost-to-go+combinatorial+optimization&rows=8 200
+approximate  Risk-Constrained Forward Trading Optimization by Stochastic Approximate Dynamic Programming 10.5772/57466
+approximate  Hybrid Simplicial-Randomized Approximate Stochastic Dynamic Programming for Multireservoir Optimization 10.2139/ssrn.4184984
+approximate  Combinatorial Optimization 10.1002/9781119818243.ch5
+approximate  Hybrid simplicial-randomized approximate stochastic dynamic programming for multireservoir optimization 10.21203/rs.3.rs-3765572/v1
+approximate  Backward Approximate Dynamic Programming 10.1002/9781119815068.ch15
+approximate  Adaptive Rail Transit Network Operations with a Rollout Surrogate-Approximate Dynamic Programming Approach 10.2139/ssrn.4158244
+approximate  Multistage Stochastic Decomposition: A Bridge between Stochastic Programming and Approximate Dynamic Programming 10.1137/120864854
+approximate  Toward Dynamic Stochastic Optimal Power Flow 10.1109/9780470544785.ch22
+https://api.crossref.org/works?query.bibliographic=linear+ordering+problem+sequencing+precedence+constraints+completion+time+weighted+Sidney+scheduling&rows=8 200
+linear order Sequencing Jobs to Minimize Total Weighted Completion Time Subject to Precedence Constraints 10.1016/s0167-5060(08)70323-6
+linear order Efficient Approximation Algorithms for Scheduling Coflows With Precedence Constraints in Identical Parallel Networks to Minimize Weighted Completion Time_supp1-3344481.pdf 10.1109/tsc.2023.3344481/mm1
+linear order A Lagrangean Based Branch and Bound Algorithm for Single Machine Sequencing with Precedence Constraints to Minimize Total Weighted Completion Time 10.1287/mnsc.31.10.1300
+linear order Efficient Approximation Algorithms for Scheduling Coflows With Precedence Constraints in Identical Parallel Networks to Minimize Weighted Completion Time 10.1109/tsc.2023.3344481
+linear order Stochastic Single-Machine Scheduling to Minimize the Sum of Expected Weighted Completion Times Subject to OR Precedence Constraints 10.1007/978-3-642-72672-9_22
+linear order Minimizing total weighted tardiness for the single machine scheduling problem with dependent setup time and precedence constraints 10.5267/j.msl.2011.12.020
+linear order A PTAS for Minimizing Total Completion Time of Batch Scheduling under Tree Precedence Constraints 10.1109/icie.2009.177
+linear order On the approximability of average completion time scheduling under precedence constraints 10.1016/s0166-218x(02)00427-4
+https://api.crossref.org/works?query.bibliographic=pricing+time+dependent+elementary+shortest+path+decremental+state+space+relaxation+limited+memory&rows=8 200
+pricing time Static and time-dependent shortest path through an urban environment: Time-Dependent Shortest Path 10.1109/sai.2014.6918315
+pricing time Pricing Path-Dependent Payoff Using Quadrature on Wiener Space 10.2139/ssrn.3503410
+pricing time Shortest Path Routing in Transportation Networks with Time-Dependent Road Speeds 10.5220/0005807000910098
+pricing time Decremental All-Pairs Shortest Paths, 2004; Demetrescu, Italiano 10.1007/springerreference_57621
+pricing time Decremental state space relaxation strategies and initialization heuristics for solving the Orienteering Problem with Time Windows with dynamic programming 10.1016/j.cor.2008.01.003
+pricing time Integer programming formulations for the time-dependent elementary shortest path problem with resource constraints 10.1016/j.endm.2018.07.008
+pricing time ELEMENTARY SHORTEST PATH PROBLEM WITH RESOURCE CONSTRAINTS AND TIME DEPENDENT LATE ARRIVAL PENALTIES 10.2208/jscejd.63.579
+pricing time Quantum Computing to Solve Scenario-Based Stochastic Time-Dependent Shortest Path Routing 10.2139/ssrn.3977598

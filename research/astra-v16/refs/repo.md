@@ -26,3 +26,11 @@ GitHub 接口列出全部 9 个分支，再按分支读取头提交。下表反�
 ## 2026-12-20 17:04 UTC
 
 GitHub 分支接口返回 10 项。新增 research/astra-v16，头为 [102813d](https://github.com/wasdacfac012/11111/commit/102813d281fa6e53fc3cf3c6e5bd3b2dce905283)，系本轮已存档的 S03 核对和不相邻片段实验。其他九个分支的头提交均未变化，不重复这一批实验。
+
+## 2026-12-20 17:14 UTC
+
+GitHub 接口复查 10 个分支。唯一变化为本研究分支 [1f88a2a](https://github.com/wasdacfac012/11111/commit/1f88a2a9c6b54f35b4ada9bb0c996359faa79210)，较 17:04 核对时多两次提交。S03 已有 100 次对照、单缺口及多父偏序诊断、价格复核和盲测协议。无需再运行这组 V16a 对照。其余九个分支未发现变化。
+
+## 2026-12-20 17:24 UTC
+
+GitHub 接口返回 10 个分支，除本研究分支外，其余 9 个分支头均无变化。本研究分支现为 [96acdde](https://github.com/wasdacfac012/11111/commit/96acdde477badd71ec1a8d1fdafa42758bce8b2c)。[退款原型](https://github.com/wasdacfac012/11111/blob/96acdde477badd71ec1a8d1fdafa42758bce8b2c/research/astra-v16/refund/README.md)已完成两次增量精确指派损失和前驱价格退还，25 个首叶均合法，但开发集上可用后继骤减和紧预算使首叶质量低于成熟解。新增盲测记录为本次团队已知成果。避免再实现同一首叶算法，改用完整合法路线上的环状恢复。
