@@ -1,0 +1,10 @@
+fused branch=tight
+edf 1672023796687 1676863944732
+phase 0 cheapest 1672023796687 states 470069 seconds 0.176446
+rate 1 passes 1 seconds 0.211325
+phase 1 cheapest 1672034336454 states 496677 seconds 0.388675
+rate 1 passes 1 seconds 0.418794
+phase 2 cheapest 1673428993666 states 388327 seconds 0.509737
+rate 1 passes 1 seconds 0.535703
+chart 26 seconds 3.96346
+{"proof":"INCUMBENT","global_exact":false,"width":237,"mode":"weighted","score":29.159349084706,"wall":3.96709417,"rss_kib":50796}

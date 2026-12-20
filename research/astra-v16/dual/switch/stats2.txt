@@ -1,0 +1,12 @@
+path2 open 9 runs=72 nodes=15093 leaves=0 wins=0 cutoffs=39 delta=0E-10 cpu=0.41581
+path2 flat 7 runs=56 nodes=1798 leaves=1 wins=1 cutoffs=1 delta=0.0081734526 cpu=0.17009
+path2 chain 7 runs=56 nodes=17271 leaves=1 wins=1 cutoffs=48 delta=0.0007462049 cpu=0.86348
+path2 all 23 runs=184 nodes=34162 leaves=2 wins=2 cutoffs=88 delta=0.0089196575 cpu=1.44938
+{'case': 'V059', 'type': 'flat', 'n': '432', 'm': '215', 'bestparent': '39.9056026283', 'score': '39.9137760809', 'delta': '0.0081734526', 'status': 'OK', 'parents': '3', 'runs': '8', 'nodes': '345', 'score_bounds': '17', 'leaves': '1', 'wins': '1', 'structural_blocks': '82', 'max_variables': '82', 'cutoffs': '0', 'internal': '0.039337697', 'wall': '0.12057', 'cpu': '0.02216'}
+{'case': 'V072', 'type': 'chain', 'n': '384', 'm': '426', 'bestparent': '22.9550447647', 'score': '22.9557909696', 'delta': '0.0007462049', 'status': 'OK', 'parents': '5', 'runs': '8', 'nodes': '2138', 'score_bounds': '109', 'leaves': '1', 'wins': '1', 'structural_blocks': '392', 'max_variables': '162', 'cutoffs': '6', 'internal': '0.145371594', 'wall': '0.20501', 'cpu': '0.0452'}
+choices open 9 runs=72 nodes=15093 leaves=0 wins=0 cutoffs=39 delta=0E-10 cpu=0.59016
+choices flat 7 runs=56 nodes=1798 leaves=1 wins=1 cutoffs=1 delta=0.0081734526 cpu=0.23476
+choices chain 7 runs=56 nodes=17271 leaves=1 wins=1 cutoffs=48 delta=0.0007462049 cpu=1.24080
+choices all 23 runs=184 nodes=34162 leaves=2 wins=2 cutoffs=88 delta=0.0089196575 cpu=2.06572
+{'case': 'V059', 'type': 'flat', 'n': '432', 'm': '215', 'bestparent': '39.9056026283', 'score': '39.9137760809', 'delta': '0.0081734526', 'status': 'OK', 'parents': '3', 'runs': '8', 'nodes': '345', 'score_bounds': '17', 'leaves': '1', 'wins': '1', 'structural_blocks': '82', 'max_variables': '82', 'cutoffs': '0', 'internal': '0.064517375', 'wall': '0.13649', 'cpu': '0.06199'}
+{'case': 'V072', 'type': 'chain', 'n': '384', 'm': '426', 'bestparent': '22.9550447647', 'score': '22.9557909696', 'delta': '0.0007462049', 'status': 'OK', 'parents': '5', 'runs': '8', 'nodes': '2138', 'score_bounds': '109', 'leaves': '1', 'wins': '1', 'structural_blocks': '392', 'max_variables': '162', 'cutoffs': '6', 'internal': '0.115888442', 'wall': '0.14306', 'cpu': '0.06691'}

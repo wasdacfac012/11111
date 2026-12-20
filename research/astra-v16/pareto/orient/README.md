@@ -102,3 +102,53 @@ priced.cpp 用同一项目 [weighted.hpp](../../rotation/weighted.hpp) 的额外
 编译开关 CLOSURE_COMPRESS 按 Smith 排序，打破相同密度的平局得到严格秩 r。令 lᵢ 为 i 和后代的最小秩，hᵢ 为 i 和祖先的最大秩。只保留同时满足 lᵢ<hⱼ、lⱼ<hᵢ 的不可比对。其余对直接保留原交换费用，不通过流修正。
 
 **证明。** 一条正流分解的源到汇简单路若经过 zᵢⱼ，由蕴含方向可知，其第一个有序点 zₐᵦ 的 a 是 i 自身或后代、b 是 j 自身或祖先。源边正容量意味着 rₐ<rᵦ，故 lᵢ<hⱼ。末点 zₓᵧ 的 x 是 i 自身或祖先、y 是 j 自身或后代，汇边正容量意味着 rₓ>rᵧ，故 hᵢ>lⱼ。删除其他顶点不会损失任何源汇增广所需的路径。固定蕴含边集时完整流值不变。若原版触发蕴含数保护，压缩后可能容纳更多覆盖关系，两者仍各自严格有效，不能保证流值完全一样。压缩后不在图中的变量直接按 Smith 偏好计票，只用于初始构造。投影后的贪心次序可以变化。
+
+## 压缩版与复核
+
+单文件 [AstraRecover.cpp](AstraRecover.cpp) 是 seal.cpp 展开后的最低账单恢复器。它省去全部三次强制方向矩阵。若 Dᵢⱼ≥2c*−L，则比当前可行解 c* 严格更省的排列均有 j 在 i 前。新强制关系求闭包后，若成环或强制祖先数超过最迟位置，即完成证明。对每个 λᵤₖᵥ，若 k 在 u 前或 v 后已强制，则清除。强制 u 在 k 前时，它等价于 k 在 v 前的费用。强制 k 在 v 前时，同理等价于 u 在 k 前的费用。两者都强制时将其提入 L。未决时保留三元项。固定方向的费用转入 L，仍自由的两向费用同时扣除较小者并将其加到 L。这些等价式仅在严格改进所需的额外偏序内有效。重复至无新增关系，至多 O(n²) 轮，每轮 O(n³/字长+n²+J) 操作，随后做前述完整搜索。
+
+verifyseal.cpp 独立核验 420 题 2773920 个排列全部通过。seal_regular.csv 和 seal_fresh.csv 是与 proof.cpp 原闭包版的 CPU2 同机两轮反序开发对照。64 次均有效且全部证明，最低账单及分数相同。压缩版最长 0.242 秒，对照最长 3.017 秒。case10 的蕴含边从 871344 条减到 112 条。CPU 竞争会影响时间。
+
+replay.py 独立复查全部 16 题。9 题根界相等，其余 7 题分层合并相同访问集合，保留最少收费。按原偏序和窗口检查候选，不依赖 C++ 的强制方向矩阵。2052 个非负区间流条目、11926 次候选转移、6407 个访问集合状态通过，未找到任何严格更省的完整路线，见 replay.csv。三份 audit*.csv 为早期离线 Python 逐路径重放，因 fresh03 重复展开过多而各在完成 13 题后停止。最终复核改用分层合并并独立跑完。离线证书不输入求解器。
+
+## 复现
+
+单题只需第一组命令，程序从标准输入读题。proof=1 表示最低账单已证明。内部采用 3.65 秒检查，极端输入不能保证在外部时限内完成，无法恢复时可能退出 3。该程序适合作紧预算后备。
+
+```bash
+g++ -O3 -std=c++17 -march=native AstraRecover.cpp -o recover
+./recover < example.in > order.out
+```
+
+以下 SC 是原 local_scorer，HIST 是 ../../rotation/non_smith.py 生成的 nonsmith 文件夹，V15 为旧 survival.cpp 编译文件。输入生成及独立验证使用 Python 3 和 NumPy。proof 和 extra 使用 CPU3，critical、rescue 和 seal 对照用 CPU2。
+
+```bash
+python3 -B bundle.py rebuilt.cpp
+cmp AstraRecover.cpp rebuilt.cpp
+for t in closure proof priced tickets verify verifyproof verifyseal seal; do
+    g++ -O3 -march=native -std=c++17 "$t.cpp" -o "$t"
+done
+./verify 840
+./verifyproof 420
+./verifyseal 420
+python3 -B generate.py fresh "$SC" >fresh.csv
+paired_recovery() {
+    name=$1
+    cpu=$2
+    shift 2
+    taskset -c "$cpu" python3 -B bench.py "$@" >"${name}_first.jsonl"
+    taskset -c "$cpu" python3 -B bench.py "$@" reverse >"${name}_reverse.jsonl"
+    python3 -B summary.py "$name" >"${name}.csv"
+}
+paired_recovery proof 3 ./proof "$SC" "$HIST"
+paired_recovery extra 3 ./proof "$SC" fresh
+paired_recovery priced 2 ./priced "$SC" "$HIST"
+paired_recovery payfresh 3 ./priced "$SC" fresh
+python3 -B export.py ./tickets "$HIST" fresh >certificates.jsonl
+OPENBLAS_NUM_THREADS=1 python3 -B replay.py "$HIST" fresh >replay.csv
+python3 -B retarget.py fresh critical
+paired_recovery critical 2 ./proof "$SC" critical
+paired_recovery rescue 2 ./proof "$SC" critical baseline "$V15"
+paired_recovery seal_regular 2 ./seal "$SC" "$HIST" old ./proof
+paired_recovery seal_fresh 2 ./seal "$SC" fresh old ./proof
+```

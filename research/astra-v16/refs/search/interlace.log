@@ -1,0 +1,28 @@
+HTTP Error 429: Too Many Requests
+https://api.crossref.org/works?query.bibliographic=interlace+polynomial+circuit+partition+delta+matroid+optimization+weighted&rows=8 200
+interlace po Transversals and Matroid Partition 10.7249/rm4608
+interlace po Characteristic of partition-circuit matroid through approximation number 10.1109/grc.2012.6468668
+interlace po Optimization of the directed spanning trees using the weighted matroid intersection algorithm 10.2139/ssrn.5649204
+interlace po The Interlace Polynomial of Binary Delta-Matroids and Link Invariants 10.1134/s1234567825010033
+interlace po The Interlace Polynomial 10.1201/9781315367996-1
+interlace po The interlace polynomial and the Tutte–Martin polynomial 10.1201/9780429161612-14
+interlace po Submodular maximization under knapsack and partition matroid constraints 10.1007/s10878-026-01470-z
+interlace po Approximation algorithms for $$k$$ -partitioning problems with partition matroid constraint 10.1007/s11590-013-0637-2
+https://api.crossref.org/works?query.bibliographic=quadratic+assignment+TSP+reformulation+linearization+rank+constraints+time+windows&rows=8 200
+quadratic as A revised reformulation-linearization technique for the quadratic assignment problem 10.1016/j.disopt.2014.08.003
+quadratic as A Mixed Integer Quadratic Reformulation of the Quadratic Assignment Problem with Rank-1 Matrix 10.1016/b978-0-444-59507-2.50064-0
+quadratic as Solving TSP with Time Windows with Constraints 10.7551/mitpress/4304.003.0043
+quadratic as Compact linearization for binary quadratic problems subject to assignment constraints 10.1007/s10288-017-0364-0
+quadratic as Level 2 Reformulation Linearization Technique–Based Parallel Algorithms for Solving Large Quadratic Assignment Problems on Graphics Processing Unit Clusters 10.1287/ijoc.2018.0866
+quadratic as A level-2 reformulation–linearization technique bound for the quadratic assignment problem 10.1016/j.ejor.2006.03.051
+quadratic as Algorithms for the generalized quadratic assignment problem combining Lagrangean decomposition and the Reformulation-Linearization Technique 10.1016/j.ejor.2010.02.006
+quadratic as A Level-3 Reformulation-Linearization Technique-Based Bound for the Quadratic Assignment Problem 10.1287/ijoc.1110.0450
+https://api.crossref.org/works?query.bibliographic=Eulerian+circuits+transition+costs+Hamiltonian+cycle+cover+patching+directed+traveling+salesman&rows=8 200
+Eulerian cir Sensitivity Analysis for Shortest Hamiltonian Path and Traveling Salesman Problems 10.21236/ada197167
+Eulerian cir Linear Programming Formulation of the Multi-Depot Multiple Traveling Salesman Problem with Differentiated Travel Costs 10.5772/12927
+Eulerian cir Hamiltonian Graphs and The Traveling Salesman Problem 10.1142/9789814641609_0005
+Eulerian cir Lifted Cycle Inequalities for the Asymmetric Traveling Salesman Problem 10.21236/ada352002
+Eulerian cir Algorithms for Subtour Cover 10.1017/9781009445436.009
+Eulerian cir Iterative patching and the asymmetric traveling salesman problem 10.1016/j.disopt.2005.10.005
+Eulerian cir Searching the Optimal Hamiltonian Cycle That is the Solution to the Traveling Salesman Problem 10.5269/bspm.79694
+Eulerian cir A note on exploiting the Hamiltonian cycle problem substructure of the Asymmetric Traveling Salesman Problem 10.1016/0167-6377(91)90035-n

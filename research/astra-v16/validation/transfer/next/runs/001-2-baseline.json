@@ -1,0 +1,1 @@
+{"case": "U2/V027", "round": 2, "seed": 21845899, "version": "baseline", "order": 2, "cpu": 1, "status": "OK", "exit": 0, "wall": 3.954727, "rss": 49516, "output": "30729bc1ed5c85b3e1ae5d378c3ce0b2dbf6026084a2504c91c0c40939bd3589", "points": "45.7491887586", "cost": 1625652503803, "gain": 18226389, "risk": 27689, "decimal": "45.74918875864343084526146135"}
