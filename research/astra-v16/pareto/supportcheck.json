@@ -1,0 +1,9 @@
+{
+  "permutations": 2773920,
+  "feasible": 259927,
+  "cases": 420,
+  "zero": 14,
+  "fixed": 325,
+  "second": 76,
+  "lattice": 5
+}

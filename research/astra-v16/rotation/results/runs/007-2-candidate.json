@@ -1,0 +1,1 @@
+{"case": "budget/b08_n385_s300", "round": 2, "seed": 21845899, "version": "candidate", "order": 1, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.979168, "rss": 52644, "output": "13e7b8b513bb80f8971635499a871e55e067172da4eaa4c3f9a28fdb59d2e58b", "points": "27.6500108216", "cost": 5449561691356, "gain": 32341932, "risk": 86733, "decimal": "27.65001082157139858651723864"}

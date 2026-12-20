@@ -1,0 +1,1 @@
+instances=550 binary_assignments=12472 structurally_legal=5811 relaxed=66358 max_marginal_error=2.32831e-10 scalar_positive=315 visited=4801 discrepancies=0

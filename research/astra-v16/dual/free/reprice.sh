@@ -19,5 +19,3 @@ for j in range(n):
 pathlib.Path(sys.argv[1]).write_text(' '.join(map(str,z)))
 PY
 "$out/train" S03-11.anchor 7000 16 32 "$out/balanced" "$out/phase_b" < "$input"
-cp "$out/balanced.cost" "$out/phase_b.cost"
-"$out/train" S03-11.anchor 3400 15 44 "$out/phase_b" "$out/phase_c" < "$input"

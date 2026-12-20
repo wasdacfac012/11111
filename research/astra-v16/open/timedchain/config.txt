@@ -1,0 +1,3 @@
+Core set {0} order ['chain0', 'chain1'] cases ['001', '006', '015', '020', '025', '054', '072']
+chain0 72ec971903a9516978f935606ca1b9618a0e091d2dee8472d216bae9ad1751f7
+chain1 a8ba6ebcf40cb07be7c59156d89d29b285bf329ff3393aff88f145fb2589f327

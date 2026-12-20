@@ -1,0 +1,12 @@
+{
+  "cases": 420,
+  "checks": 175001,
+  "dropped": 28247,
+  "expanded": 66534,
+  "feasible": 461669,
+  "kept": 38287,
+  "pairs": 46181,
+  "permutations": 2773920,
+  "queries": 33871,
+  "series": 4
+}

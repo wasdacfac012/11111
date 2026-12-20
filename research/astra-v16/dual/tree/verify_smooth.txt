@@ -1,0 +1,1 @@
+instances 80 orders 94560 transitions 645024 updates 1427400 nonzero_permanents 484501 max_pre_error 0.00305170415354 max_post_error 0.00305151939392 max_positive_violation 0

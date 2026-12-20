@@ -1,0 +1,1 @@
+instances=1100 permutations=7096966 consensus=2397321 valid=236919 ideals=43570 states=132469 better_than_first=860 mismatches=0

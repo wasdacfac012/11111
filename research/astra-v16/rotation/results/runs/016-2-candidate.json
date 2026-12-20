@@ -1,0 +1,1 @@
+{"case": "structure/gain_risk_conflict", "round": 2, "seed": 21845899, "version": "candidate", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.955346, "rss": 44976, "output": "8e3f28e1321f3ef5562ed3bed3b89fdfe2eb1aea80e53b809471cc4c18d40c01", "points": "29.9165872810", "cost": 8251764350956, "gain": 32750371, "risk": 287952, "decimal": "29.91658728100331871513149867"}

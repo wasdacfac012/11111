@@ -1,0 +1,28 @@
+HTTP Error 429: Too Many Requests
+https://api.crossref.org/works?query.bibliographic=approximate+sequencing+constraints+weighted+completion+time+branch+and+bound&rows=8 200
+approximate  A Lagrangean Based Branch and Bound Algorithm for Single Machine Sequencing with Precedence Constraints to Minimize Total Weighted Completion Time 10.1287/mnsc.31.10.1300
+approximate  Sequencing Jobs to Minimize Total Weighted Completion Time Subject to Precedence Constraints 10.1016/s0167-5060(08)70323-6
+approximate  An improved branch and bound algorithm for single machine scheduling with deadlines to minimize total weighted completion time 10.1016/s0167-6377(03)00048-8
+approximate  A branch and bound algorithm to minimize total weighted completion time on identical parallel machines with job release dates 10.1109/icsssm.2006.320678
+approximate  A branch and bound algorithm for minimizing weighted completion times with deadlines 10.1080/02331939308843913
+approximate  A Generalized Polynomial Lower Bound for the Weighted Completion Time Variance in a Single Machine 10.2139/ssrn.7770739
+approximate  Branch-and-bound method for minimizing the weighted completion time scheduling problem on a single machine with release dates 10.1016/j.cor.2011.05.024
+approximate  A branch-and-bound algorithm to minimize total weighted completion time on identical parallel machines with job release dates 10.1016/j.cor.2006.07.010
+https://api.crossref.org/works?query.bibliographic=traveling+salesman+problem+precedence+constraints+valid+inequalities&rows=8 200
+traveling sa The Traveling Salesman Problem with Precedence Constraints and Binary Costs 10.1007/978-0-387-34897-1_66
+traveling sa An Adaptive Evolutionary Algorithm for Traveling Salesman Problem with Precedence Constraints 10.1155/2014/313767
+traveling sa Lifted Cycle Inequalities for the Asymmetric Traveling Salesman Problem 10.21236/ada352002
+traveling sa Dynamic Programming Strategies for the Traveling Salesman Problem with Time Window and Precedence Constraints 10.1287/opre.45.3.365
+traveling sa Multiple Traveling Salesman Problem with Precedence Constraints Based on Modified Dynamic Tabu Artificial Bee Colony Algorithm 10.12733/jics20102973
+traveling sa The Traveling Salesman Problem with Precedence Constraints 10.1007/978-3-642-77254-2_33
+traveling sa The Symmetric Circulant Traveling Salesman Problem 10.5772/5581
+traveling sa New tighter polynomial length formulations for the asymmetric traveling salesman problem with and without precedence constraints 10.1016/j.orl.2004.03.007
+https://api.crossref.org/works?query.bibliographic=forbidden+paths+shortest+path+forbidden+subpaths+graph&rows=8 200
+forbidden pa rsppfp: R's Shortest Path Problem with Forbidden Subpaths 10.32614/cran.package.rsppfp
+forbidden pa Shortest paths avoiding forbidden subpaths 10.1002/net.21490
+forbidden pa A note on shortest path problems with forbidden paths 10.1002/net.21541
+forbidden pa “rsppfp”: An R package for the shortest path problem with forbidden paths 10.1016/j.softx.2019.03.004
+forbidden pa An Exact Algorithm to Solve Multi-objective, Multi-Constrained Shortest Path Problems with Forbidden Paths 10.2139/ssrn.4413972
+forbidden pa The shortest path problem with forbidden paths 10.1016/j.ejor.2004.01.032
+forbidden pa Shortest path problem with forbidden paths: The elementary version 10.1016/j.ejor.2012.11.010
+forbidden pa Dynamic programming approaches to solve the shortest path problem with forbidden paths 10.1080/10556788.2011.630077

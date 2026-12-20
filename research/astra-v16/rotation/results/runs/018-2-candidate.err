@@ -1,0 +1,5 @@
+fused branch=tight
+weighted entry 714080 252.098 9 0.378666
+weighted local 729948 207.421 9 0.774763
+weighted packed 2 3277710 13 3.961
+{"proof":"INCUMBENT","global_exact":false,"width":95,"mode":"weighted","score":27.770484384601,"wall":3.963258208,"rss_kib":48628}

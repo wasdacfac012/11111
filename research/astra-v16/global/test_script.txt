@@ -1,0 +1,1 @@
+cases=1000 merged_routes=5982 length_sum=13413 permutations=7572864 legal_in_domain=103415 strict_scalar_improve=619 peak_last=8 mismatches=0

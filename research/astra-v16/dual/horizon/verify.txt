@@ -1,0 +1,1 @@
+PASS 168 cases n=3..9 forward and reversed, prefixes 799612 lookaheads 1788952 no extension 11315 successors 2764374 worst error 0

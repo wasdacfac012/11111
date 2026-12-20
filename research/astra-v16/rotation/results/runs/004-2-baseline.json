@@ -1,0 +1,1 @@
+{"case": "budget/b05_n280_s350", "round": 2, "seed": 21845899, "version": "baseline", "order": 1, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.757744, "rss": 75164, "output": "77af7b718c804b0197c33a26a90c0103cf97a8cdfbf18e960b4ab2ddb43ed93e", "points": "27.7005485966", "cost": 2641007057457, "gain": 23000771, "risk": 79153, "decimal": "27.70054859664683833367789440"}

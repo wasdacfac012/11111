@@ -1,0 +1,12 @@
+fused branch=tight
+start 0.12153 pts 18.952831 smith 0.997935 bill 0.998299 tau 4989.21
+p0 w240 t0.5434 seq320 prep0.136 wave0.286 tau3160 fit0.063 eta12.00 pressure0.60 exp1.209 peak27.327325 b0.999988 ratio0.99415 best27.3273249
+p1 w405 t0.9690 seq320 prep0.082 wave0.343 tau3193 fit0.064 eta12.58 pressure0.60 exp1.141 peak27.334537 b0.999988 ratio0.99395 best27.3345371
+p2 w570 t1.5245 seq320 prep0.088 wave0.467 tau4051 fit0.052 eta13.18 pressure0.60 exp1.134 peak27.361562 b0.999980 ratio0.99021 best27.3615619
+p3 w735 t2.2524 seq320 prep0.082 wave0.646 tau3892 fit0.043 eta13.74 pressure0.60 exp1.080 peak27.349837 b0.999993 ratio0.99650 best27.3615619
+p4 w900 t3.1281 seq320 prep0.105 wave0.770 tau2593 fit0.085 eta14.45 pressure0.60 exp1.018 peak27.361562 b0.999980 ratio0.99021 best27.3615619
+lattice paths5 raw146740 old136329
+exact 1 checks17270 cmp197573 width45 leaves58 mis0
+integer 5 cap 27.3695765515 score 27.3658581202 gap 0.0037184313
+Pool 1060 nodes137209 arcs535278 keep1310 passes15 labels0 phase0.095 solve0.074 pre27.36156191 mid27.36156191 post27.36585812
+{"proof":"INCUMBENT","global_exact":false,"width":185,"mode":"mature","score":27.365858120175,"wall":3.314563767,"rss_kib":80852}

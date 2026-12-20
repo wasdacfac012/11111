@@ -1,0 +1,1 @@
+cases=700 proposals=6812 permutations=5477922 admitted=630704 better_scalar=557 discrepancies=0

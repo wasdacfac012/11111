@@ -1,0 +1,1 @@
+PASS cases 105 n=2..8 permutations 693480 topological 211730 centered merges 1511178 successor cells 3570 worst mass drift 3.77476e-14 worst GP gap 7.18528e-08 odds checks 3056 worst error 2.13163e-14

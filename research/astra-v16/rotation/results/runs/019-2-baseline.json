@@ -1,0 +1,1 @@
+{"case": "structure/staged", "round": 2, "seed": 21845899, "version": "baseline", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 0.083019, "rss": 44976, "output": "15e34caa097b593094dddff019b73b73ad1b1d4697e8dbfa0003c761527fd242", "points": "28.0674125578", "cost": 3732018169824, "gain": 10704434, "risk": 67777, "decimal": "28.06741255778608237986924767"}

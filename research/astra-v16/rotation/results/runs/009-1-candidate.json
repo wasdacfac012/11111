@@ -1,0 +1,1 @@
+{"case": "budget/b10_n470_s200", "round": 1, "seed": 15076213, "version": "candidate", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.9727, "rss": 111956, "output": "f932f3bb4065d250d3ef323843b4e02e119a0b882be48e59458c02368810883e", "points": "25.0450920193", "cost": 7309987602548, "gain": 37333556, "risk": 119056, "decimal": "25.04509201934195763708349669"}

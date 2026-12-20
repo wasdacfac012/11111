@@ -1,0 +1,17 @@
+{
+  "cases": 420,
+  "checks": 87686,
+  "dropped": 8450,
+  "expanded": 26544,
+  "feasible": 461669,
+  "filter": 490,
+  "kept": 17604,
+  "loose": 274,
+  "mode_meet": 150,
+  "mode_support": 270,
+  "pairs": 28689,
+  "permutations": 2773920,
+  "profile": 116097,
+  "queries": 16425,
+  "series": 4
+}

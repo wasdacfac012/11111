@@ -1,0 +1,1 @@
+{"case": "budget/b04_n250_s1000", "round": 1, "seed": 15076213, "version": "candidate", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.952938, "rss": 26904, "output": "396c10147a74734eb0bc8cef6b5d0f6b745f576dfbaa8f9500c092286ed8e1b1", "points": "30.0372509639", "cost": 2580806228506, "gain": 21731226, "risk": 57926, "decimal": "30.03725096388600780156573120"}

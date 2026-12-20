@@ -1,0 +1,1 @@
+PASS cases 60 n=3..7 permutations 70920 checks 483768 positive Hamilton sums 433783 max recurrence gap 9.4562060454e-05 upper violation(loop) 0 upper violation(det) 0

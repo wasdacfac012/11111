@@ -1,0 +1,1 @@
+cases=1200 permutations=9584460 valid_support=12359 strict_improve=472 nodes=136135 links=131013 repairs=21895 settled=52554 discrepancies=0

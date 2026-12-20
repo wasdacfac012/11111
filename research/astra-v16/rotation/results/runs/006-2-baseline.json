@@ -1,0 +1,1 @@
+{"case": "budget/b07_n345_s600", "round": 2, "seed": 21845899, "version": "baseline", "order": 1, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.619828, "rss": 79588, "output": "7be7f8036f545ade93c84d80b9d42de919de8cfcbb35d0e85ff3a38209298f4a", "points": "28.3803317776", "cost": 4279513794249, "gain": 28985800, "risk": 74291, "decimal": "28.38033177761780793929262730"}

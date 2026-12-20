@@ -1,0 +1,1 @@
+PASS 154 cases m=2..8 permutation comparisons 2034208 exact surrogate searches 616 peak discrepancy 9.59233e-13

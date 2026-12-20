@@ -1,0 +1,1 @@
+cases=1200 permutations=2566336 legal=220337 strict_improve=602 max_loss_error=3.49246e-10 max_scalar_error=2.40107e-10 mismatches=0

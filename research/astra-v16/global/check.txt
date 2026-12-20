@@ -1,0 +1,1 @@
+tests=1000 alternate_pricing=500 block_permutations=2920229 admitted=23927 changed=437 discrepancies=0

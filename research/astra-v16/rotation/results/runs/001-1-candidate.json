@@ -1,0 +1,1 @@
+{"case": "budget/b02_n180_s520", "round": 1, "seed": 15076213, "version": "candidate", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.976, "rss": 33360, "output": "394c426c21099851a695a037d4d70a6bae699d8b350d311da8eaa429b2842b75", "points": "29.3133211669", "cost": 1335493580199, "gain": 15156669, "risk": 58259, "decimal": "29.31332116688291139792080328"}

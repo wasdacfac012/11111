@@ -1,0 +1,1 @@
+{"case": "structure/near_budget", "round": 2, "seed": 21845899, "version": "candidate", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.971279, "rss": 48628, "output": "284b7a44bd0b34361a0ae192cbd8a24ca6cbd906b0d4c7976c5896ec14309feb", "points": "27.7704843846", "cost": 2870756659611, "gain": 23319480, "risk": 82359, "decimal": "27.77048438460067367935391947"}

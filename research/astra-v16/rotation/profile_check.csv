@@ -1,0 +1,2 @@
+cases,orders,legal,adjacencies,infeasible_adjacencies,words,free_exact_arcs,free_exact_words,violations
+400,4620000,974807,20000,6068,6000,2530,795,0

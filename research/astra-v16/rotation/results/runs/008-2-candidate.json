@@ -1,0 +1,1 @@
+{"case": "budget/b09_n430_s50", "round": 2, "seed": 21845899, "version": "candidate", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.976304, "rss": 57424, "output": "60921b1c0157a799180bca0060f2a3ea6ae30cdfb8b748a0fbed7ab6e110b4ea", "points": "24.1625749396", "cost": 6838813833996, "gain": 33258532, "risk": 128689, "decimal": "24.16257493963560945735588480"}

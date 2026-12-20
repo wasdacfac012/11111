@@ -1,0 +1,1 @@
+{"case": "structure/contested_hubs", "round": 2, "seed": 21845899, "version": "baseline", "order": 1, "cpu": 3, "status": "OK", "exit": 0, "wall": 3.967075, "rss": 44976, "output": "52330c644dce57d40e599d22d4c6a6c38fbe9b5820efde5cf2ee994abd990da7", "points": "41.2683512618", "cost": 4242688949333, "gain": 15199563, "risk": 20422, "decimal": "41.26835126184930620778552444"}

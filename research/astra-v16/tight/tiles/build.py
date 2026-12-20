@@ -1,0 +1,32 @@
+from pathlib import Path
+import sys
+base=Path(__file__).resolve().parent
+dest=Path(sys.argv[1])
+dest.mkdir(exist_ok=True)
+def source(name):return(base.parent/name).read_text()
+(dest/'common.hpp').write_text(source('common.hpp'))
+(dest/'tail.hpp').write_text((base/'tail.hpp').read_text())
+(dest/'ledger.hpp').write_text(source('ledger.hpp').replace('K=40;', 'K=64;').replace('nz<=12000','nz<=21000'))
+def edit(s,old,new):
+    assert s.count(old)==1,old
+    return s.replace(old,new)
+g=source('grow.cpp')
+g=edit(g,'void grow(int depth,int paid){','#include "tail.hpp"\nvoid grow(int depth,int paid,int lower){')
+g=edit(g,'if(seen[y]||paid+e.c+anchor[y]>=lim)continue;', 'int h=tail[k-depth-1][y]; if(seen[y]||lower+e.c+anchor[y]+h>=lim)continue;')
+g=edit(g,'if(total>=lim)continue;', 'if(total+h>=lim)continue;')
+g=edit(g,'grow(depth+1,next);','grow(depth+1,next,int(total));')
+g=edit(g,'void generate(){','void generate(){prepare(true);')
+g=edit(g,'grow(0,0);','grow(0,0,0);')
+g=edit(g,'radius=lim/14;', 'radius=lim/40;')
+g=edit(g,'card<=300000','card<=175000')
+g=edit(g,'lim+=440000','lim+=625000')
+g=edit(g,'<<" sec="','<<" short="<<shortVisits<<" visits="<<visits<<" sec="')
+(dest/'long.cpp').write_text(g)
+s=source('check.cpp')
+s=edit(s,'void backwards(int depth,int fixedCost,int uncertified){','#include "tail.hpp"\nvoid backwards(int depth,int fixedCost,int uncertified,int prefix){')
+s=edit(s,'if(vis[from])continue;', 'int h=tail[k-depth-1][from]; if(vis[from]||prefix+arc->c+anchor[to]+h>=lim)continue;')
+s=edit(s,'if(lower>=lim)continue;', 'if(lower+h>=lim)continue;')
+s=edit(s,'backwards(depth+1,cost,uncertified+phi[to]);','backwards(depth+1,cost,uncertified+phi[to],int(lower));')
+s=edit(s,'   L total=0;', '   L total=0;prepare(false);')
+s=edit(s,'backwards(0,0,0);','backwards(0,0,0,0);')
+(dest/'reverse.cpp').write_text(s)

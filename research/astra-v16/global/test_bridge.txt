@@ -1,0 +1,1 @@
+n=3..8 cases=600 combinations=4582950 legal=603348 improved=455 max_account_error=3.49246e-10 proxy_discrepancies=0 nonlinear_misses=4 max_shortfall=0.167767

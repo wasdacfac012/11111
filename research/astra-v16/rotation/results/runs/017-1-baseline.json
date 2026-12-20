@@ -1,0 +1,1 @@
+{"case": "structure/narrow_dense", "round": 1, "seed": 15076213, "version": "baseline", "order": 2, "cpu": 3, "status": "OK", "exit": 0, "wall": 0.035045, "rss": 44940, "output": "db49b84e9c3da1f94b7853d8e072633f2d3074da91a703fe4fd5c404d8822c66", "points": "31.7679093773", "cost": 2292803689770, "gain": 11945317, "risk": 64307, "decimal": "31.76790937725998629366198306"}

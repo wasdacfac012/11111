@@ -1,0 +1,1 @@
+cases=900 reverse=441 selected_routes=6247 dp_states=18447 permutations=7166784 accepted=203516 better=690 mismatches=0

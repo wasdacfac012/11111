@@ -34,3 +34,7 @@ GitHub 接口复查 10 个分支。唯一变化为本研究分支 [1f88a2a](http
 ## 2026-12-20 17:24 UTC
 
 GitHub 接口返回 10 个分支，除本研究分支外，其余 9 个分支头均无变化。本研究分支现为 [96acdde](https://github.com/wasdacfac012/11111/commit/96acdde477badd71ec1a8d1fdafa42758bce8b2c)。[退款原型](https://github.com/wasdacfac012/11111/blob/96acdde477badd71ec1a8d1fdafa42758bce8b2c/research/astra-v16/refund/README.md)已完成两次增量精确指派损失和前驱价格退还，25 个首叶均合法，但开发集上可用后继骤减和紧预算使首叶质量低于成熟解。新增盲测记录为本次团队已知成果。避免再实现同一首叶算法，改用完整合法路线上的环状恢复。
+
+## 2026-12-20 17:34 UTC
+
+复核 GitHub 10 个分支，仍只有本研究分支变化，现为 [86d680d](https://github.com/wasdacfac012/11111/commit/86d680dc970b4ac048b6e5c86e1dab206c1e3c65)。本轮档案增加三链投影、退款市场和 [V16b 盲测冻结](https://github.com/wasdacfac012/11111/blob/86d680dc970b4ac048b6e5c86e1dab206c1e3c65/research/astra-v16/validation/BLIND_B.md)，仅改动等费和全窗分流。加权逆序偏序试验仍对比已冻结 V16a，避免将无关分流差异算进预算算法。

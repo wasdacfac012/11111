@@ -1,0 +1,15 @@
+../v16a/Astra_V16a.cpp: OK
+build_trial.py: OK
+chart.hpp: OK
+packing.inc: OK
+weighted.hpp: OK
+../validation/paired.py: OK
+paired_trial.py: OK
+../validation/generate.py: OK
+../validation/profiles.csv: OK
+../validation/stress.py: OK
+make_cases.py: OK
+focus.py: OK
+dev.sha256: OK
+inputs.sha256: OK
+WeightTrial.cpp: OK
