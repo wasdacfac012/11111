@@ -1,0 +1,92 @@
+round 1 D1-01 [('candidate', 'candidate', 'OK', 45.1780524235), ('baseline', 'baseline', 'OK', 45.0411812021)]
+round 1 D1-03 [('baseline', 'baseline', 'OK', 33.9692510044), ('candidate', 'candidate', 'OK', 33.9692510044)]
+round 1 D1-04 [('candidate', 'candidate', 'OK', 31.1730542198), ('baseline', 'baseline', 'OK', 31.1730542198)]
+round 1 D1-05 [('baseline', 'baseline', 'OK', 27.7284342986), ('candidate', 'candidate', 'OK', 27.7254205268)]
+round 1 DS-01 [('candidate', 'candidate', 'OK', 65.6821387742), ('baseline', 'baseline', 'OK', 65.7173877367)]
+round 1 DS-02 [('baseline', 'baseline', 'OK', 31.6435964911), ('candidate', 'candidate', 'OK', 31.6171264155)]
+round 1 DS-03 [('candidate', 'candidate', 'OK', 36.677531141), ('baseline', 'baseline', 'OK', 36.5817892483)]
+round 1 DS-04 [('candidate', 'candidate', 'OK', 42.0565923574), ('baseline', 'baseline', 'OK', 42.019639003)]
+round 1 DS-05 [('candidate', 'candidate', 'OK', 30.0887201037), ('baseline', 'baseline', 'OK', 30.1300117549)]
+round 1 DS-06 [('candidate', 'candidate', 'OK', 29.7816312855), ('baseline', 'baseline', 'OK', 29.7816312855)]
+round 1 DS-07 [('baseline', 'baseline', 'OK', 31.1005106202), ('candidate', 'candidate', 'OK', 31.1005106202)]
+round 1 DS-08 [('baseline', 'baseline', 'OK', 29.8730269969), ('candidate', 'candidate', 'OK', 29.8785823343)]
+round 1 DS-09 [('baseline', 'baseline', 'OK', 28.8508997233), ('candidate', 'candidate', 'OK', 28.8508997233)]
+round 1 DS-10 [('baseline', 'baseline', 'OK', 36.8547054182), ('candidate', 'candidate', 'OK', 36.8547054182)]
+round 1 DS-11 [('candidate', 'candidate', 'OK', 0.0), ('baseline', 'baseline', 'OK', 0.0)]
+round 2 D1-01 [('baseline', 'baseline', 'OK', 45.1134848172), ('candidate', 'candidate', 'OK', 45.1301509241)]
+round 2 D1-03 [('candidate', 'candidate', 'OK', 33.9692510044), ('baseline', 'baseline', 'OK', 33.9849666702)]
+round 2 D1-04 [('baseline', 'baseline', 'OK', 31.1646682292), ('candidate', 'candidate', 'OK', 31.1646682292)]
+round 2 D1-05 [('candidate', 'candidate', 'OK', 27.7254205268), ('baseline', 'baseline', 'OK', 27.7254205268)]
+round 2 DS-01 [('baseline', 'baseline', 'OK', 65.6698665262), ('candidate', 'candidate', 'OK', 65.7435055956)]
+round 2 DS-02 [('candidate', 'candidate', 'OK', 31.5609951092), ('baseline', 'baseline', 'OK', 31.6125557742)]
+round 2 DS-03 [('baseline', 'baseline', 'OK', 36.7006073709), ('candidate', 'candidate', 'OK', 36.6969579708)]
+round 2 DS-04 [('baseline', 'baseline', 'OK', 41.9934299812), ('candidate', 'candidate', 'OK', 42.0977359236)]
+round 2 DS-05 [('baseline', 'baseline', 'OK', 30.1148715693), ('candidate', 'candidate', 'OK', 30.1039173011)]
+round 2 DS-06 [('baseline', 'baseline', 'OK', 29.7816312855), ('candidate', 'candidate', 'OK', 29.7816312855)]
+round 2 DS-07 [('candidate', 'candidate', 'OK', 31.1005106202), ('baseline', 'baseline', 'OK', 31.1005106202)]
+round 2 DS-08 [('candidate', 'candidate', 'OK', 29.871384737), ('baseline', 'baseline', 'OK', 29.8604292776)]
+round 2 DS-09 [('candidate', 'candidate', 'OK', 28.8508997233), ('baseline', 'baseline', 'OK', 28.8508997233)]
+round 2 DS-10 [('candidate', 'candidate', 'OK', 36.8547054182), ('baseline', 'baseline', 'OK', 36.8547054182)]
+round 2 DS-11 [('baseline', 'baseline', 'OK', 0.0), ('candidate', 'candidate', 'OK', 0.0)]
+{
+  "development": {
+    "cases": 15,
+    "runs": 60,
+    "by_solver": {
+      "baseline": {
+        "total": 500.4965833965,
+        "folded25": 834.1609723275,
+        "status": {
+          "OK": 30
+        },
+        "max_wall": 4.116296270000021,
+        "avg_cpu": 2.9793776666666667,
+        "max_rss": 80964
+      },
+      "candidate": {
+        "total": 500.6429753584,
+        "folded25": 834.4049589306667,
+        "status": {
+          "OK": 30
+        },
+        "max_wall": 4.11694335600032,
+        "avg_cpu": 2.982068433333333,
+        "max_rss": 81016
+      }
+    },
+    "delta": 0.14639196189999737,
+    "wins": 5,
+    "ties": 6,
+    "losses": 4
+  },
+  "ALL": {
+    "cases": 15,
+    "runs": 60,
+    "by_solver": {
+      "baseline": {
+        "total": 500.4965833965,
+        "folded25": 834.1609723275,
+        "status": {
+          "OK": 30
+        },
+        "max_wall": 4.116296270000021,
+        "avg_cpu": 2.9793776666666667,
+        "max_rss": 80964
+      },
+      "candidate": {
+        "total": 500.6429753584,
+        "folded25": 834.4049589306667,
+        "status": {
+          "OK": 30
+        },
+        "max_wall": 4.11694335600032,
+        "avg_cpu": 2.982068433333333,
+        "max_rss": 81016
+      }
+    },
+    "delta": 0.14639196189999737,
+    "wins": 5,
+    "ties": 6,
+    "losses": 4
+  }
+}

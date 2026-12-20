@@ -1,0 +1,25 @@
+{
+  "n": 12,
+  "base_value": 0,
+  "witness_gap": 0,
+  "tight_path_exists": true,
+  "tight_path_unique": 12,
+  "first_reduction": 0,
+  "first_path_unique": 12,
+  "best_reduction": 0,
+  "best_history": [
+    {
+      "iteration": 0,
+      "lower": 0,
+      "best_lower": 0,
+      "restricted_upper_numeric": 0.0,
+      "columns": 1,
+      "unique": 12,
+      "new": false
+    }
+  ],
+  "ap_ub_value": 0,
+  "dp_calls": 3,
+  "dp_sec": 0.021000798999921244,
+  "sec": 0.02384967099987989
+}

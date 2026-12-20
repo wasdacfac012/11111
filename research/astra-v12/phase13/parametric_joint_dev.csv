@@ -1,0 +1,3 @@
+case,n,mode,root,violation,right_derivative,complete,unbounded,integer_price,best_integer,reduction,optimal_lambda,first,ray,paired_oracles,face_oracles,maxslope_oracles,objective_events,loose_rows,all_rows,solve_seconds,setup_seconds,total_seconds
+D1-03-joint,486,bracket,6635880038,0,-1173,1,0,70,6635855503,24535,8859/127,-,1/16,12,2,4,0,4402,12649,0.643637,0.001215,0.647761
+D1-03-joint,486,walk,6635880038,0,-1173,0,0,4,6635875883,4155,0/1,1/16,1/16,256,44,4,21,58515,270494,5.001394,0.001061,5.004999

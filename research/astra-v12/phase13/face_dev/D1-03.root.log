@@ -1,0 +1,6 @@
+smooth 0.024 60 loss=747.329 elapsed=0.535793
+smooth 0.005 60 loss=677.3 elapsed=0.683127
+smooth 0.001 60 loss=665.761 elapsed=0.816765
+smooth 0.024 60 loss=739.429 elapsed=1.12378
+smooth 0.005 60 loss=675.629 elapsed=1.26501
+smooth 0.001 60 loss=664.781 elapsed=1.36809

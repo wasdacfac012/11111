@@ -1,0 +1,5 @@
+{
+  "exact_dp_checks": 160,
+  "allowed_repeated_paths_enumerated": 56484,
+  "distinct_route_bound_checks": 2533
+}

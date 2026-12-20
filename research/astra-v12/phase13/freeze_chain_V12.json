@@ -1,0 +1,49 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/chain_exact_V12",
+        "{limit}",
+        "affine"
+      ]
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen",
+        "{limit}",
+        "affine",
+        "full"
+      ]
+    }
+  },
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase13/bin/chain_exact_V12": "5449afe0f0bf98848ba376b7f6b8bc01c7c60e6403233a7eff1dac8de18d2756",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen": "3b0c2c07cf05254639cf6d1e0a786567835b378a9ae23ff1e153e7bcec712bed",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/scorer": "ef7cec631992b9cce0db3d6e5709fc95ff019f39e1bfec03f2f556ff55f419c8"
+  },
+  "sources": {
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/phase13/AstraChainResource.cpp": "7b5d16f525f3c39deb2d7a2e79a73420cdc850ff3a1e7bd01f888b351e170ef0",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/phase12/AstraChainExact.cpp": "3c608336d797eb9bd1ccc5c45a8356789c6fd023a32817b14a4c9005cf58e311",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/phase12/pareto_envelope.hpp": "b7a5534e7ed51cf42c26d994f94a440b232c21830d3e731f4f16d0c7dc3aae32",
+    "/workspace/scratch/ccb9fc102510/phase13/frozenChain/old/AstraJoint.cpp": "f56a8015f755140e15ae07604c812e0d02ca1b97cf3f910044ab5a95a8b72e56",
+    "/workspace/scratch/ccb9fc102510/phase12/local_scorer.cpp": "b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e"
+  },
+  "case_generation_sha": "27b016aa34eefc7f92678f8e1202221cfa4d6b271fb71d1889588280c332b5d4",
+  "original_generator_sha": "8ec3768911d6c268187df228271c16483f17e1c08f3370804f35959217690b1a",
+  "seed_commitment": "Seed commitment e736ac4c94c1c12e03881218c6adf5a6e02445e013e4fcd07be1bf5b36ac1267",
+  "harness_sha": "bae4619f5d5acb7f3669c526094d8b10185ea10b359c72eb61f2e290a936898e",
+  "fixed_seed_pair": [
+    15076213,
+    21845899
+  ],
+  "external_time": 4.3,
+  "internal_time": 4.12,
+  "workers": 2,
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cores": [
+    6,
+    7
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "n": 450,
+  "base_value": 6835276070,
+  "witness_gap": 8092593377,
+  "tight_path_exists": false,
+  "tight_path_unique": 0,
+  "first_reduction": 17906586,
+  "first_path_unique": 249,
+  "best_reduction": 18298353,
+  "best_history": [
+    {
+      "iteration": 0,
+      "lower": 18279240,
+      "best_lower": 18279240,
+      "restricted_upper_numeric": 18308586.0,
+      "columns": 3,
+      "unique": 255,
+      "new": true
+    },
+    {
+      "iteration": 1,
+      "lower": 18289614,
+      "best_lower": 18289614,
+      "restricted_upper_numeric": 18300912.99999997,
+      "columns": 4,
+      "unique": 257,
+      "new": true
+    },
+    {
+      "iteration": 2,
+      "lower": 18296913,
+      "best_lower": 18296913,
+      "restricted_upper_numeric": 18300912.999999993,
+      "columns": 5,
+      "unique": 252,
+      "new": true
+    },
+    {
+      "iteration": 3,
+      "lower": 18297610,
+      "best_lower": 18297610,
+      "restricted_upper_numeric": 18300912.999999993,
+      "columns": 6,
+      "unique": 254,
+      "new": true
+    },
+    {
+      "iteration": 4,
+      "lower": 18295634,
+      "best_lower": 18297610,
+      "restricted_upper_numeric": 18299261.499999974,
+      "columns": 7,
+      "unique": 255,
+      "new": true
+    },
+    {
+      "iteration": 5,
+      "lower": 18297445,
+      "best_lower": 18297610,
+      "restricted_upper_numeric": 18299261.49999999,
+      "columns": 8,
+      "unique": 252,
+      "new": true
+    },
+    {
+      "iteration": 6,
+      "lower": 18298353,
+      "best_lower": 18298353,
+      "restricted_upper_numeric": 18298353.499999974,
+      "columns": 9,
+      "unique": 250,
+      "new": true
+    },
+    {
+      "iteration": 7,
+      "lower": 18298353,
+      "best_lower": 18298353,
+      "restricted_upper_numeric": 18298353.499999966,
+      "columns": 9,
+      "unique": 249,
+      "new": false
+    }
+  ],
+  "ap_ub_value": 6816977717,
+  "dp_calls": 10,
+  "dp_sec": 0.21666451500004769,
+  "sec": 0.36244234600007985
+}

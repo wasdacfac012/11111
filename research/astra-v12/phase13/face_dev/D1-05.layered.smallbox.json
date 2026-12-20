@@ -1,0 +1,196 @@
+{
+  "n": 320,
+  "base_value": 6116972455,
+  "witness_gap": 4081407220,
+  "tight_path_exists": false,
+  "tight_path_unique": 0,
+  "first_reduction": 83834,
+  "first_path_unique": 126,
+  "best_reduction": 136061,
+  "best_history": [
+    {
+      "iteration": 0,
+      "lower": 14639,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 471834.00000000035,
+      "columns": 3,
+      "unique": 119,
+      "new": true
+    },
+    {
+      "iteration": 1,
+      "lower": -3937,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 408236.5000000006,
+      "columns": 4,
+      "unique": 116,
+      "new": true
+    },
+    {
+      "iteration": 2,
+      "lower": 24176,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 361312.9999999991,
+      "columns": 5,
+      "unique": 147,
+      "new": true
+    },
+    {
+      "iteration": 3,
+      "lower": 37428,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 316564.3749999998,
+      "columns": 6,
+      "unique": 153,
+      "new": true
+    },
+    {
+      "iteration": 4,
+      "lower": 26836,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 289521.79999999993,
+      "columns": 7,
+      "unique": 127,
+      "new": true
+    },
+    {
+      "iteration": 5,
+      "lower": 63386,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 277588.36190476164,
+      "columns": 8,
+      "unique": 160,
+      "new": true
+    },
+    {
+      "iteration": 6,
+      "lower": 80729,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 268356.833333333,
+      "columns": 9,
+      "unique": 168,
+      "new": true
+    },
+    {
+      "iteration": 7,
+      "lower": 51195,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 260159.85833588708,
+      "columns": 10,
+      "unique": 121,
+      "new": true
+    },
+    {
+      "iteration": 8,
+      "lower": 69633,
+      "best_lower": 83834,
+      "restricted_upper_numeric": 257158.68643132926,
+      "columns": 11,
+      "unique": 150,
+      "new": true
+    },
+    {
+      "iteration": 9,
+      "lower": 107533,
+      "best_lower": 107533,
+      "restricted_upper_numeric": 253415.3483664773,
+      "columns": 12,
+      "unique": 165,
+      "new": true
+    },
+    {
+      "iteration": 10,
+      "lower": 74021,
+      "best_lower": 107533,
+      "restricted_upper_numeric": 247636.34616735546,
+      "columns": 13,
+      "unique": 114,
+      "new": true
+    },
+    {
+      "iteration": 11,
+      "lower": 95323,
+      "best_lower": 107533,
+      "restricted_upper_numeric": 245046.98236558217,
+      "columns": 14,
+      "unique": 143,
+      "new": true
+    },
+    {
+      "iteration": 12,
+      "lower": 109843,
+      "best_lower": 109843,
+      "restricted_upper_numeric": 242371.7022049019,
+      "columns": 15,
+      "unique": 159,
+      "new": true
+    },
+    {
+      "iteration": 13,
+      "lower": 127672,
+      "best_lower": 127672,
+      "restricted_upper_numeric": 239716.5587901898,
+      "columns": 16,
+      "unique": 161,
+      "new": true
+    },
+    {
+      "iteration": 14,
+      "lower": 123067,
+      "best_lower": 127672,
+      "restricted_upper_numeric": 237285.4923745286,
+      "columns": 17,
+      "unique": 157,
+      "new": true
+    },
+    {
+      "iteration": 15,
+      "lower": 103071,
+      "best_lower": 127672,
+      "restricted_upper_numeric": 234924.75559196575,
+      "columns": 18,
+      "unique": 161,
+      "new": true
+    },
+    {
+      "iteration": 16,
+      "lower": 101948,
+      "best_lower": 127672,
+      "restricted_upper_numeric": 232037.44409643245,
+      "columns": 19,
+      "unique": 149,
+      "new": true
+    },
+    {
+      "iteration": 17,
+      "lower": 101780,
+      "best_lower": 127672,
+      "restricted_upper_numeric": 229956.63431268025,
+      "columns": 20,
+      "unique": 147,
+      "new": true
+    },
+    {
+      "iteration": 18,
+      "lower": 111090,
+      "best_lower": 127672,
+      "restricted_upper_numeric": 228826.01346058887,
+      "columns": 21,
+      "unique": 143,
+      "new": true
+    },
+    {
+      "iteration": 19,
+      "lower": 136061,
+      "best_lower": 136061,
+      "restricted_upper_numeric": 227681.1916112034,
+      "columns": 22,
+      "unique": 158,
+      "new": true
+    }
+  ],
+  "ap_ub_value": 6116836394,
+  "dp_calls": 22,
+  "dp_sec": 0.19275632299968493,
+  "sec": 0.4915004019999287
+}

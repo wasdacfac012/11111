@@ -1,0 +1,18 @@
+{
+  "n": 12,
+  "base_value": 0,
+  "joint_value": 0,
+  "joint_reduction": 0,
+  "cuts": 0,
+  "history": [
+    {
+      "round": 0,
+      "iteration": 0,
+      "event": "no_candidate",
+      "cuts": 0
+    }
+  ],
+  "ap_calls": 1,
+  "ap_sec": 0.0022662499995931285,
+  "sec": 0.003689265999582858
+}

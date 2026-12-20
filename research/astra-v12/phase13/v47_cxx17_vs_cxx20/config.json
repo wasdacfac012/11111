@@ -1,0 +1,43 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/v47ref",
+        "auto",
+        "{limit}",
+        "{seed}"
+      ]
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/v47ref17",
+        "auto",
+        "{limit}",
+        "{seed}"
+      ]
+    }
+  },
+  "workers": 2,
+  "cpus": [
+    6,
+    7
+  ],
+  "rounds": 2,
+  "internal": 4.12,
+  "external": 4.3,
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "data": "/workspace/scratch/ccb9fc102510/phase12/dev",
+  "manifest_sha": "eceeee15c5bb36950623b22027cf043f33589b11c995acf643780245083b26e9",
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase13/bin/v47ref": "88e926e6afd7d882206dc518faf70536059ba786f230be4739d5154398ec1246",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/v47ref17": "bcc377be418350d8409e84a630c7c88d9dd0ce8bd750cd9e82c9a50a8c562adc"
+  },
+  "selection": "D1-01,D1-03,D1-04,D1-05,DS-01,DS-02,DS-03,DS-04,DS-05,DS-06,DS-07,DS-08,DS-09,DS-10,DS-11",
+  "freeze": null
+}

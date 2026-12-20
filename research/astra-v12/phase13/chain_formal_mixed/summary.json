@@ -1,0 +1,62 @@
+{
+  "blind-narrow-chain": {
+    "cases": 12,
+    "runs": 48,
+    "by_solver": {
+      "baseline": {
+        "total": 307.6882859279,
+        "folded25": 641.0172623497916,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.1131183079996845,
+        "avg_cpu": 1.741300375,
+        "max_rss": 55400
+      },
+      "candidate": {
+        "total": 300.71987644989997,
+        "folded25": 626.4997426039582,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.130807801999254,
+        "avg_cpu": 1.1875225416666666,
+        "max_rss": 102872
+      }
+    },
+    "delta": -6.968409478000002,
+    "wins": 0,
+    "ties": 9,
+    "losses": 3
+  },
+  "ALL": {
+    "cases": 12,
+    "runs": 48,
+    "by_solver": {
+      "baseline": {
+        "total": 307.6882859279,
+        "folded25": 641.0172623497916,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.1131183079996845,
+        "avg_cpu": 1.741300375,
+        "max_rss": 55400
+      },
+      "candidate": {
+        "total": 300.71987644989997,
+        "folded25": 626.4997426039582,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.130807801999254,
+        "avg_cpu": 1.1875225416666666,
+        "max_rss": 102872
+      }
+    },
+    "delta": -6.968409478000002,
+    "wins": 0,
+    "ties": 9,
+    "losses": 3
+  }
+}

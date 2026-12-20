@@ -1,0 +1,186 @@
+{
+  "mixed": {
+    "all": {
+      "cases": 12,
+      "base": 307.6882859279,
+      "candidate": 300.71987644989997,
+      "delta": -6.968409478000002,
+      "wins": 0,
+      "ties": 9,
+      "losses": 3
+    },
+    "by_k": {
+      "2": {
+        "cases": 4,
+        "base": 100.7238195627,
+        "candidate": 100.7238195627,
+        "delta": 0.0,
+        "wins": 0,
+        "ties": 4,
+        "losses": 0
+      },
+      "3": {
+        "cases": 4,
+        "base": 96.55166698,
+        "candidate": 93.7921256158,
+        "delta": -2.7595413642000004,
+        "wins": 0,
+        "ties": 2,
+        "losses": 2
+      },
+      "4": {
+        "cases": 4,
+        "base": 110.4127993852,
+        "candidate": 106.2039312714,
+        "delta": -4.208868113800001,
+        "wins": 0,
+        "ties": 3,
+        "losses": 1
+      }
+    }
+  },
+  "V12": {
+    "all": {
+      "cases": 12,
+      "base": 283.801714579,
+      "candidate": 300.71987644989997,
+      "delta": 16.918161870899997,
+      "wins": 5,
+      "ties": 7,
+      "losses": 0
+    },
+    "by_k": {
+      "2": {
+        "cases": 4,
+        "base": 95.7100830128,
+        "candidate": 100.7238195627,
+        "delta": 5.013736549899999,
+        "wins": 2,
+        "ties": 2,
+        "losses": 0
+      },
+      "3": {
+        "cases": 4,
+        "base": 87.9479404078,
+        "candidate": 93.7921256158,
+        "delta": 5.844185207999999,
+        "wins": 1,
+        "ties": 3,
+        "losses": 0
+      },
+      "4": {
+        "cases": 4,
+        "base": 100.1436911584,
+        "candidate": 106.2039312714,
+        "delta": 6.060240112999999,
+        "wins": 2,
+        "ties": 2,
+        "losses": 0
+      }
+    }
+  },
+  "resources": {
+    "mixed": {
+      "status": {
+        "OK": 24
+      },
+      "max_wall_s": 4.1131183079996845,
+      "max_rss_kib": 55400,
+      "mean_cpu_s": 1.741300375
+    },
+    "V12": {
+      "status": {
+        "OK": 24
+      },
+      "max_wall_s": 4.136037274000046,
+      "max_rss_kib": 88020,
+      "mean_cpu_s": 2.2448637083333334
+    },
+    "V13_vs_mixed": {
+      "status": {
+        "OK": 24
+      },
+      "max_wall_s": 4.130807801999254,
+      "max_rss_kib": 102872,
+      "mean_cpu_s": 1.1875225416666666
+    },
+    "V13_vs_V12": {
+      "status": {
+        "OK": 24
+      },
+      "max_wall_s": 4.1278613469994525,
+      "max_rss_kib": 102872,
+      "mean_cpu_s": 1.1528885833333333
+    }
+  },
+  "proofs": {
+    "V12": {
+      "status": {
+        "GLOBAL_OPTIMUM": 10,
+        "MEMORY_FRONTIER_CAP": 6,
+        "TIME_FRONTIER_CAP": 8
+      },
+      "reported_global": 10,
+      "global_both_rounds": [
+        "C13-01",
+        "C13-02",
+        "C13-05",
+        "C13-06",
+        "C13-09"
+      ],
+      "upper_below_best": 0,
+      "interval_own_below": 0
+    },
+    "V13_vs_mixed": {
+      "status": {
+        "GLOBAL_OPTIMUM": 18,
+        "MEMORY_FRONTIER_CAP": 4,
+        "TIME_FRONTIER_CAP": 2
+      },
+      "reported_global": 18,
+      "global_both_rounds": [
+        "C13-01",
+        "C13-02",
+        "C13-03",
+        "C13-04",
+        "C13-05",
+        "C13-06",
+        "C13-09",
+        "C13-10",
+        "C13-11"
+      ],
+      "upper_below_best": 0,
+      "interval_own_below": 0
+    },
+    "V13_vs_V12": {
+      "status": {
+        "GLOBAL_OPTIMUM": 18,
+        "MEMORY_FRONTIER_CAP": 4,
+        "TIME_FRONTIER_CAP": 2
+      },
+      "reported_global": 18,
+      "global_both_rounds": [
+        "C13-01",
+        "C13-02",
+        "C13-03",
+        "C13-04",
+        "C13-05",
+        "C13-06",
+        "C13-09",
+        "C13-10",
+        "C13-11"
+      ],
+      "upper_below_best": 0,
+      "interval_own_below": 0
+    }
+  },
+  "reported_min_uppers": {
+    "coverage": 12,
+    "sum_upper": 333.9864804373739,
+    "gap_mixed": 26.29819450947395,
+    "gap_V12": 50.18476585837395,
+    "gap_V13": 33.26660398747396,
+    "note": "solver-reported certified bounds, checked numerically against every valid route; not independent mathematical proof"
+  },
+  "scope": "12 independent narrow-chain structured tests (k=2/3/4), not broad or official benchmark"
+}

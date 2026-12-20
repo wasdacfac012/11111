@@ -1,0 +1,86 @@
+round 1 C13-01 [('candidate', 'candidate', 'OK', 35.6493029639), ('baseline', 'baseline', 'OK', 35.6493029639)]
+round 1 C13-02 [('baseline', 'baseline', 'OK', 23.3224598932), ('candidate', 'candidate', 'OK', 23.3224598932)]
+round 1 C13-03 [('candidate', 'candidate', 'OK', 21.7716957663), ('baseline', 'baseline', 'OK', 21.7698404101)]
+round 1 C13-04 [('baseline', 'baseline', 'OK', 14.9684797456), ('candidate', 'candidate', 'OK', 19.9803609393)]
+round 1 C13-05 [('baseline', 'baseline', 'OK', 24.7536666006), ('candidate', 'candidate', 'OK', 24.7536666006)]
+round 1 C13-06 [('baseline', 'baseline', 'OK', 30.3685597405), ('candidate', 'candidate', 'OK', 30.3685597405)]
+round 1 C13-07 [('baseline', 'baseline', 'OK', 18.2936831903), ('candidate', 'candidate', 'OK', 18.2936831903)]
+round 1 C13-08 [('baseline', 'baseline', 'OK', 14.5320308764), ('candidate', 'candidate', 'OK', 20.3762160844)]
+round 1 C13-09 [('candidate', 'candidate', 'OK', 33.4154193001), ('baseline', 'baseline', 'OK', 33.4154193001)]
+round 1 C13-10 [('baseline', 'baseline', 'OK', 24.2175222543), ('candidate', 'candidate', 'OK', 25.88904881)]
+round 1 C13-11 [('candidate', 'candidate', 'OK', 20.145884804), ('baseline', 'baseline', 'OK', 15.7571712467)]
+round 1 C13-12 [('baseline', 'baseline', 'OK', 26.7535783573), ('candidate', 'candidate', 'OK', 26.7535783573)]
+round 2 C13-01 [('baseline', 'baseline', 'OK', 35.6493029639), ('candidate', 'candidate', 'OK', 35.6493029639)]
+round 2 C13-02 [('candidate', 'candidate', 'OK', 23.3224598932), ('baseline', 'baseline', 'OK', 23.3224598932)]
+round 2 C13-03 [('baseline', 'baseline', 'OK', 21.7698404101), ('candidate', 'candidate', 'OK', 21.7716957663)]
+round 2 C13-04 [('candidate', 'candidate', 'OK', 19.9803609393), ('baseline', 'baseline', 'OK', 14.9684797456)]
+round 2 C13-05 [('candidate', 'candidate', 'OK', 24.7536666006), ('baseline', 'baseline', 'OK', 24.7536666006)]
+round 2 C13-06 [('candidate', 'candidate', 'OK', 30.3685597405), ('baseline', 'baseline', 'OK', 30.3685597405)]
+round 2 C13-07 [('candidate', 'candidate', 'OK', 18.2936831903), ('baseline', 'baseline', 'OK', 18.2936831903)]
+round 2 C13-08 [('candidate', 'candidate', 'OK', 20.3762160844), ('baseline', 'baseline', 'OK', 14.5320308764)]
+round 2 C13-09 [('baseline', 'baseline', 'OK', 33.4154193001), ('candidate', 'candidate', 'OK', 33.4154193001)]
+round 2 C13-10 [('candidate', 'candidate', 'OK', 25.88904881), ('baseline', 'baseline', 'OK', 24.2175222543)]
+round 2 C13-11 [('baseline', 'baseline', 'OK', 15.7571712467), ('candidate', 'candidate', 'OK', 20.145884804)]
+round 2 C13-12 [('candidate', 'candidate', 'OK', 26.7535783573), ('baseline', 'baseline', 'OK', 26.7535783573)]
+{
+  "blind-narrow-chain": {
+    "cases": 12,
+    "runs": 48,
+    "by_solver": {
+      "baseline": {
+        "total": 283.801714579,
+        "folded25": 591.2535720395834,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.136037274000046,
+        "avg_cpu": 2.2448637083333334,
+        "max_rss": 88020
+      },
+      "candidate": {
+        "total": 300.71987644989997,
+        "folded25": 626.4997426039582,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.1278613469994525,
+        "avg_cpu": 1.1528885833333333,
+        "max_rss": 102872
+      }
+    },
+    "delta": 16.918161870899997,
+    "wins": 5,
+    "ties": 7,
+    "losses": 0
+  },
+  "ALL": {
+    "cases": 12,
+    "runs": 48,
+    "by_solver": {
+      "baseline": {
+        "total": 283.801714579,
+        "folded25": 591.2535720395834,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.136037274000046,
+        "avg_cpu": 2.2448637083333334,
+        "max_rss": 88020
+      },
+      "candidate": {
+        "total": 300.71987644989997,
+        "folded25": 626.4997426039582,
+        "status": {
+          "OK": 24
+        },
+        "max_wall": 4.1278613469994525,
+        "avg_cpu": 1.1528885833333333,
+        "max_rss": 102872
+      }
+    },
+    "delta": 16.918161870899997,
+    "wins": 5,
+    "ties": 7,
+    "losses": 0
+  }
+}

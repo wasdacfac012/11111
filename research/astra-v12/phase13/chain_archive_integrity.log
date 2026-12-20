@@ -1,0 +1,7 @@
+mixed freeze 8 sources 8 binaries OK
+V12 freeze 5 sources 3 binaries OK
+12 blind input and witness hashes, seed commitment OK
+mixed 48 records output hashes/order/seed/means OK {'OK': 48}
+V12 48 records output hashes/order/seed/means OK {'OK': 48}
+72 certificate diagnostic intervals checked against witnessed scores (numeric check only)
+PASS: V13 static archive integrity

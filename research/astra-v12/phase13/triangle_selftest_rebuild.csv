@@ -1,0 +1,7 @@
+fixture_root,fixture_final,fixture_exact
+0,5,5
+mode,cases,legal_permutations,marginal_checks,cuts,improved,coordinate_updates,positive_coordinate_updates,total_tightening
+0,400,2569308,10578,0,0,0,0,0
+1,400,52476,12162,71,50,442,8,3475
+2,400,7619,11052,66,54,364,1,3160
+3,400,8657,19222,250,146,1246,71,2765

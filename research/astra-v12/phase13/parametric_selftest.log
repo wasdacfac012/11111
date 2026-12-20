@@ -1,0 +1,3 @@
+PASS dynamic_reweights=4200 parametric_cases=700 brute_permutations=3364856 first_breakpoints=212 events=284 ray_checks=574 stationary=346 unbounded=142 improved_integer=132 incomplete_checked=2
+bracket_oracles=917 walk_oracles=1075 bracket_less_cases=65 bracket_more_cases=0
+benchmark_n=500 reweights=12 warm_seconds=0.173510 cold_seconds=0.236943 loose_rows=1536 total_rows=6000

@@ -1,0 +1,1 @@
+PASS cases=128 multipliers=2 permutation_runs=1599128 checks=9594768 feasible_checks=6753744 monotone_sweeps=1536 sec=1.04848

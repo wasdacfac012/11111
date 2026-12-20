@@ -1,0 +1,42 @@
+{
+  "solvers": {
+    "baseline": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/chain_exact_V12",
+        "{limit}",
+        "affine"
+      ]
+    },
+    "candidate": {
+      "kind": "command",
+      "command": [
+        "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen",
+        "{limit}",
+        "affine",
+        "full"
+      ]
+    }
+  },
+  "workers": 2,
+  "cpus": [
+    6,
+    7
+  ],
+  "rounds": 2,
+  "internal": 4.12,
+  "external": 4.3,
+  "seeds": [
+    15076213,
+    21845899
+  ],
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "data": "/workspace/scratch/ccb9fc102510/phase13/chain_blind",
+  "manifest_sha": "c3a9b4509b19e80ed576ea0987c57437c32083e68559c5ad08a028663e148ac2",
+  "binaries": {
+    "/workspace/scratch/ccb9fc102510/phase13/bin/chain_exact_V12": "5449afe0f0bf98848ba376b7f6b8bc01c7c60e6403233a7eff1dac8de18d2756",
+    "/workspace/scratch/ccb9fc102510/phase13/bin/chain_resource_frozen": "3b0c2c07cf05254639cf6d1e0a786567835b378a9ae23ff1e153e7bcec712bed"
+  },
+  "selection": null,
+  "freeze": "phase13/freeze_chain_V12.json"
+}

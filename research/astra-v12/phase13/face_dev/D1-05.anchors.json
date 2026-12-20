@@ -1,0 +1,213 @@
+{
+  "n": 320,
+  "base_value": 6116972455,
+  "joint_value": 6116971360,
+  "joint_reduction": 1095,
+  "cuts": 50,
+  "history": [
+    {
+      "round": 0,
+      "iteration": 0,
+      "cuts": 18,
+      "new": 18,
+      "max_violation": 56.0,
+      "face_loss": 2.0,
+      "tightA": 641,
+      "tightD": 9394,
+      "event": "joint_descent",
+      "derivative": -2,
+      "active": 2,
+      "individual_nonnegative": 2,
+      "individual_count": 2,
+      "individual_max": 1,
+      "step": 4096,
+      "before": 6116972455,
+      "after": 6116971360,
+      "reduction": 1095,
+      "evals": 17
+    },
+    {
+      "round": 1,
+      "iteration": 0,
+      "cuts": 34,
+      "new": 16,
+      "max_violation": 57.0,
+      "face_loss": 0.0,
+      "tightA": 641,
+      "tightD": 9314
+    },
+    {
+      "round": 1,
+      "iteration": 1,
+      "cuts": 50,
+      "new": 16,
+      "max_violation": 52.729937509126586,
+      "face_loss": 0.6666666666666665,
+      "tightA": 641,
+      "tightD": 9314,
+      "event": "joint_descent",
+      "derivative": -62,
+      "active": 4,
+      "individual_nonnegative": 4,
+      "individual_count": 4,
+      "individual_max": 33,
+      "step": 0,
+      "before": 6116971360,
+      "after": 6116971360,
+      "reduction": 0,
+      "evals": 1
+    }
+  ],
+  "master_value": 6116972455,
+  "master_reduction": 0,
+  "master_history": [
+    {
+      "i": 0,
+      "upper": 14707579020,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 3566092531.875,
+      "newA": true,
+      "newD": true,
+      "active": 2
+    },
+    {
+      "i": 1,
+      "upper": 6311028817,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6047474104.1875,
+      "newA": true,
+      "newD": true,
+      "active": 3
+    },
+    {
+      "i": 2,
+      "upper": 6172307267,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6102430896.906827,
+      "newA": true,
+      "newD": true,
+      "active": 3
+    },
+    {
+      "i": 3,
+      "upper": 6140592273,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6112132193.494866,
+      "newA": true,
+      "newD": true,
+      "active": 3
+    },
+    {
+      "i": 4,
+      "upper": 6125557825,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6115547353.268401,
+      "newA": true,
+      "newD": true,
+      "active": 4
+    },
+    {
+      "i": 5,
+      "upper": 6120588738,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116167994.030407,
+      "newA": true,
+      "newD": true,
+      "active": 6
+    },
+    {
+      "i": 6,
+      "upper": 6117015339,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116940546.764706,
+      "newA": false,
+      "newD": true,
+      "active": 3
+    },
+    {
+      "i": 7,
+      "upper": 6117015573,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116945963.82996,
+      "newA": false,
+      "newD": true,
+      "active": 4
+    },
+    {
+      "i": 8,
+      "upper": 6117023359,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116956374.54023,
+      "newA": false,
+      "newD": true,
+      "active": 4
+    },
+    {
+      "i": 9,
+      "upper": 6117042151,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116960151.648173,
+      "newA": false,
+      "newD": true,
+      "active": 5
+    },
+    {
+      "i": 10,
+      "upper": 6117041818,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116960151.648173,
+      "newA": false,
+      "newD": true,
+      "active": 5
+    },
+    {
+      "i": 11,
+      "upper": 6117041407,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116960151.648173,
+      "newA": false,
+      "newD": true,
+      "active": 6
+    },
+    {
+      "i": 12,
+      "upper": 6116974031,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116969626.210745,
+      "newA": false,
+      "newD": true,
+      "active": 5
+    },
+    {
+      "i": 13,
+      "upper": 6116976292,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116970792.123826,
+      "newA": false,
+      "newD": true,
+      "active": 5
+    },
+    {
+      "i": 14,
+      "upper": 6116976184,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116970792.123826,
+      "newA": false,
+      "newD": true,
+      "active": 5
+    },
+    {
+      "i": 15,
+      "upper": 6116976184,
+      "best_upper": 6116972455,
+      "master_lower_numeric": 6116970792.123826,
+      "newA": false,
+      "newD": true,
+      "active": 5
+    }
+  ],
+  "master_active": 0,
+  "ap_calls": 43,
+  "ap_sec": 3.0081946939999398,
+  "sec": 5.380921424999997
+}

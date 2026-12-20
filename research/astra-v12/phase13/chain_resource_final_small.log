@@ -1,0 +1,4 @@
+resource 112/112 exact labels 2344 cut rejects 0 safe trimmed edges 3097
+seed 112/112 exact labels 710 cut rejects 0 safe trimmed edges 3097
+single 112/112 exact labels 560 cut rejects 502 safe trimmed edges 3097
+full 112/112 exact labels 560 cut rejects 502 safe trimmed edges 3097

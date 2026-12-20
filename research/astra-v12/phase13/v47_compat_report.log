@@ -1,0 +1,46 @@
+{
+  "CXX20": {
+    "status": {
+      "OK": 30
+    },
+    "max_wall": 4.116296270000021,
+    "max_rss_kib": 80964,
+    "mean_cpu": 2.9793776666666667,
+    "total_score_two_rounds": 1000.993166793
+  },
+  "CXX17": {
+    "status": {
+      "OK": 30
+    },
+    "max_wall": 4.11694335600032,
+    "max_rss_kib": 81016,
+    "mean_cpu": 2.982068433333333,
+    "total_score_two_rounds": 1001.2859507168
+  },
+  "pairs": 30,
+  "same_stdout": 14,
+  "same_score": 14,
+  "same_both_rounds": [
+    "D1-04",
+    "DS-06",
+    "DS-07",
+    "DS-09",
+    "DS-10",
+    "DS-11"
+  ],
+  "different_stdout_cases": [
+    "D1-01",
+    "D1-03",
+    "D1-05",
+    "DS-01",
+    "DS-02",
+    "DS-03",
+    "DS-04",
+    "DS-05",
+    "DS-08"
+  ],
+  "delta_min": -0.05156066500000023,
+  "delta_max": 0.13687122139999985,
+  "max_abs_delta": 0.13687122139999985,
+  "note": "Wall-clock search: differing stdout/score cannot establish changed algorithm semantics. Equal output on selected trials is not a proof of equality across all instances."
+}
