@@ -1,0 +1,11 @@
+grid n 12 wins 7 losses 5 active 12 delta 15.50205011275
+regular n 5 wins 0 losses 2 active 0 delta -0.02595994750
+active n 12 wins 7 losses 5 active 12 delta 15.50205011275
+inactive n 5 wins 0 losses 2 active 0 delta -0.02595994750
+ppm 70 9.6708786527
+ppm 250 8.29376290085
+ppm 900 0.00113181910
+ppm 3000 -2.4637232599
+edges per task 0.7 -0.73429023925
+edges per task 3 -0.08863905560
+edges per task 9 16.3249794076

@@ -1,0 +1,1 @@
+PASS n=2..11 cases 1300 masks 159349 hamilton 29086 valid 11442 improving 845 nodes 25805 bound 2079 structure 922 leaves 5505 cutoffs 0

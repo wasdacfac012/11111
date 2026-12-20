@@ -21,7 +21,7 @@ def account(inp,p):
 with zipfile.ZipFile(root/'development_routes.zip')as a,(root/'wallet.csv').open('w')as f:
  w=csv.writer(f);w.writerow(['case','method','q1','q2','q3','q4'])
  for d in ('001','009','014','016','022','023'):
-    for folder in ('anchors','direct','twoside','reserve'):
+    for folder in ('anchors','direct','twoside','reserve','forward'):
        path=root/folder/(d+'.out')
        if folder=='anchors':route=read(a.read('anchors/'+d+'.out'))
        elif path.exists()and path.read_text().strip():route=read(path.read_bytes())

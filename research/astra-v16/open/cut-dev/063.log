@@ -1,0 +1,5 @@
+start 0.19301 pts 30.134790 smith 0.484656 bill 0.484786 tau 6874.21
+linecut mode=0 steps=4 delta=6 links=917 score=43.24951491723 elapsed=0.584456565
+linecut mode=1 steps=4 delta=6 links=917 score=43.24951491723 elapsed=0.660394766
+p0 w430 t1.2515 seq186 start0.193 prep0.160 wave0.899 tau5087 fit0.024 eta1.00 est0.520603 feas36 peak48.873019 b0.51724 min0.51666 best48.8730192
+48.87301915748 1.267843999

@@ -1,7 +1,8 @@
 from pathlib import Path
 from subprocess import run,check_output
 import csv,time,os,sys,resource
-root=Path('../../scratch').resolve()
+root=Path(os.getenv('ASTRA_WORK','../../scratch')).resolve();root.mkdir(parents=True,exist_ok=True)
+inputs=Path(os.getenv('ASTRA_INPUTS',str(root/'I'/'inputs'))).resolve()
 def transform(variant):
  s=Path('inherit.cpp' if variant else 'emit.cpp').read_text()
  if not variant:
@@ -14,11 +15,11 @@ def transform(variant):
  run(['g++','-O3','-std=c++17','-march=native','-DTRACE',str(f),'-o',str(f.with_suffix(''))],check=True)
 for variant in [0,1]:
  transform(variant)
-scorer=root/'Astra_research'/'reproduce'/'local_scorer'
+scorer=Path(os.getenv('ASTRA_SCORER',str(root/'Astra_research'/'reproduce'/'local_scorer'))).resolve()
 def pre():
  resource.setrlimit(resource.RLIMIT_AS,(262144*1024,262144*1024))
 def solve(case,variant,out):
- p=root/'s03'/'inputs'/('S03-'+case[1:]+'.in') if case.startswith('S') else root/'I'/'inputs'/('V'+case+'.in')
+ p=root/'s03'/'inputs'/('S03-'+case[1:]+'.in') if case.startswith('S') else inputs/('V'+case+'.in')
  tag=out/(case+str(variant))
  with open(p,'rb') as f,open(tag.with_suffix('.out'),'wb') as a,open(tag.with_suffix('.log'),'wb') as b:
   before=resource.getrusage(resource.RUSAGE_CHILDREN)

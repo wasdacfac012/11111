@@ -46,3 +46,7 @@ GitHub 接口返回 10 个分支，除本研究分支外，其余 9 个分支头
 ## 2026-12-20 17:54 UTC
 
 GitHub API 仍返回 10 个分支，本组研究分支更新为 [900cd1e](https://github.com/wasdacfac012/11111/commit/900cd1e9e3c9d0b9763fbe6c5670c2cf91548dab)，另九个分支未变。新增独立 75 题跨分布验证预注册；该组与 ordertrial 的 17 题分开，不能把两者合并成一个同分布考卷。还有凸分配、精确恢复与全局搜索记录。后续保留已冻结对照，不重复这些方向。
+
+## 2026-12-20 18:04 UTC
+
+GitHub API 返回 10 个分支，唯一更新为本组 [48bb73a](https://github.com/wasdacfac012/11111/commit/48bb73a26b1c71dcdc15adff9ef8afe6ad72f966)。最新记录包括 800 次正式运行复核和 V16c 普通组未改善的结论。按 [CHECKPOINT.md](https://github.com/wasdacfac012/11111/blob/48bb73a26b1c71dcdc15adff9ef8afe6ad72f966/research/astra-v16/CHECKPOINT.md) 保持迁移实验、预算网格与正式程序隔离。后续预算判别仅在单独的开发目录内实现，不查看仍在运行的迁移组。

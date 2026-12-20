@@ -1,0 +1,4 @@
+exclusive scans=12142 rows=924 terms=2445 sum=98.8951 elapsed=2.12808
+slope x=64404.91 d=64404.91
+phase 0 end=4.01399 setup=2.17086 depth=467 work=736411 attempt=2213890 admit=1646275 cuts=95371 nodes=97306 points=35.5570998784
+35.55709987841 4.033201117

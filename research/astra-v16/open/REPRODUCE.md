@@ -40,6 +40,7 @@ cp fresh/manifest.csv "$ASTRA_WORK/manifest.csv"
 taskset -c 2 python3 -B fresh.py > fresh.csv
 cmp "$ASTRA_WORK/manifest.csv" fresh/manifest.csv
 taskset -c 2 python3 -B fresh6.py > fresh6.csv
+taskset -c 2 python3 -B fresh10.py > fresh10.csv
 python3 effects.py > effects.csv
 ```
 
@@ -56,4 +57,4 @@ do
 done
 ```
 
-较早的固定工作量脚本使用相对工作目录 ../../scratch。I 卷放在其 I/inputs 子目录，评分器放在其 Astra_research/reproduce 子目录。全窗配对为 pair.py，平费首轮为 flats.py，多链首轮和正反两轮分别为 chains.py 和 second.py。e.g. `python3 chains.py 1600 0 9 10`。warm 相关脚本还需要外部已保存的父路线。上述比较均为开发诊断。
+定工作量脚本 pair.py、flats.py、chains.py、second.py 同样接受示例的环境变量。未设时默认使用相对工作目录 ../../scratch。I 卷放在其 I/inputs 子目录，评分器放在其 Astra_research/reproduce 子目录。全窗配对为 pair.py，平费首轮为 flats.py，多链首轮和正反两轮分别为 chains.py 和 second.py。可执行 `python3 chains.py 1600 0 9 10 11 12 13 14 15 16` 比较首轮，或执行 `python3 second.py 1600 0 4 5 6 7 8` 比较反向学习与图重放。warm 相关脚本还需要外部已保存的父路线。上述比较均为开发诊断。

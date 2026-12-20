@@ -1,0 +1,1 @@
+PASS cases 900 n=2..10 subsets 74688 single_cycles 14691 children 6350 conditional_rank_checks 34356 max_delta_P 3.33066907388e-15 max_delta_bill 3.1590461731e-05 max_delta_edge 1.62981450558e-09 max_delta_rank 2.30926389122e-14 max_delta_pair 2.18278728426e-10

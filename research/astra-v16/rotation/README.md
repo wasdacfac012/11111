@@ -88,4 +88,4 @@
 
 ## 7　不要求 Smith 序合法的后续工作
 
-开发原型 [non_smith.cpp](non_smith.cpp) 只要求先找到通过结构检查的路线。它在额外偏序图内精确恢复最低账单，再用预算价格及非线性区间组合提高得分。开发数据和局限详见[非 Smith 记录](non_smith.md)。独立综合程序保存在 [ordertrial](../ordertrial/) 中，与原 WeightTrial 分开。新增的 [order_fast.hpp](order_fast.hpp) 对给定链覆盖计算全部有向强制顺序的最低账单，时间 O(n² log² n)，尚未并入任何冻结求解器。
+开发原型 [non_smith.cpp](non_smith.cpp) 只要求先找到通过结构检查的路线。它在额外偏序图内精确恢复最低账单，再用预算价格及非线性区间组合提高得分。开发数据和局限详见[非 Smith 记录](non_smith.md)。独立综合程序保存在 [ordertrial](../ordertrial/) 中，与原 WeightTrial 分开。新增的 [order_fast.hpp](order_fast.hpp) 对给定链覆盖计算全部有向强制顺序的最低账单，使用断点二分时为 O(n² log² n)，按间隙单调性顺序扫描时降为 O(n² log n)，两者均尚未并入冻结求解器。

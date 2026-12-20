@@ -3,6 +3,9 @@
 #include "model.hpp"
 #include "positions.hpp"
 #include "capacity.hpp"
+#ifdef STARTER
+#include "starter.hpp"
+#endif
 using namespace capacity;
 Model model;
 struct Prefix{
@@ -164,6 +167,9 @@ int main(int argc,char**argv){
     if(y<0)break;seed.push_back(y);used.set(y);
  }
  judge(seed);
+#ifdef STARTER
+ judge(cheapOrder(m,false));judge(cheapOrder(m,true));
+#endif
  double h=Q;
  for(int i=0;i<n;++i){
    int mx=0;for(int j=0;j<n;++j)mx=max(mx,arc[i][j].gain);
@@ -171,6 +177,7 @@ int main(int argc,char**argv){
  }
  m.learn(max(1.,h),double(m.minBill)/(ScaleF*capB)>.988?14.:1.,0);
  slots.init(m,10);
+ vector<Position::Data>().swap(slots.liftedCosts);
  search(until);
  cerr<<setprecision(13)<<"nodes "<<nodes<<" leaves "<<leaves<<" queued "<<queued<<" defects "<<holes<<" augment "<<repaired<<" restored "<<restored<<" carried "<<carried<<" score "<<best<<" sec "<<sec()<<"\n";
  for(int x:answer)cout<<x+1<<" ";cout<<"\n";return answer.empty()?3:0;

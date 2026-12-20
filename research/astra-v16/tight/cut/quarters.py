@@ -39,7 +39,7 @@ with zipfile.ZipFile(root/'development_routes.zip')as archive,(root/'quarters.cs
  w=csv.writer(f);w.writerow('case,solver,quarter,gain_log,risk_log,bill_log,delta_100log'.split(','))
  for d in ('001','009','014','016','022','023'):
     q=order(archive.read('anchors/'+d+'.out'))
-    for folder in ('direct','twoside','reserve'):
+    for folder in ('direct','twoside','reserve','forward'):
        path=root/folder/(d+'.out')
        if not path.exists()or not path.read_text().strip():continue
        rows=compare(Path(sys.argv[1])/('V'+d+'.in'),q,order(path.read_bytes()))

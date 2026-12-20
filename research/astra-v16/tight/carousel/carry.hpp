@@ -1,0 +1,121 @@
+// Paths through canonical prefixes and a carried interval. A transfer
+// exposes a second hole, moves a contiguous donor, then settles the old one.
+namespace carry{
+using namespace routing;
+using I=I64;
+struct Cell{double score;int prev,how;};
+struct Record{int scan,first,last,length,tail;};
+double val(const Sol&s){return s.bill>capB?-1:100.*(Q+s.arcs.gain)/max(1,Q+100000*(n-1))*exp(-s.arcs.risk*2.e-6-s.bill*invB);}
+struct Model{
+  bool rev;int w,num;
+  int p[Max],l[Max],h[Max],id[Max],lastPred[Max];
+  Load pref[Max];
+  int back[Max][Max],front[Max][Max],count[Max][Max];
+  double price[Max][Max],reserve;
+  vector<Cell>tab;
+  long long live=0,tested=0,taken=0;
+  int jumps=0,terminal=0;
+  double score=0;
+  int idx(int k,int r,int m,int type=0)const{return (k*(n+1)+r)*num+2*m-type;}
+  Record read(int x)const{
+      int d=x%num,r=x/num%(n+1),k=x/num/(n+1),m=(d+1)/2;
+      return {k+m,r-m,r,m,d>0&&!(d&1)?k+m-1:r-m-1};
+  }
+  bool clear(int x,int y,int a,int b)const{
+      return !edges||count[y][b]-count[x][b]==count[y][a]-count[x][a];
+  }
+  Load load(int a,int b)const{return pref[b]-pref[a];}
+  inline void put(int y,int parent,int how,double q){
+       if(q>tab[y].score)tab[y]={q,parent,how},++taken;
+  }
+  void prepare(const Seq&q,bool orientation,int width,double mu){
+     rev=orientation;w=width;num=1+2*w;auto s=eval(q);double H=max(1,Q+s.arcs.gain);
+     reserve=mu*invB*H;
+     for(int i=0;i<n;i++){
+        int v=p[i]=q[rev?n-1-i:i];id[v]=i;
+        l[i]=rev?n-1-Hi[v]:Lo[v];h[i]=rev?n-1-Lo[v]:Hi[v];
+        auto a=job[v];if(rev)swap(a.tok,a.fee);pref[i+1]=pref[i]+a;
+     }
+     for(int i=0;i<n;i++){
+       if(edges){
+          fill_n(count[i+1],n+1,0);
+          for(int v:(rev?pre[p[i]]:post[p[i]]))count[i+1][id[v]+1]=1;
+          for(int j=1,c=0;j<=n;j++)count[i+1][j]=count[i][j]+(c+=count[i+1][j]);
+       }
+       int a=-n,b=n;
+       for(int j=i;j<n;j++){
+          a=max(a,l[j]-j);b=min(b,h[j]-j);back[i][j+1]=a;front[i][j+1]=b;
+       }
+     }
+     for(int i=-1;i<n;i++)for(int j=0;j<n;j++){
+        auto e=[&](int k){
+           int a=k<0?n:p[k],b=p[j];Link x=rev?arc[b][a]:arc[a][b];return x.gain-H*2e-6*x.risk;
+        };
+        price[i+1][j]=e(i)-e(j-1);
+     }
+     tab.assign((n+1)*(n+1)*num,Cell{-1e100,-1,0});
+     tab[0].score=0;
+  }
+  // Apply a normalized transition. id -1 stands for the source dummy.
+  void extend(int x,int donors){
+     ++live;auto [t,a,r,m,last]=read(x);
+     double f=tab[x].score;
+     if(!m){
+        if(t<n)put(idx(t+1,t+1,0),x,1,f+price[last+1][t]);
+     }else{
+        double q=f+price[last+1][a];
+        put(idx(t-m+1,r,m-1,m>1),x,2,q);
+        if(t<n&&l[t]<=t-m&&front[a][r]>=t+1-r&&clear(a,r,t,t+1))
+           put(idx(t-m+1,r,m),x,1,f+price[last+1][t]-reserve*flip(load(a,r),load(t,t+1)));
+     }
+     int stop=min(w,n-1-t);
+     for(int d=1;d<=stop;d++){
+        int j=t+d;
+        if(l[j]>t-m||front[t][j]<1||!clear(t,j,j,j+1))continue;
+        double z=f+price[last+1][j];
+        if(!m){
+           put(idx(t+1,j,d),x,d<<4,z-reserve*flip(load(t,j),load(j,j+1)));
+           continue;
+        }
+        for(int b=1;b<=donors&&j+b<=n;b++){
+           int end=j+b; ++tested;
+           if(back[j][end]>-m-d||front[t][j]<b||front[a][r]<t-r+b
+               ||!clear(a,r,j,end)||!clear(t,j,j,end))break;
+           double v=z+price[end][a]-reserve*flip(load(a,r)+load(t,j),load(j,end));
+           int code=(b<<12)|(d<<4);
+           put(idx(t+b+1,j,d-1,d>1),x,code+3,v+price[r][t]);
+           if(end<n&&l[end]<=t+b&&front[t][j]>=b+1&&clear(t,j,end,end+1)){
+              put(idx(t+b+1,j,d),x,code+4,v+price[r][end]-reserve*flip(load(t,j),load(end,end+1)));
+           }
+        }
+     }
+  }
+  Seq solve(int donors,double deadline){
+     for(int k=0;k<n;k++){
+        if(!(k%8)&&sec()>deadline)return {};
+        int end=idx(k+1,0,0);
+        for(int x=idx(k,0,0);x<end;x++)if(tab[x].score>-1.e90)extend(x,donors);
+     }
+     terminal=idx(n,n,0);
+     for(int i=0;i<n;i++){int x=idx(n,i,0);if(tab[x].score>tab[terminal].score)terminal=x;}
+     score=tab[terminal].score;
+     return trace(terminal);
+  }
+  Seq trace(int terminal){
+     Seq path;
+     for(int x=terminal;x;x=tab[x].prev)path.push_back(x);
+     reverse(path.begin(),path.end());Seq y;jumps=0;
+     for(int x:path){
+        int how=tab[x].how;auto [t,a,r,m,last]=read(tab[x].prev);
+        int b=how>>12,d=(how>>4)&255,j=t+d;
+        switch(how&15){
+          case 0:y.push_back(p[j]);break;
+          case 1:y.push_back(p[t]);break;
+          case 2:y.push_back(p[a]);break;
+          case 3:case 4:y.insert(y.end(),p+j,p+j+b);y.insert(y.end(),p+a,p+r); y.push_back(p[(how&15)==3?t:j+b]);++jumps;break;
+        }
+     }
+     if(rev)reverse(y.begin(),y.end());return y;
+  }
+};
+}

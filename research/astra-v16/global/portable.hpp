@@ -22,6 +22,7 @@ struct Solver{
   vector<Group> cells;
   vector<Matrix> blocks;
   vector<Step> space;
+  bool overflow=false;
   long long labels=0,joins=0,mats=0;
   Seq fixed,movable;
   void init(const Seq&p,double mu){
@@ -29,7 +30,7 @@ struct Solver{
      for(int i=0;i<=n;i++)for(int j=0;j<=n;j++)w[i][j]=arc[i][j].gain-H*arc[i][j].risk/500000.;
   }
   bool setup(const Seq&p,const Seq&cuts,const Seq&chosen){
-     M=int(cuts.size())-1;cells.clear();cells.resize(M);blocks.clear();
+     M=int(cuts.size())-1;cells.clear();cells.resize(M);blocks.clear();overflow=false;
      movable=chosen;fixed.clear();k=chosen.size();
      assert(k>=0&&k<=K);
      fill_n(tag,M,-1);
@@ -73,7 +74,7 @@ struct Solver{
      }
      for(int i=0;i<h;i++)pattern|=U(allowed[i])<<(i*8);
      if(auto it=b.cache.find(pattern);it!=b.cache.end())return &blocks[it->second];
-     if(blocks.size()>=40000)return nullptr;
+     if(blocks.size()>=40000){overflow=true;return nullptr;}
      b.cache[pattern]=blocks.size();blocks.emplace_back();++mats;
      Matrix*mat=&blocks.back();
      int full=(1<<h)-1;I64 amount[N]{};int enter[N]{};
@@ -134,7 +135,7 @@ struct Solver{
            for(int ax=((end-1)^s)|((t<m)<<k);ax;ax&=ax-1){
              int i=__builtin_ctz(ax),a=i==k?fixed[t]:movable[i];
              auto&b=cells[a];if((b.need&~s)||b.base>t)continue;
-             auto*P=get(a,pos);if(!P)continue;
+             auto*P=get(a,pos);if(overflow)return {};if(!P)continue;
              Step*next=row(t+(i==k),i==k?s:(s|1<<i))+i*B;
              double bill=rate*(tok*b.p);
              for(int f=0;f<b.n;f++){

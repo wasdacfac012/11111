@@ -130,3 +130,5 @@ ROOK_IDS=21 taskset -c 2 python3 -B rookdev.py "$REP/local_scorer" "$I" flow2 fl
 python3 -B overflow_summary.py >overflow_paired.csv
 python3 -B livecut_replay.py "$I" flowgen overflow_first.jsonl overflow_reverse.jsonl
 ```
+
+同一迁移在旧 I7、G5 上另有单轮诊断，详见 overflow_large.csv、overflow_large.jsonl。原始分数 430.4080419950→447.8732879721。G07 两端、G10 原端因同核争用中止首遍，均输出合法保底路径。G10 原端只到 113/410 层，单题贡献 +17.4568064141。其余双方都完成的 10 道合计仅 +0.0084395630。保留所有成绩，但这项同时间单轮变化存在严重的运行进度差异，不能据此判断构造获得实质改善。

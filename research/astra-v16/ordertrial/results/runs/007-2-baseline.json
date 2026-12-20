@@ -1,0 +1,1 @@
+{"case": "grid/cell32", "round": 2, "seed": 21845899, "version": "baseline", "order": 1, "cpu": 0, "status": "OK", "exit": 0, "wall": 3.976223, "rss": 98668, "output": "6f9f66ea9abb76b82c7f507306fa3abaaef9ad310f28e8beefd550766ee3bb9a", "points": "24.5776684095", "cost": 6971052751160, "gain": 37908582, "risk": 140844, "decimal": "24.57766840948656065714633888"}

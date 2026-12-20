@@ -1,0 +1,30 @@
+10.1007/BF02085641
+A Lagrangian relax-and-cut approach for the sequential ordering problem with precedence relationships 
+id="Abs1">Abstract   The sequential ordering problem with precedence relationships was introduced in Escudero [7]. It has a broad range of applications, mainly in production planning for manufacturing systems. The problem consists of finding a minimum weight Hamiltonian path on a directed graph with weights on the arcs, subject to precedence relationships among nodes. Nodes represent jobs (to be processed on a single machine), arcs represent sequencing of the jobs, and the weights are sums of processing and setup times. We introduce a formulation for the constrained minimum weight Hamiltonian path problem. We also define Lagrangian relaxation for obtaining strong lower bounds on the makespan, and valid cuts for further tightening of the lower bounds. Computational experience is given for real-life cases already reported in the literature.    
+
+                    
+
+                    
+    
+
+
+                    
+                        
+                            
+                                 
+                                     
+                                         
+                                              
+                                         
+                                        
+                                            This is a preview of subscription content,  log in via an institution 
+                                        
+                                         
+                                              
+                                          to check access.
+                                     
+                                 
+10.1016/j.orl.2020.01.009
+Branch-and-bound for the Precedence Constrained Generalized Traveling Salesman Problem 
+10.1016/j.eswa.2023.122315
+Comprehensive learning TLBO with recursive precedence-based solution construction and multilevel local search for the linear ordering problem 

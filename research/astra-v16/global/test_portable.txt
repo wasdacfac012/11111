@@ -1,0 +1,1 @@
+cases=900 permutations=7314672 accepted=27446 improve=622 matrices=2434 discrepancies=0

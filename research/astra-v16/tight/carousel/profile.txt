@@ -1,0 +1,2 @@
+cases orders valid accepted_orientations joined_positive forced_cells
+240 1849200 110334 16569 72 15440

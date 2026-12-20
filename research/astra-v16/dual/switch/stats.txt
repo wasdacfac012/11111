@@ -1,0 +1,19 @@
+switch open 9 runs=108 variables=8676 mixed=107 valid=108 valid_mixed=107 bad_cycle=0 wins=0 delta=0E-10 cpu=0.21759
+switch flat 7 runs=84 variables=11440 mixed=84 valid=0 valid_mixed=0 bad_cycle=0 wins=0 delta=0E-10 cpu=0.32982
+switch chain 7 runs=84 variables=21538 mixed=84 valid=0 valid_mixed=0 bad_cycle=0 wins=0 delta=0E-10 cpu=1.29133
+switch all 23 runs=276 variables=41654 mixed=275 valid=108 valid_mixed=107 bad_cycle=0 wins=0 delta=0E-10 cpu=1.83874
+pair open 9 runs=108 variables=8676 mixed=92 valid=108 valid_mixed=92 bad_cycle=0 wins=0 delta=0E-10 cpu=0.36703
+pair flat 7 runs=84 variables=11440 mixed=84 valid=0 valid_mixed=0 bad_cycle=0 wins=0 delta=0E-10 cpu=0.56381
+pair chain 7 runs=84 variables=21538 mixed=83 valid=4 valid_mixed=3 bad_cycle=0 wins=0 delta=0E-10 cpu=2.55850
+pair all 23 runs=276 variables=41654 mixed=259 valid=112 valid_mixed=95 bad_cycle=0 wins=0 delta=0E-10 cpu=3.48934
+interval open 9 components=254 subsets=85259 mixed=8573 valid=8552 valid_mixed=8547 bad_cycle=76681 wins=0 delta=0E-10 cpu=0.21479
+interval flat 7 components=289 subsets=138991 mixed=10042 valid=133 valid_mixed=133 bad_cycle=128949 wins=1 delta=0.0081734526 cpu=0.26314
+interval chain 7 components=496 subsets=476821 mixed=21884 valid=142 valid_mixed=142 bad_cycle=454937 wins=0 delta=0E-10 cpu=0.73017
+interval all 23 components=1039 subsets=701071 mixed=40499 valid=8827 valid_mixed=8822 bad_cycle=660567 wins=1 delta=0.0081734526 cpu=1.20810
+{'case': 'V059', 'type': 'flat', 'n': '432', 'm': '215', 'bestparent': '39.9056026283', 'score': '39.9137760809', 'delta': '0.0081734526', 'status': 'OK', 'parents': '3', 'components': '32', 'subsets': '7495', 'mixed': '930', 'valid': '25', 'wins': '1', 'valid_mixed': '25', 'max_variables': '78', 'bad_cycle': '6565', 'internal': '0.01315085', 'wall': '0.02497', 'cpu': '0.02384'}
+path open 9 runs=72 nodes=638274 leaves=0 wins=0 cutoffs=37 delta=0E-10 cpu=0.51800
+path flat 7 runs=56 nodes=686919 leaves=1 wins=1 cutoffs=35 delta=0.0081734526 cpu=0.19208
+path chain 7 runs=56 nodes=864284 leaves=1 wins=1 cutoffs=54 delta=0.0007462049 cpu=1.62454
+path all 23 runs=184 nodes=2189477 leaves=2 wins=2 cutoffs=126 delta=0.0089196575 cpu=2.33462
+{'case': 'V059', 'type': 'flat', 'n': '432', 'm': '215', 'bestparent': '39.9056026283', 'score': '39.9137760809', 'delta': '0.0081734526', 'status': 'OK', 'parents': '3', 'runs': '8', 'nodes': '86746', 'score_bounds': '33450', 'leaves': '1', 'wins': '1', 'structural_blocks': '19734', 'max_variables': '82', 'cutoffs': '4', 'internal': '0.015698755', 'wall': '0.02867', 'cpu': '0.02603'}
+{'case': 'V072', 'type': 'chain', 'n': '384', 'm': '426', 'bestparent': '22.9550447647', 'score': '22.9557909696', 'delta': '0.0007462049', 'status': 'OK', 'parents': '5', 'runs': '8', 'nodes': '96284', 'score_bounds': '16601', 'leaves': '1', 'wins': '1', 'structural_blocks': '62878', 'max_variables': '162', 'cutoffs': '6', 'internal': '0.126445656', 'wall': '0.14979', 'cpu': '0.07475'}

@@ -1,0 +1,2 @@
+cases orders valid accepted_orientations joined_positive
+240 1849200 110334 16569 72

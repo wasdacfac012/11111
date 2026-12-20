@@ -9,7 +9,7 @@ int main(int argc,char**argv){
     mt19937 rng(104057);
     long long tests=argc>1?stoi(argv[1]):300;
     long long checked=0,legal=0,arcs=0,words=0,impossible=0;
-    auto speed=make_unique<profile::FastOrder>();
+    auto speed=make_unique<profile::FastOrder>();auto scan=make_unique<profile::FastOrder>();
     auto cond=make_unique<profile::Order>();auto m=make_unique<profile::Engine>();independent::Table freePrice;
     long long extra=0,blocks=0,ordered=0;
     for(int t=0;t<tests;++t){
@@ -26,7 +26,7 @@ int main(int argc,char**argv){
             if(t%7==0)job[x].tok=job[x].fee*3;
             if(t%13==0&&z%2)job[x].tok=0;
         }
-        speed->compute(c);cond->init(c);cond->compute();m->init(c);m->matrix();freePrice.build();
+        speed->compute(c);scan->compute(c,true);cond->init(c);cond->compute();m->init(c);m->matrix();freePrice.build();
         vector<Seq> wanted;
         for(int i=0;i<15;++i){
             Seq p=orig;
@@ -60,6 +60,7 @@ int main(int argc,char**argv){
             ++arcs;
             if(i<n&&j<n){
                 ++ordered;
+                if(bestOrder[i][j]!=scan->cost[i][j])throw logic_error("scan mismatch");
                 if(bestOrder[i][j]!=speed->cost[i][j])throw logic_error("accelerated order mismatch");
                 if(bestOrder[i][j]!=cond->cost[i][j])throw logic_error("order mismatch");
                 if(min(bestOrder[i][j],bestOrder[j][i])!=cond->minBill)throw logic_error("min bill");

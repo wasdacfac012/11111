@@ -8,8 +8,8 @@ int main(int argc,char**argv){
     int z=argc>1?stoi(argv[1]):30;
     mt19937 rnd(82058099);
     auto original=make_unique<profile::Order>();
-    auto quick=make_unique<profile::FastOrder>();
-    cout<<"sample,n,chains,bound,ordered_pairs,reference_seconds,fast_seconds,errors\n";
+    auto quick=make_unique<profile::FastOrder>();auto scan=make_unique<profile::FastOrder>();
+    cout<<"sample,n,chains,bound,ordered_pairs,reference_seconds,fast_seconds,scan_seconds,errors\n";
     for(int i=0;i<z;i++){
         n=i<6?500:100+int(rnd()%401);
         int k=(i%6==0?n:i%6==1?2:i%6==2?9:i%6==3?n/3:i%6==4?n/2:1+int(rnd()%n));
@@ -23,10 +23,10 @@ int main(int argc,char**argv){
         }
         fixedBill=1LL*10000*200000*n+1LL*50000*10000*n;
         double a=sec();original->init(chain);original->compute();double b=sec();
-        quick->compute(chain);double c=sec();
+        quick->compute(chain);double c=sec();scan->compute(chain,true);double d=sec();
         int wrong=original->minBill!=quick->minBill;
-        for(int x=0;x<n;x++)for(int y=0;y<n;y++)if(x!=y&&original->cost[x][y]!=quick->cost[x][y])++wrong;
-        cout<<i+1<<','<<n<<','<<k<<','<<quick->minBill<<','<<n*(n-1)<<','<<b-a<<','<<c-b<<','<<wrong<<endl;
+        for(int x=0;x<n;x++)for(int y=0;y<n;y++)if(x!=y&&(original->cost[x][y]!=quick->cost[x][y]||original->cost[x][y]!=scan->cost[x][y]))++wrong;
+        cout<<i+1<<','<<n<<','<<k<<','<<quick->minBill<<','<<n*(n-1)<<','<<b-a<<','<<c-b<<','<<d-c<<','<<wrong<<endl;
         if(wrong)return 1;
     }
 }

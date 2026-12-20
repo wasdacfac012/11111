@@ -70,7 +70,7 @@ struct FastOrder{
     I64 minBill=0,cost[Max][Max];
     I64 cp[Max][Max],cs[Max][Max];
     struct Alien {I64 left[Max],right[Max];};
-    void compute(const vector<Seq>& chains){
+    void compute(const vector<Seq>& chains,bool monotone=false){
         data.clear();data.resize(chains.size());ratios.clear();global.list.clear();
         for(int i=0;i<int(chains.size());++i){
             data[i].build(chains[i],ratios);
@@ -81,9 +81,23 @@ struct FastOrder{
         global.build();minBill=fixedBill+global.whole.inside;
         for(int i=0;i<n;i++)fill_n(cost[i],n,INF);
         for(auto& q:chains)for(int i=0;i<int(q.size());i++)for(int j=i+1;j<int(q.size());j++)cost[q[i]][q[j]]=minBill;
-        for(int a=0;a<int(chains.size());a++)for(int b=a+1;b<int(chains.size());++b){
+        Seq ids(chains.size());iota(ids.begin(),ids.end(),0);
+        if(monotone)stable_sort(ids.begin(),ids.end(),[&](int a,int b){return chains[a].size()<chains[b].size();});
+        for(int ai=0;ai<int(ids.size());ai++)for(int bi=ai+1;bi<int(ids.size());++bi){
+            int a=ids[ai],b=ids[bi];
             const auto& A=data[a];const auto& B=data[b];
             int f=chains[a].size(),g=chains[b].size();
+            if(monotone){
+                ratios.clear();
+                auto gather=[&](const Rows& x,int len){
+                    for(int j=0;j<len;j++){
+                        ratios.push_back(x.pref[j+1].list.back().q.z);
+                        ratios.push_back(x.suff[j].list.front().q.z);
+                    }
+                };
+                gather(A,f);gather(B,g);
+                sort(ratios.begin(),ratios.end(),[](Load p,Load q){return flip(p,q)>0;});
+            }
             auto outside=[&](Load x){
                 return global.cross(x)-A.pref[f].cross(x)-B.pref[g].cross(x);
             };
@@ -111,7 +125,7 @@ struct FastOrder{
             I64 outsideBill=minBill-A.pref[f].whole.inside-B.pref[g].whole.inside-cp[f][g]-U.left[f]-V.left[g];
             for(int i=0;i<f;++i){
                 const int u=chains[a][i];
-                I64 fee[Max];
+                I64 fee[Max];int pivot=0;
                 for(int j=0;j<=g;++j){
                     const auto &ap=A.pref[i],&bp=B.pref[j],&as=A.suff[i+1],&bs=B.suff[j];
                     Block front{ap.whole.z+bp.whole.z,ap.whole.inside+bp.whole.inside+cp[i][j]};
@@ -124,7 +138,12 @@ struct FastOrder{
                         return job[u]+front.z-l1.z-l2.z+r1.z+r2.z;
                     };
                     int l=0,h=ratios.size();
-                    while(l<h){
+                    if(monotone){
+                        // At fixed ratio, the center equation is nondecreasing
+                        // as the gap advances. Both breakpoints move forward.
+                        while(pivot<h&&flip(ratios[pivot],center(ratios[pivot]))>=0)++pivot;
+                        l=pivot;
+                    }else while(l<h){
                         int m=(l+h)/2;
                         Load z=ratios[m];
                         if(flip(z,center(z))>=0)l=m+1;

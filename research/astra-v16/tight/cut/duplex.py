@@ -64,13 +64,17 @@ shared_ptr<Branch> expand(Prefix p,bool reset){
  ++nodes;
  if(reset){arcQuote.recover(p);slotsQuote.recover(p);++restored;}else ++carried;
  auto f=side(p,false);if(f.empty())return {};
+#ifdef FORWARD
+ bool rev=false;vector<Move> r;
+#else
  auto r=side(p,true);if(r.empty())return {};
  auto critical=[](const vector<Move>&w){
     return w.size()==1?1.e90:w[w.size()-2].key-w.back().key;
  };
- bool rev=critical(r)>critical(f);++turns[rev];
+ bool rev=critical(r)>critical(f);
  if(!rev){arcQuote.fill(p,false,false);slotsQuote.fill(p,false,false);}
- auto branch=make_shared<Branch>();branch->rev=rev;
+#endif
+ ++turns[rev];auto branch=make_shared<Branch>();branch->rev=rev;
  branch->list=move(rev?r:f);queued+=branch->list.size();
  branch->p=move(p);return branch;
 }
