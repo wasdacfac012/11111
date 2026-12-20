@@ -80,7 +80,7 @@ struct Engine{
     int z=a.h-a.l,order[7],need[7]{},allowed[7]{};
     for(int i=0;i<z;i++){
        int u=order[i]=task(a.l+i,out,in);auto&v=data[u];
-       if(v.h<a.l||v.l>=a.h)return {};
+       if(v.h<a.l||v.l>=a.h||(a.h<n&&parents[u][p[a.h]]))return {};
        for(int j=max(0,v.l-a.l);j<z&&a.l+j<=v.h;j++)allowed[j]|=1<<i;
     }
     for(int i=0;i<z;i++)for(int j=0;j<z;j++)if(parents[order[i]][order[j]])need[i]|=1<<j;
@@ -114,7 +114,7 @@ struct Engine{
        int prev[501],future[501],left=0,right=0;
        for(int u:items){
           if(u<a.l&&info[u].late>=a.l)prev[left++]=u;
-          if(u>=a.t&&info[u].early<=a.t)future[right++]=u;
+          if(u>=a.t&&info[u].early<=a.h)future[right++]=u;
        }
        for(int e=a.l;e+d<=a.h;e++){
           auto gen=[&](int x){

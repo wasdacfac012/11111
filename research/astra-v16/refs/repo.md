@@ -58,3 +58,11 @@ GitHub API 返回 10 个分支，唯一更新为本组 [eb453e9](https://github.
 ## 2026-12-20 18:24 UTC
 
 核验 GitHub 10 个分支，唯一变化为本组 [7ad9c39](https://github.com/wasdacfac012/11111/commit/7ad9c399608a625b095bdb3d233ce7eeb881eb1b)。提交标题表明已保存 50 题的 V16e 运行、复核和上界。本次核对未读取这些题目的得分或内容。继续把 [新文献的反链修复实验](../pivot/lit_route/README.md) 与上述封存试验隔离。没有其他分支发布相同方法或需合并的新算法。
+
+## 2026-12-20 18:34 UTC
+
+18:34:01 GitHub 分支接口返回 10 支，唯一更新为本组 [99a471c](https://github.com/wasdacfac012/11111/commit/99a471c010c910014903edc52ac8a0f648583647)，上次 7ad9c39。本次只核阅公开研究记录。
+
+- [停止策略](https://github.com/wasdacfac012/11111/blob/99a471c010c910014903edc52ac8a0f648583647/research/astra-v16/pivot/lit_dual/STOPPING.md) 建议实测全程和三个固定切点终局分，再看逐题事后最佳切换的上限。后段继承冠军时必须从各断点实跑。在线调度应胜过开发集选出的最佳固定切点。
+- [跨块状态](https://github.com/wasdacfac012/11111/blob/99a471c010c910014903edc52ac8a0f648583647/research/astra-v16/pivot/structure/LEDGER.md) 在 360 微例中，保留一对跨块任务命中受限非线性最优 346 次，零对时 61 次。后段可优先检验跨块前驱并准确计费，再用完整合法解比较切换收益。暂无大规模成绩依据。
+- [总报告](https://github.com/wasdacfac012/11111/blob/99a471c010c910014903edc52ac8a0f648583647/research/astra-v16/REPORT.md) 记录 991 对两父弧并集仅一道题胜过所有父路，净增 0.0007462。应让新后段能产生父路之外的新弧。

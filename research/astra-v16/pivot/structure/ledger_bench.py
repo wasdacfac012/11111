@@ -11,10 +11,10 @@ with tempfile.TemporaryDirectory() as folder,zipfile.ZipFile('parents.zip') as z
    ref=Path(folder)/'anchor';ref.write_bytes(raw)
    out=Path(code+'.k1')
    start=time.monotonic()
-   try:result=subprocess.run([exe,ref,'1.65',out],input=inp,capture_output=True,timeout=2.0,preexec_fn=limits)
+   try:result=subprocess.run([exe,ref,sys.argv[2] if len(sys.argv)>2 else '1.65',out],input=inp,capture_output=True,timeout=.30 if len(sys.argv)>2 else 2.0,preexec_fn=limits)
    except subprocess.TimeoutExpired:
       print(code+',,0,'+','*12+'timeout',flush=True);continue
    wall=time.monotonic()-start
-   if result.returncode!=0 or wall>2.0:
+   if result.returncode!=0 or wall>(.30 if len(sys.argv)>2 else 2.0):
       print(code+',,0,'+','*12+str(result.returncode),flush=True);print(result.stderr,file=sys.stderr);continue
    print(code+','+result.stdout.decode().strip()+f',{wall:.6f},OK',flush=True)

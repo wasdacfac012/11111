@@ -44,7 +44,14 @@ int main(){
        }
        return true;
     };
-    assert(valid(q));auto orig=score(e->p),best=orig;
+    if(!valid(q)){
+ cerr<<"bad "<<z<<" width "<<width<<" d "<<d<<" offset "<<offset<<" n "<<n<<"\n";
+ for(int i:e->p)cerr<<i<<" ";cerr<<"\n";for(int i:q)cerr<<i<<" ";cerr<<"\n";
+ for(auto&m:e->blocks)cerr<<m.l<<" "<<m.h<<" "<<m.t<<"\n";
+ for(int i:e->p){cerr<<"task "<<i<<" pre ";for(int v:e->pre[i])cerr<<v<<" ";cerr<<"boundary "<<e->info[e->at[i]].early<<" "<<e->info[e->at[i]].late<<"\n";}for(auto s:e->log)cerr<<s.prev<<" "<<s.out<<" "<<s.in<<"\n";
+ cerr<<"check "<<L(score(q)/Z(100000000000LL))<<"\n";return 4;
+ }
+ auto orig=score(e->p),best=orig;
     Seq v=e->p;sort(v.begin(),v.end());
     do{total++;if(valid(v)){feasible++;best=max(best,score(v));}}while(next_permutation(v.begin(),v.end()));
     assert(score(q)==best);better+=best>orig;
