@@ -1,0 +1,1 @@
+PASS instances 800 permutations 40911200 feasible 1655147 domains 9600 injections 247699 row_restrictions 86819 dual_checks 91044 conflict_checks 91044 closed_domains 6403

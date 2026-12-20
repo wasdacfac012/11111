@@ -1,8 +1,8 @@
-S03 merged upper 917.276813556363 gap 9.092037833813 minimum gain on chains to reach 915 1.049206368954
+S03 merged upper 917.246251601530 gap 9.061475878980 minimum gain on chains to reach 915 1.079768323787
 tight 0E-11
+ideals 0.0110458068
+free -0.00746495620
 lattice -0.08905764190
+narrow 0E-10
 small 0E-10
 flat 0.02236413785
-narrow 0E-10
-free -0.00746495620
-ideals 0.0110458068

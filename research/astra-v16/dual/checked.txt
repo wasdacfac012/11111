@@ -1,0 +1,6 @@
+archived log checked
+nodes 709829160 leaves 1
+points 47.82295658925946094507007036257028817366549666257488137736382652248494
+certified score interval 47.8229565892 47.8229565893
+strict separation in integer objective units 2953482426473004932/1940592387888352343
+unique optimal permutation for this input
