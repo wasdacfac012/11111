@@ -1,0 +1,935 @@
+#pragma GCC push_options
+#pragma GCC optimize ("O3","fast-math")
+namespace equal_engine {
+namespace routing {using namespace ::kernel;}
+namespace globalpath {
+using namespace routing;
+constexpr int N=Max;
+inline int edf(){
+ vector<int> release[N];int deg[N];
+ priority_queue<pair<int,int>> ready;
+ for(int i=0;i<n;i++){release[Lo[i]].push_back(i);deg[i]=int(pre[i].size());}
+ Seq z;z.reserve(n);
+ for(int t=0;t<n;t++){
+    for(int i:release[t])if(!deg[i])ready.push({-Hi[i],i});
+    if(ready.empty())return 0;
+    int x=ready.top().second;ready.pop();
+    if(Hi[x]<t)return 0;
+    z.push_back(x);for(int y:post[x])if(--deg[y]==0&&Lo[y]<=t)ready.push({-Hi[y],y});
+ }
+ keep(z);return valid();
+}
+}
+
+namespace slots {
+using namespace routing;
+constexpr int M=512;
+using U=uint64_t;
+struct Mask {
+ U x[8]{};
+ inline void set(int j){x[j>>6]|=U(1)<<(j&63);}
+ inline void reset(int j){x[j>>6]&=~(U(1)<<(j&63));}
+ inline bool has(int j)const{return x[j>>6]>> (j&63)&1;}
+};
+static inline int pop(U &x){int j=__builtin_ctzll(x);x&=x-1;return j;}
+struct Model {
+    int lo[M],hi[M],bydue[M];
+    bool rev;
+    U salt[M];
+    double D,tauBase;
+    alignas(64) float arcValue[M][M];
+    alignas(64) double arcK[M][M],arcT[M][M],expt[M][M],fo[M][M],ba[M][M];
+    alignas(64) float u[M][M],late[M][M];
+    double price[M],zPrice[M],occ[M],tau;
+    double fit;
+    double cutoff;
+    int length[M];
+    int active[M][M];
+    double precedence=.6;
+    alignas(64) float cumulative[M][M],pnode[M][M];
+    Mask before[M];
+    float bias[M][M]{};
+    // Damped probability messages for direct predecessor and successor events.
+    // Link a path of categorical slots I_t with the rank variables Z_i using
+    // 1{I_t=i}=1{Z_i=t}. Every edge of the precedence DAG carries two
+    // cavity CDFs instead of reusing the marginal of either endpoint.
+    struct Coupling{
+        int a,b;
+        float left[M],right[M];
+    };
+    vector<Coupling> dag;
+    alignas(64) float pres[M][M],y[M][M],nextPres[M][M];
+    double damp=.48,back=.95,frac=.8,slack=.02,distinct=.8,weight1=.8;
+    double settle=.5;
+    int bp=1;
+    void newRound(){
+        dag.clear();
+        for(int i=0;i<n;i++){
+            fill_n(pres[i],n,1.f);
+            for(int j:(rev?pre[i]:post[i]))if(hi[i]>=lo[j]){
+                dag.emplace_back();auto &e=dag.back();e.a=i;e.b=j;
+                fill_n(e.left,n,1.f);fill_n(e.right,n,1.f);
+            }
+        }
+    }
+    void updateLinks(){
+        const float ceps=slack;
+        for(int i=0;i<n;i++){
+           float *h=y[i];
+           fill_n(nextPres[i],n,1.f);
+           for(int t=lo[i];t<=hi[i];t++){
+              double p=clamp(double(pnode[t][i])/max(.2,1.-settle+settle*occ[i]),0.,.999);
+              double num=p/(max(1.e-9,expt[t][i])*max(.01,1.-distinct*p));
+              h[t]=float(num*pres[i][t]*max(1.f,bias[t][i]));
+           }
+        }
+        for(auto&e:dag){
+            int i=e.a,j=e.b;
+            float *h=y[i],*z=y[j],xx[M];
+            double sum=0;
+            for(int t=lo[i];t<=hi[i];t++){
+                xx[t]=h[t]/(1+back*(e.left[t]-1));sum+=xx[t];
+            }
+            double part=1./max(1.e-30,sum),a=0;
+            for(int t=lo[i];t<=hi[i];t++){
+                if(t>=lo[j]){
+                   float nw=(ceps+a*part)/(1+ceps);
+                   nw=frac*nw+(1-frac)*e.right[t];
+                   e.right[t]=nw;nextPres[j][t]*=nw;
+                }
+                a+=xx[t];
+            }
+            sum=0;
+            for(int t=lo[j];t<=hi[j];t++){
+                xx[t]=z[t]/(1+back*(e.right[t]-1));sum+=xx[t];
+            }
+            part=1./max(1.e-30,sum);a=0;
+            for(int t=hi[j];t>=lo[j];t--){
+                if(t<=hi[i]){
+                    float nw=(ceps+a*part)/(1+ceps);
+                    nw=frac*nw+(1-frac)*e.left[t];
+                    e.left[t]=nw;nextPres[i][t]*=nw;
+                }
+                a+=xx[t];
+            }
+        }
+        for(int i=0;i<n;i++){
+            double sum=0;
+            for(int t=lo[i];t<=hi[i];t++){
+                float a=nextPres[i][t]=max(1.e-14f,nextPres[i][t]);
+                y[i][t]*=a/max(1.e-14f,pres[i][t]);pres[i][t]=a;sum+=y[i][t];
+            }
+            double part=1./max(1.e-30,sum);
+            double scale=0,target=0;
+            for(int t=lo[i];t<=hi[i];t++){
+                double x=clamp(y[i][t]*part,0.,.99);
+                float v=max(1.e-12f,pres[i][t])*max(1.f,bias[t][i])/max(.01,1.-distinct*x);
+                v=powf(v,weight1);
+                nextPres[i][t]=v;
+                scale+=expt[t][i]*pnode[t][i];target+=v*pnode[t][i];
+            }
+            double c=clamp(scale/max(1.e-30,target),1.e-2,1.e2);
+            for(int t=lo[i];t<=hi[i];t++){
+                expt[t][i]=(1.-damp)*expt[t][i]+damp*c*nextPres[i][t];
+            }
+        }
+    }
+
+    void updateDAG(){
+        if(!precedence)return;
+        for(int i=0;i<n;i++){
+           double sum=0;
+           for(int t=0;t<n;t++){
+              if(t>=lo[i]&&t<=hi[i])sum+=pnode[t][i];
+              cumulative[i][t]=clamp(sum/max(1.e-12,occ[i]),0.,1.);
+           }
+        }
+        for(int i=0;i<n;i++){
+           const auto &prev=rev?post[i]:pre[i];
+           const auto &next=rev?pre[i]:post[i];
+           if(prev.empty()&&next.empty())continue;
+           for(int t=lo[i];t<=hi[i];t++){
+              double v=1;
+              for(int j:prev)v*=.02+(t?cumulative[j][t-1]:0.f);
+              for(int j:next)v*=1.02-cumulative[j][t];
+              expt[t][i]=.61*expt[t][i]+.39*pow(max(1.e-15,v),precedence)*max(1.f,bias[t][i]);
+           }
+        }
+    }
+    inline bool eligible(int j,const Mask &m)const{
+        U missing=0;
+        for(int u=0;u<8;u++)missing|=before[j].x[u]&m.x[u];
+        return missing==0;
+    }
+    Link edge(int a,int b)const{return rev?arc[b][a]:arc[a][b];}
+    // For equal token/fee ratios, a neighboring swap changes no bill term.
+    // Reverse orientation swaps the windows and direction of every arc.
+    void init(bool reverseFlag,double target){
+        rev=reverseFlag;
+        D=target;
+        for(int i=0;i<n;i++){
+            lo[i]=rev?n-1-Hi[i]:Lo[i];hi[i]=rev?n-1-Lo[i]:Hi[i];
+            bydue[i]=i;
+            salt[i]=U(rng())<<32 | rng();
+        }
+        sort(bydue,bydue+n,[&](int i,int j){return hi[i]<hi[j];});
+        for(int i=0;i<n;i++)before[i]=Mask{};
+        for(int k=0;k<n;k++){
+            const auto &after=rev?pre[bydue[k]]:post[bydue[k]];
+            for(int u:after)before[u].set(k);
+        }
+        for(int t=0;t<n;t++){
+            length[t]=0;
+            for(int j=0;j<n;j++)if(lo[j]<=t&&t<=hi[j])active[t][length[t]++]=j;
+        }
+        vector<double> gaps;
+        for(int i=0;i<n;i++){
+            vector<float> temp;
+            for(int j=0;j<n;j++){
+                Link e=edge(i,j);
+                float w=float(e.gain-rho*D*e.risk);
+                int x=rev?j:i,y=rev?i:j;
+                if(i==j||lo[i]+1>hi[j]||lo[j]>hi[i]+1||preds[x][y]||(preds[y]&succs[x]).any())w=-1.e9;
+                arcValue[i][j]=w;
+                if(w>-1.e8)temp.push_back(w);
+            }
+            if(temp.size()>5){
+                nth_element(temp.begin(),temp.begin()+4,temp.end(),greater<float>());
+                gaps.push_back((*max_element(temp.begin(),temp.begin()+4)-temp[4])*.38);
+            }
+        }
+        if(gaps.empty())tauBase=6400;else{
+            nth_element(gaps.begin(),gaps.begin()+gaps.size()/2,gaps.end());
+            tauBase=clamp(gaps[gaps.size()/2],1600.,11500.);
+        }
+    }
+    // Gibbs chain on all n time slots. Repeats are temporarily allowed.
+    void matrix(){
+        double top=0;
+        for(int i=0;i<n;i++)for(int j=0;j<n;j++)top=max(top,double(arcValue[i][j]));
+        for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+            double x=(arcValue[i][j]-top)/tau;
+            arcK[i][j]=arcT[j][i]=x<-180?0.:exp(x);
+        }
+        for(int t=0;t<n;t++){
+            fill_n(expt[t],n,0.);
+            for(int r=0;r<length[t];r++){
+                int j=active[t][r];
+                expt[t][j]=max(1.f,bias[t][j]);
+            }
+        }
+    }
+    static inline void addScaled(double* __restrict__ a,const double* __restrict__ b,double v,int count){
+        for(int i=0;i<count;i++)a[i]+=v*b[i];
+    }
+    struct Hop {int i,j;double w;};
+    vector<Hop> hop;
+    vector<int> stepArc[M];
+    vector<double> arr[M],dep[M];
+    int degree=1800;
+    double cutoffArc=.002;
+    // Retain both orientations of promising pairs and forbid immediate returns
+    // in the relaxed walk. The final permutation already forbids all repeats.
+    void prohibit(){
+       vector<tuple<double,int,int>> pairs;
+       if(degree)for(int i=0;i<n;i++)for(int j=0;j<i;j++){
+          if(!arcK[i][j]||!arcK[j][i])continue;
+          double q=arcK[i][j]*arcK[j][i]*exp((price[i]+price[j])/tau);
+          if(q>cutoffArc)pairs.emplace_back(q,i,j);
+       }
+       sort(pairs.begin(),pairs.end(),greater<>());
+       hop.clear();
+       for(int t=0;t<n;t++)stepArc[t].clear();
+       for(auto [v,i,j]:pairs){
+          if(int(hop.size())>=degree)break;
+          for(int r=0;r<2;r++){
+             for(int t=max(lo[i],lo[j]-1);t<=min(hi[i],hi[j]-1);t++)stepArc[t].push_back(hop.size());
+             hop.push_back({i,j,arcK[i][j]});
+             swap(i,j);
+          }
+       }
+       for(int t=0;t<n;t++){
+          arr[t].assign(hop.size(),0.);
+          dep[t].assign(hop.size(),0.);
+       }
+    }
+    inline void correctF(double*f,int t){
+       if(t<2)return;
+       for(int e:stepArc[t-1]){
+          auto a=hop[e];f[a.j]-=arr[t-2][e^1]*a.w;
+       }
+    }
+    inline void correctB(double*b,int t,double*adjust){
+       for(int e:stepArc[t]){
+          auto a=hop[e];
+          double k=a.w*expt[t+1][a.j]*zPrice[a.j];
+          b[a.i]-=dep[t+1][e^1]*k;
+          dep[t][e]=max(0.,ba[t+1][a.j]-dep[t+1][e^1])*k;
+          if(t)adjust[a.i]+=arr[t-1][e^1]*dep[t][e];
+       }
+    }
+    inline double subtract(int t,int e)const{
+       auto a=hop[e];
+       double b=ba[t+1][a.j],f=fo[t][a.i];
+       double p=t?arr[t-1][e^1]:0,q=dep[t+1][e^1];
+       return a.w*expt[t+1][a.j]*zPrice[a.j]*(f*b-max(0.,f-p)*max(0.,b-q));
+    }
+
+    bool fb(bool finish,double pressure){
+        if(sec()>cutoff)return false;
+        for(int i=0;i<n;i++)zPrice[i]=exp(clamp(price[i]/tau,-130.,130.));
+        for(int t=0;t<n;t++){
+            if((t&31)==0&&sec()>cutoff)return false;
+            auto f=fo[t];double z=0;
+            if(t){
+                fill_n(f,n,0.);
+                for(int r=0;r<length[t-1];r++){
+                    int i=active[t-1][r];
+                    if(fo[t-1][i]>1.e-32)addScaled(f,arcK[i],fo[t-1][i],n);
+                }
+            }else fill_n(f,n,1.);
+            correctF(f,t);
+            for(int r=0;r<length[t];r++){
+                int i=active[t][r];double x=max(0.,f[i])*expt[t][i]*zPrice[i];
+                f[i]=x;z=max(z,x);
+            }
+            if(z<1.e-250)return false;
+            z=1./z;
+            for(int r=0;r<length[t];r++)f[active[t][r]]*=z;
+            if(t)for(int e:stepArc[t-1]){
+                auto a=hop[e];
+                double x=fo[t-1][a.i]-(t>=2?arr[t-2][e^1]:0);
+                arr[t-1][e]=max(0.,x)*a.w*expt[t][a.j]*zPrice[a.j]*z;
+            }
+        }
+        if(sec()>cutoff)return false;
+        fill_n(occ,n,0.);
+        if(finish)fill_n(late[n],n,0.);
+        alignas(64) double massleft[M]{};
+        for(int t=n-1;t>=0;t--){
+            if((t&31)==0&&sec()>cutoff)return false;
+            auto b=ba[t];double z=0;
+            if(t+1<n){
+                fill_n(b,n,0.);
+                for(int r=0;r<length[t+1];r++){
+                    int j=active[t+1][r];
+                    double q=ba[t+1][j]*expt[t+1][j]*zPrice[j];
+                    if(q>1.e-32)addScaled(b,arcT[j],q,n);
+                }
+            }else fill_n(b,n,1.);
+            double total=0;
+            alignas(64) double adjust[M]{};
+            correctB(b,t,adjust);
+            for(int r=0;r<length[t];r++){
+                int i=active[t][r];b[i]=max(0.,b[i]);z=max(z,b[i]);total+=max(0.,fo[t][i]*b[i]-adjust[i]);
+            }
+            if(z<1.e-240||total<1.e-240)return false;
+            z=1./z;
+            if(finish)fill_n(u[t],n,-1.e20f);
+            for(int r=0;r<length[t];r++){
+                int i=active[t][r];
+                double prob=max(0.,fo[t][i]*b[i]-adjust[i])/total;
+                occ[i]+=prob;pnode[t][i]=prob;
+                b[i]*=z;
+                if(finish){
+                    u[t][i]=price[i]+tau*log(max(b[i]*expt[t][i],1.e-66));
+                    massleft[i]+=prob;
+                }
+            }
+            for(int e:stepArc[t])dep[t][e]*=z;
+            if(finish)for(int i=0;i<n;i++)late[t][i]=massleft[i];
+        }
+        fit=0;
+        for(int i=0;i<n;i++)fit+=fabs(occ[i]-1);
+        fit/=n;
+        if(finish){
+            for(int i=0;i<n;i++)for(int t=0;t<n;t++){
+                double prob=min(1.,late[t][i]/max(1.e-20,occ[i]));
+                late[t][i]=pressure*tau*log(max(prob,1.e-7));
+            }
+        }
+        return true;
+    }
+    static constexpr int HIST=16;
+    double residual[M],lastF[M],lastP[M],step[HIST][M],diff[HIST][M],wD[HIST][HIST];
+    int startH=2,freeze=7,memory=13;
+    double correction=0;
+    double speed=.66,ridge=.001;
+    // Regularized least-squares mixing of centered log-occupancy residuals.
+    void accelerate(int k){
+        double avg=0,err=0;
+        for(int i=0;i<n;i++){
+            double h=clamp(occ[i],1.e-18,1000.);
+            residual[i]=-log(h);
+            if(correction)residual[i]*=pow(max(.2,min(4.,h)),correction);
+            avg+=residual[i];
+        }
+        int h=min(memory,max(0,k-startH)),h0=h?(k-startH-1)%memory:0;
+        for(int i=0;i<n;i++){
+            residual[i]-=avg/n;
+            err+=residual[i]*residual[i];
+            if(h){
+               step[h0][i]=price[i]/tau-lastP[i];
+               diff[h0][i]=residual[i]-lastF[i];
+            }
+            lastP[i]=price[i]/tau;lastF[i]=residual[i];
+        }
+        double A[HIST][HIST+1]{},sc[HIST]{};
+        auto dot=[](const double* p,const double* q){
+           double sum=0.;for(int i=0;i<n;i++)sum+=p[i]*q[i];
+           return sum;
+        };
+        for(int j=0;j<h;j++){
+           wD[h0][j]=wD[j][h0]=dot(diff[h0],diff[j]);
+        }
+        for(int i=0;i<h;i++){
+           for(int j=0;j<h;j++)A[i][j]=wD[i][j];
+           A[i][i]+=1.e-15+ridge*(err+A[i][i]);
+           A[i][h]=dot(diff[i],residual);
+        }
+        for(int i=0;i<h;i++)for(int j=0;j<h;j++)if(j!=i){
+           double x=A[j][i]/A[i][i];
+           for(int a=i;a<=h;a++)A[j][a]-=x*A[i][a];
+        }
+        for(int i=0;i<h;i++)sc[i]=A[i][h]/A[i][i];
+        double rate=h?speed:.46;
+        double sqr=0;
+        for(int i=0;i<n;i++){
+            double d=rate*residual[i];
+            for(int a=0;a<h;a++)d-=sc[a]*(step[a][i]+rate*diff[a][i]);
+            residual[i]=d;sqr+=d*d;
+        }
+        double scale=min(1.,sqrt(4*err/max(sqr,1.e-20)));
+        double total=0;
+        for(int i=0;i<n;i++){
+            price[i]+=tau*scale*residual[i];
+            total+=price[i];
+        }
+        for(int i=0;i<n;i++)price[i]=clamp(price[i]-total/n,-120*tau,120*tau);
+    }
+
+    double factor=.90,overlap=.80,priorWeight=.65;
+    int rounds=25;
+    // Warm dual prices from a time-overlap weighted transport relaxation.
+    void preload(){
+       if(!factor||!rounds)return;
+       vector<double> kernel(size_t(n)*n);
+       double row[M],col[M];
+       for(int i=0;i<n;i++){
+          row[i]=col[i]=1.;
+          for(int j=0;j<n;j++){
+             double w=0;
+             if(arcK[i][j]>0){
+                int z=1+min(hi[i],hi[j]-1)-max(lo[i],lo[j]-1);
+                double d=sqrt((hi[i]-lo[i]+1.)*(hi[j]-lo[j]+1.));
+                w=pow(max(1,z)/d,overlap)*arcK[i][j];
+             }
+             kernel[i*n+j]=w;
+          }
+       }
+       for(int k=0;k<rounds;k++){
+          for(int i=0;i<n;i++){
+             double *p=kernel.data()+i*n;
+             double sum=0;
+             for(int j=0;j<n;j++)sum+=p[j]*col[j];
+             row[i]=clamp(1./max(sum,1.e-18),1.e-18,1.e18);
+          }
+          fill_n(col,n,0.);
+          for(int i=0;i<n;i++)addScaled(col,kernel.data()+i*n,row[i],n);
+          for(int j=0;j<n;j++)col[j]=clamp(1./max(col[j],1.e-18),1.e-18,1.e18);
+       }
+       double sum=0;
+       for(int i=0;i<n;i++){
+          price[i]=priorWeight*price[i]+factor*tau*log(row[i]*col[i]);
+          sum+=price[i];
+       }
+       for(int i=0;i<n;i++)price[i]-=sum/n;
+    }
+
+    bool solveField(double temp,double q,int iterations,double last){
+        tau=tauBase*temp;cutoff=last;
+        matrix();
+        for(int i=0;i<n;i++){
+            double z=0;for(int t=lo[i];t<=hi[i];t++)z+=expt[t][i];
+            price[i]=-tau*log(max(1.e-12,z));
+        }
+        preload();prohibit();if(bp)newRound();
+        double best=1.e30,chosen[M]{};
+        for(int k=0;k<iterations;k++){
+            if(!fb(false,q))return false;
+            if(k>=2&&k<iterations-freeze){if(bp)updateLinks();else updateDAG();}
+            if(k==iterations-freeze)best=1.e30;
+            if(fit<best){best=fit;copy(price,price+n,chosen);}
+            accelerate(k);
+        }
+        copy(chosen,chosen+n,price);
+        return fb(true,q);
+    }
+};
+}
+
+namespace slots {
+constexpr int WMAX=5200;
+struct Wave: Model {
+    struct Route {
+        Mask rem;
+        U hash;
+        int last,trace;
+        double score;
+    };
+    struct Step {
+        int prev,j;
+    };
+    struct Proposal {
+        int parent,j;
+        float rank,cond;
+        bool operator<(const Proposal&o)const{return rank>o.rank;}
+    };
+    struct Pick {
+        int j;float factor,priority;
+        bool operator<(const Pick&o)const{return priority>o.priority;}
+    };
+    struct Row {
+        int tag,sz;
+        Pick opt[M];
+    };
+    Row row[M];
+    int serial=0;
+    int due[M];
+    float penalty[64][256],target[M],future[M];
+    static constexpr int HSIZE=1<<16;
+    int label[HSIZE]{},index[HSIZE];
+    U key[HSIZE];
+    vector<Route> a0,a1;
+    vector<Step> bk;
+    vector<Proposal> pc,chosen;
+    int beam,kth,tuid=0;
+    float pressure(const Mask &m)const{
+        auto p=(const unsigned char*)m.x;
+        float z=0;
+        for(int x=0;x<(n+7)/8;x++)z+=penalty[x][p[x]];
+        return z;
+    }
+    // First saturated deadline of the remaining interval matching.
+    // With monotone propagated windows, a ready job at this cut is safe.
+    int deadline(const Mask &m,int t)const{
+        int done=t;
+        for(int z=0;z<(n+63)/64;z++){
+            U w=m.x[z];
+            if(!w)continue;
+            int h=hi[bydue[64*z+__builtin_ctzll(w)]];
+            if(h==n-1)break;
+            int k=__builtin_popcountll(w);
+            if(done+k<=h){done+=k;continue;}
+            while(w){
+                int x=bydue[64*z+pop(w)];
+                if(hi[x]==done++||hi[x]==n-1)return hi[x];
+            }
+        }
+        return n-1;
+    }
+    void makeLayer(int t){
+        ++serial;
+        for(int i=0;i<n;i++){
+            future[i]=hi[i]<=t?0:late[t+1][i];
+            target[i]=u[t][i]-future[i];
+        }
+        for(int x=0;x<(n+7)/8;x++){
+            auto f=penalty[x];f[0]=0;
+            for(int j=1;j<256;j++){
+                int i=8*x+__builtin_ctz(j);
+                f[j]=f[j&(j-1)]+(i<n?future[bydue[i]]:0);
+            }
+        }
+    }
+    inline float arcWeight(int last,int j)const{return last==n?0:arcValue[last][j];}
+    void beginRow(int i,int t){
+        auto&d=row[i];
+        d.tag=serial;
+        for(int x=0;x<length[t];x++){
+            int j=active[t][x];
+            float z=arcWeight(i,j)+target[j];
+            d.opt[x]={j,z,z+adjust[i][j]};
+        }
+        d.sz=length[t];
+        if(d.sz>kth){
+            d.sz=kth;
+            nth_element(d.opt,d.opt+kth,d.opt+length[t]);
+        }
+    }
+    inline void generate(int t,int l){
+        auto& x=a0[l];
+        int h=deadline(x.rem,t);
+        float score=x.score+pressure(x.rem);
+        auto& d=row[x.last];if(d.tag!=serial)beginRow(x.last,t);
+        int z=pc.size();float v0=rowCondition(l,x.last,x.rem);
+        auto push=[&](Pick o){
+            int j=o.j;if(hi[j]>h||!x.rem.has(due[j])||!eligible(j,x.rem))return;
+            float cost=score+o.factor;
+            float cc=v0+colCondition(l,x.last,j,x.rem);pc.push_back({l,j,cost+float(tau)*influence*cc,cc});
+        };
+        for(int i=0;i<d.sz;i++)push(d.opt[i]);
+        if(int(pc.size())==z&&d.sz<length[t]){
+            Pick q={-1,-1.e38f};
+            for(int i=d.sz;i<length[t];i++){
+                auto r=d.opt[i];
+                if(r.factor>q.factor&&hi[r.j]<=h&&x.rem.has(due[r.j])&&eligible(r.j,x.rem))q=r;
+            }
+            if(q.j>=0)push(q);
+        }
+    }
+    // Keep high-scoring distinct fronts by a 64-bit sketch. It affects only
+    // proposal diversity. A full independent order check still gates output.
+    void filter(){
+        ++tuid;chosen.clear();
+        int offset=0,total=pc.size();
+        for(;;){
+            int part=min(total,offset+beam+(beam>>2));
+            if(part<total)nth_element(pc.begin()+offset,pc.begin()+part,pc.end());
+            for(int r=offset;r<part;r++){
+                auto ins=pc[r];
+                U h=a0[ins.parent].hash^(salt[ins.j]*0xD1342543DE82EF95ULL);
+                unsigned v=unsigned(h>>48);
+                while(label[v]==tuid&&key[v]!=h)v=(v+1)&(HSIZE-1);
+                if(label[v]!=tuid){
+                    label[v]=tuid;key[v]=h;index[v]=int(chosen.size());
+                    chosen.push_back(ins);
+                }else if(ins.rank>chosen[index[v]].rank)chosen[index[v]]=ins;
+            }
+            if(int(chosen.size())>=beam||part==total)break;
+            offset=part;
+        }
+        if(int(chosen.size())>beam){
+            nth_element(chosen.begin(),chosen.begin()+beam,chosen.end());chosen.resize(beam);
+        }
+    }
+    void extend(){
+        a1.clear();r1.clear();
+        for(auto&v:chosen){
+            auto&q=a0[v.parent];int j=v.j;
+            copyFlow(v.parent,q.last,j,v.cond);auto z=q;
+            z.rem.reset(due[j]);
+            z.hash^=salt[j];
+            z.score+=arcWeight(q.last,j)+price[j];
+            z.last=j;z.trace=int(bk.size());bk.push_back({q.trace,j});
+            a1.push_back(z);
+        }
+        a0.swap(a1);r0.swap(r1);
+    }
+    // Pairwise marginal flow integrated over all compatible consecutive slots.
+    // For the residual assignment, keep the tail as an uncommitted row and
+    // terminal as an uncommitted column. Each edge fixes a row and a column.
+    struct Arc {int x;float w;};
+    struct Remain {
+        alignas(64) uint16_t bits[2*M];float value; Remain(){}
+    };
+    vector<Remain> r0,r1;
+    struct Seed: Remain {float out[M],in[M];} startFlow;
+    alignas(64) float pairmass[M][M],pairT[M][M];
+    vector<Arc> outflow[M],inflow[M];
+    float elastic=1,mix=.3,slope=.5,adap=.0;
+    float influence=.6,minimum=.004,eps=.015,logTab[10001];
+    bool flowReady=false;
+    float adjust[M][M],calibrate=0;
+    double arcent=0,scalePoint=0;
+    // Estimate the residual cost before truncating the trial list.
+    void adjustRows(){
+        double h=0,profit=0;
+        for(int j=0;j<n;j++){
+           float loss=0;
+           for(auto a:inflow[j]){
+              float p=a.w/startFlow.out[a.x];
+              loss+=remaining(p);
+              h-=p*logf(p);
+              if(a.x!=n)profit+=a.w*edge(a.x,j).gain;
+           }
+           if(calibrate){
+               for(int i=0;i<=n;i++)adjust[i][j]=loss*calibrate*tau;
+               for(auto a:inflow[j]){
+                  adjust[a.x][j]-=(remaining(a.w/startFlow.out[a.x])+remaining(a.w/startFlow.in[j]))*calibrate*tau;
+               }
+           }
+        }
+        arcent=h/n;scalePoint=profit/max(n-1,1);
+    }
+    void prepareFlow(){
+       for(int i=0;i<=n;i++){
+           fill_n(pairmass[i],n+1,0);fill_n(pairT[i],n+1,0);
+           outflow[i].clear();inflow[i].clear();
+           startFlow.out[i]=startFlow.in[i]=eps;
+       }
+       if(!flowReady){
+          for(int i=0;i<=10000;i++)logTab[i]=log(max(.0001,1.-i*.0001));
+          flowReady=true;
+       }
+       alignas(64) double tail[M],z[M],entry=0,exit=0;
+       for(int i=0;i<n;i++){
+          if(!lo[i])entry+=fo[0][i]*ba[0][i];
+          if(hi[i]==n-1)exit+=fo[n-1][i];
+       }
+       for(int i=0;i<n;i++){
+          if(!lo[i])pairmass[n][i]=fo[0][i]*ba[0][i]/entry;
+          if(hi[i]==n-1)pairmass[i][n]=fo[n-1][i]/exit;
+       }
+       for(int t=0;t+1<n;t++){
+           fill_n(tail,n,0.);
+           for(int r=0;r<length[t+1];r++){
+               int j=active[t+1][r];
+               tail[j]=ba[t+1][j]*expt[t+1][j]*zPrice[j];
+           }
+           double norm=0;
+           for(int r=0;r<length[t];r++){
+              int i=active[t][r];if(fo[t][i]<1.e-16)continue;
+              double x=0;
+              for(int j=0;j<n;j++)x+=arcK[i][j]*tail[j];
+              norm+=x*fo[t][i];
+           }
+           for(int e:stepArc[t])norm-=subtract(t,e);
+           if(norm<1.e-150)continue;
+           for(int e:stepArc[t]){
+              auto a=hop[e];pairmass[a.i][a.j]-=float(subtract(t,e)/norm);
+           }
+           for(int r=0;r<length[t];r++){
+              int i=active[t][r];if(fo[t][i]<1.e-16)continue;
+              double f=fo[t][i]/norm;
+              for(int j=0;j<n;j++)pairmass[i][j]+=float(f*arcK[i][j]*tail[j]);
+           }
+       }
+       for(int i=0;i<=n;i++){
+           for(int j=0;j<=n;j++){
+               float w=pairmass[i][j];
+               if(w<minimum){pairmass[i][j]=0;continue;}
+               pairT[j][i]=w;outflow[i].push_back({j,w});inflow[j].push_back({i,w});
+               startFlow.out[i]+=w;startFlow.in[j]+=w;
+           }
+       }
+       prepareRook();startFlow.value=0;
+       r0.clear();r0.push_back(startFlow);r1.clear();r0.reserve(beam+2);r1.reserve(beam+2);
+    }
+    inline float remaining(float x)const{
+       return logTab[clamp(int(x*10000+.5f),0,10000)];
+    }
+    // Exact Gibbs partial matchings on bounded components of the AP support.
+    struct Table {
+       int component[2*M],id[2*M],offset[2*M];
+       vector<Arc> weak[2*M];
+       vector<float> diff;
+       vector<int> groups[2*M];
+       vector<pair<int,double>> incident[2*M];
+       int nc=0;
+    } T;
+    static constexpr int vcLimit=14;
+    void prepareRook(){
+       struct Pair{int x,y;double p;};
+       vector<Pair> edges;
+       int nc=2*(n+1),head[2*M];
+       for(int i=0;i<nc;i++){
+          head[i]=i; T.groups[i]={i};T.incident[i].clear();T.weak[i].clear();
+       }
+       for(int i=0;i<=n;i++)for(Arc a:outflow[i]){
+          double p=a.w/max({1.f,startFlow.out[i],startFlow.in[a.x]});
+          edges.push_back({i,n+1+a.x,p});
+       }
+       sort(edges.begin(),edges.end(),[](const Pair&x,const Pair&y){return x.p>y.p;});
+       for(auto e:edges){
+          int l=head[e.x],r=head[e.y];if(l==r)continue;
+          if(T.groups[l].size()+T.groups[r].size()>vcLimit)continue;
+          if(T.groups[l].size()<T.groups[r].size())swap(l,r);
+          for(int a:T.groups[r])head[a]=l,T.groups[l].push_back(a);
+          T.groups[r].clear();
+       }
+       double slack[2*M];fill_n(slack,nc,1.);
+       for(auto e:edges)if(head[e.x]==head[e.y]){
+          slack[e.x]-=e.p;slack[e.y]-=e.p;
+       }
+#ifdef CROSS
+       else{
+          float z=log1p(-e.p);
+          T.weak[e.x].push_back({e.y-n-1,z});T.weak[e.y].push_back({e.x,z});
+       }
+#endif
+       for(auto e:edges)if(head[e.x]==head[e.y]){
+          double w=e.p*(1-e.p)/(slack[e.x]*slack[e.y]);
+          T.incident[e.x].emplace_back(e.y,w);T.incident[e.y].emplace_back(e.x,w);
+       }
+       T.nc=0;T.diff.clear();
+       vector<double> z(1<<vcLimit);
+       for(int i=0;i<nc;i++)if(!T.groups[i].empty()){
+          auto&group=T.groups[i];
+          int c=T.nc++,size=group.size(),full=(1<<size)-1;
+          T.offset[c]=int(T.diff.size());T.diff.resize(T.diff.size()+full+1);
+          startFlow.bits[c]=full;
+          for(int j=0;j<size;j++)T.component[group[j]]=c,T.id[group[j]]=1<<j;
+          z[0]=1;
+          for(int mask=1;mask<=full;mask++){
+             int first=group[__builtin_ctz(mask)],left=mask&(mask-1);
+             double sum=z[left];
+             for(auto [v,w]:T.incident[first])if(left&T.id[v])sum+=w*z[left^T.id[v]];
+             z[mask]=sum;
+          }
+          for(int mask=0;mask<=full;mask++)
+            T.diff[T.offset[c]+mask]=float(log(z[mask]*z[full^mask]/z[full]));
+       }
+    }
+    inline float at(int c,int v)const{return T.diff[T.offset[c]+v];}
+    float rowCondition(int pos,int tail,const Mask&rem)const{
+       auto &q=r0[pos];int c=T.component[tail],m=q.bits[c];
+       float a=q.value+at(c,m^T.id[tail])-at(c,m);
+#ifdef CROSS
+       for(auto e:T.weak[tail])a+=e.x==n||rem.has(due[e.x])?e.w:-e.w;
+#endif
+       return a;
+    }
+    float colCondition(int pos,int tail,int j,const Mask&rem)const{
+       j+=n+1;auto &q=r0[pos];int c=T.component[j],m=q.bits[c];
+       if(c==T.component[tail])m^=T.id[tail];
+       float a=at(c,m^T.id[j])-at(c,m);
+#ifdef CROSS
+       for(auto e:T.weak[j])a+=e.x!=n&&rem.has(due[e.x])?e.w:-e.w;
+#endif
+       return a;
+    }
+    void copyFlow(int pos,int tail,int j,float value){
+       auto &q=r0[pos];r1.emplace_back();
+       auto &x=r1.back();x.value=value;
+       memcpy(x.bits,q.bits,sizeof(x.bits[0])*T.nc);
+       x.bits[T.component[tail]]^=T.id[tail];j+=n+1;
+       x.bits[T.component[j]]^=T.id[j];
+    }
+    alignas(64) float votes[M][M]{},hist[M][M]{};
+    double gain=.9,temperature=.55,saturation=.20,retention=.6,position=.0;
+    int depth=6,epochs=0;
+    // Aggregate earlier incomplete populations into soft time/edge potentials.
+    void prior(){
+       if(!epochs)return;
+       for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+          float &v=rev?votes[j][i]:votes[i][j];
+          if(v>0){
+             arcValue[i][j]+=gain*tauBase*temperature*double(v)/(saturation+v);
+             v*=retention;
+          }
+       }
+       if(position){
+          for(int i=0;i<n;i++){
+             double avg=0;
+             for(int j=0;j<n;j++)avg+=hist[i][j];
+             if(avg<=0)continue;
+             double sum=0;
+             int delta=max(2,(hi[i]-lo[i])/10);
+             for(int j=0;j<delta;j++)sum+=hist[i][j];
+             for(int j=0;j<n;j++){
+               if(j>=delta+1)sum-=hist[i][j-delta-1];
+               if(j+delta<n)sum+=hist[i][j+delta];
+               bias[rev?n-1-j:j][i]=exp(position*sum/avg);
+             }
+             for(int j=0;j<n;j++)hist[i][j]*=retention;
+          }
+       }
+    }
+    // Only unfinished fronts contribute. No complete route seeds a new pass.
+    void learn(int t){
+       if(t<=depth||t+1==n||a0.empty())return;
+       float w=1.f/int(a0.size());
+       for(const auto &x:a0){
+          int at=x.trace;
+          for(int s=0;s<depth;s++)at=bk[at].prev;
+          int j=bk[at].j,i=bk[bk[at].prev].j;
+          if(rev)votes[j][i]+=w;
+          else votes[i][j]+=w;
+          if(position)hist[j][rev?n-1-(t-depth):t-depth]+=w;
+       }
+    }
+
+    int stage=0;I64 nearest=INF;double peak=0,peakCost=0;int validEnds=0;
+    inline double pts(const Sol& s)const{
+        return s.bill==INF?0:100.*exp(s.util())/max(1.,Q+100000.*(n-1));
+    }
+    bool finish(){
+        nearest=INF;peak=peakCost=0;validEnds=0;
+        Seq p(n);
+        for(auto&r:a0){
+            int z=r.trace;
+            for(int i=n-1;i>=0;i--){
+                p[rev?n-1-i:i]=bk[z].j;
+                z=bk[z].prev;
+            }
+            auto d=eval(p);
+            nearest=min(nearest,d.bill);
+            if(d.bill<=capB)validEnds++;
+            if(pts(d)>peak){peak=pts(d);peakCost=d.bill*invB;}
+            if(d.beats(bestSol))keep(p);
+        }
+        return true;
+    }
+    // Each pass starts from the empty prefix and opens n consecutive slots.
+    bool run(int width,int k,double stop){
+        stage=0;
+        for(int i=0;i<n;i++)due[bydue[i]]=i;
+        beam=min(WMAX,width);kth=k;
+        prepareFlow();adjustRows();Route origin{};origin.trace=-1;origin.last=n;for(int j=0;j<n;j++)origin.rem.set(j);
+        a0.clear();a0.push_back(origin);a0.reserve(beam+2);a1.reserve(beam+2);
+        bk.clear();bk.reserve(n*beam+1);pc.reserve(beam*kth+32);chosen.reserve(3*beam+4);
+        for(int t=0;t<n;t++){
+            if(sec()>stop)return false;
+            makeLayer(t);
+            pc.clear();
+            for(int p=0;p<int(a0.size());p++)generate(t,p);
+            if(pc.empty())return false;
+            filter();extend();stage=t+1;if(gain||position)learn(t);
+        }
+        return finish();
+    }
+};
+}
+
+using namespace slots;
+int solve(double deadline,uint64_t seed){
+ limit=deadline;
+ if(!flat)return 2;
+ if(!globalpath::edf())return 3;
+ auto d=make_unique<Wave>();double previous=0,lastWidth=0;
+ double heading=.47;
+ for(int t=0;t<9;t++){
+    double now=sec();if(now+.080>=deadline)break;
+    int width=int(830.0*min(2.,pow(430./max(100,n),1.1)));
+    if(t)width*=1.20;
+    d->init(t%2,max(1.,Q+(89000.0+(t?(d->scalePoint-89000.)*d->adap:0))*(n-1)));
+    d->eps=.012;d->minimum=.003;
+    d->precedence=.72;
+    d->speed=.44;d->ridge=.0001;d->startH=2;
+    d->memory=12;d->freeze=5;d->correction=0;
+    d->factor=.95;d->overlap=.80;d->priorWeight=.53;d->rounds=24;
+    d->calibrate=.72;
+    // Entropy of the preceding residual flow and mean occupancy error
+    // determine the next pass temperature. Neither is a certificate.
+    if(t){
+        double ratio=clamp(exp(.18*(1.62-d->arcent)+min(.18,d->fit)*.50),.84,1.25);
+        heading=clamp(heading*ratio,.39,.67);
+    }
+    double theta=heading*(t%3==0?1.:t%3==1?.91:1.08);
+    d->gain=1.45;d->saturation=.26;d->depth=4;
+    d->retention=.6;d->position=.45;d->epochs=t;d->temperature=theta;d->prior();
+    // Spend additional work on immediate return walks only when the
+    // previous occupancy residual was substantial.
+    d->degree=t&&d->fit>1./sqrt(double(n))?144:0;d->cutoffArc=0;
+    d->bp=1;d->damp=.4;d->back=.95;d->frac=.8;d->slack=.02;
+    d->distinct=.33;d->weight1=.78;d->settle=0;
+    d->elastic=.86;d->mix=.5;d->influence=1.3;d->slope=.5;d->adap=0;
+    if(!d->solveField(theta,d->slope,22,deadline-.022))break;
+    double prep=sec();if(prep+.050>=deadline)break;
+    if(t&&previous>.0)width=max(72,min(width,int(lastWidth*(deadline-prep-.020)/previous*.78)));
+    bool done=d->run(width,14,deadline-.020);
+    previous=sec()-prep;lastWidth=width;
+#ifdef TRACE
+    fprintf(stderr,"phase %d prepare %.4f run %.4f width %d stage %d tau %.1f fit %.4f ent %.4f expg %.2f score %.8f\n",t,prep-now,previous,width,d->stage,d->tau,d->fit,d->arcent,d->scalePoint,d->pts(bestSol));
+#endif
+    if(!done)break;
+    if(::control::pace.completed())break;
+ }
+ return writeBest()?0:1;
+}
+
+
+
+}
+#pragma GCC pop_options
